@@ -13,6 +13,7 @@
 * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
 * [MacOS 工具](https://github.com/ShenYj/ShenYj.github.io/wiki/Mac-OS-工具箱)
 * [UI自动化- UIRecorder](https://github.com/ShenYj/ShenYj.github.io/wiki/UIRecorder环境搭建和使用)
+* [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
 
 ## TroubleShooting
 
