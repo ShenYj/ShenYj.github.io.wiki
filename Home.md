@@ -1,1 +1,15 @@
-Welcome to the ShenYj.github.io wiki!
+
+# 学习笔记整理
+
+## React-Native 开发
+
+* [React-Native学习日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native学习日记)
+* [React-Native采坑日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native采坑日记)
+
+## 工具篇
+
+* [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
+
+## TroubleShooting
+
+* [Xcode 11使用 OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
