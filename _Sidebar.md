@@ -7,6 +7,7 @@
 
 * 工具篇
     * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
+    * [MacOS 工具](https://github.com/ShenYj/ShenYj.github.io/wiki/Mac-OS-工具箱)
 
 * TroubleShooting
     * [Xcode 11使用 OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
