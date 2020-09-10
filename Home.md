@@ -14,6 +14,7 @@
 * [MacOS 工具](https://github.com/ShenYj/ShenYj.github.io/wiki/Mac-OS-工具箱)
 * [UI自动化- UIRecorder](https://github.com/ShenYj/ShenYj.github.io/wiki/UIRecorder环境搭建和使用)
 * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
+* [Inter优势](https://github.com/ShenYj/ShenYj.github.io/wiki/Inter优势)
 
 ## TroubleShooting
 
