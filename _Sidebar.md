@@ -10,7 +10,7 @@
     * [MacOS 工具](https://github.com/ShenYj/ShenYj.github.io/wiki/Mac-OS-工具箱)
     * [UI自动化- UIRecorder](https://github.com/ShenYj/ShenYj.github.io/wiki/UIRecorder环境搭建和使用)
     * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
-    * [Inter优势](https://github.com/ShenYj/ShenYj.github.io/wiki/Inter优势)
+    * [Infer](https://github.com/ShenYj/ShenYj.github.io/wiki/Infer)
 
 * TroubleShooting
     * [Xcode 11使用 OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
