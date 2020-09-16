@@ -16,6 +16,7 @@
 * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
 * [Infer](https://github.com/ShenYj/ShenYj.github.io/wiki/Infer)
 * [LLDB](https://github.com/ShenYj/ShenYj.github.io/wiki/LLDB)
+* [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
 
 ## TroubleShooting
 

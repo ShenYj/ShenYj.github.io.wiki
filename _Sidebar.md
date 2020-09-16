@@ -12,6 +12,7 @@
     * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
     * [Infer](https://github.com/ShenYj/ShenYj.github.io/wiki/Infer)
     * [LLDB](https://github.com/ShenYj/ShenYj.github.io/wiki/LLDB)
+    * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
 
 * TroubleShooting
     * [Xcode 11使用 OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
