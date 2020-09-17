@@ -27,8 +27,8 @@
       3. 升级依赖库版本, 只需要修改`Podfile`中对应依赖库后面的版本号重新执行`pod install`即可完成
 
 - 目录结构对比 (左侧是传统模式, 右侧是是用来`CocoaPods`)  
-    ![没有使用包管理器](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/没有使用包管理器.png)
-    ![使用Cocoapods后](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/使用Cocoapods后.png)
+    ![没有使用包管理器](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/没有使用包管理器.png?raw=true)
+    ![使用Cocoapods后](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/使用Cocoapods后.png?raw=true)
 
 - 对比优势:
 
@@ -72,7 +72,7 @@
 
    > `2.5.2.3`
 
-![检查Ruby和RubyGems版本](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/2.1-检查ruby和gem版本.png)
+![检查Ruby和RubyGems版本](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/2.1-检查ruby和gem版本.png?raw=true)
 
 ### 3. 升级 `ruby` 和 `RubyGems`
 
@@ -95,7 +95,7 @@
      rvm -v
      ```  
 
-     ![安装rvm](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/3.1-安装rvm.png)
+     ![安装rvm](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/3.1-安装rvm.png?raw=true)
 
 - 更新`ruby`
 
@@ -123,7 +123,7 @@
       gem sources
       ```
 
-      ![检查RubyGems源](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/3.2-检查RubyGems源.png)
+      ![检查RubyGems源](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/3.2-检查RubyGems源.png?raw=true)
 
 ### 4. 安装 `CocoaPods`  
 
@@ -149,7 +149,7 @@
 > 2. 执行 `$ pod init` , 新建 `PodFile` 文件
 > 3. 编辑 `Podfile`后 , 执行 `$ pod install` 后等待完成依赖库的集成  
 
-![验证Cocoapods](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/5.验证Cocoapods.png)
+![验证Cocoapods](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/5.验证Cocoapods.png?raw=true)
 
 - `trunk` 与 `master`的区别:  
 
@@ -171,14 +171,14 @@
 
 - 新建 `Xcode`项目, `CocoaPods` 服务于项目, 如果没有项目工程文件, 无法直接使用
 - 进入工程目录,  `cd` 到`.xcodeproj` 项目文件同级目录, 执行`$ pod init` 后生成 `Podfile` 文件  
-    ![Podfile所在路径](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/Podfile所在路径.png)
+    ![Podfile所在路径](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/Podfile所在路径.png?raw=true)
 - 通过 `Vim` 或其他任意文本编辑工具打开 `Podfile` 文件 (如果使用 `VSCode` 注意保存)  
 
   - 去掉 `# platform :ios, '9.0'` 前面的`#`, 打开注释 , 同时设置与 `Xcode` 项目相同的最低版本号
   - 添加依赖库  
-    ![添加依赖库](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/添加依赖库.png)
+    ![添加依赖库](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/添加依赖库.png?raw=true)
   - 安装依赖库, 执行 `$ pod install --verbose --no-repo-update`, 等待安装结束, 便完成了依赖库的安装  
-    ![安装依赖库](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/安装依赖库.png)
+    ![安装依赖库](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/install/安装依赖库.png?raw=true)
   
 ## 典型问题
 
@@ -310,7 +310,7 @@ Successfully uninstalled cocoapods-try-1.2.0
   - `$ pod install/update --verbose --no-repo-update`
     - 安装框架前不会执行`pod repo update`,意味着不去检查服务器版本,直接使用本地缓存的框架版本
 
-    ![help.png](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/podLock/help.png)
+    ![help.png](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/podLock/help.png?raw=true)
 
 - ### `pod install`过程简述
 
@@ -322,6 +322,46 @@ Successfully uninstalled cocoapods-try-1.2.0
 
 - ### 项目中的运用
 
-  - 多人协同开发中,在设置忽略文件时,我们通常不会将`pods`文件夹每次都推送至服务器,这样会造成服务器资源浪费,通常会将`Pods`文件夹忽略掉  [忽略Pods文件夹](http://www.jianshu.com/p/7e92f409326c)
+  - 多人协同开发中,在设置忽略文件时,我们通常不会将`pods`文件夹每次都推送至服务器,这样会造成服务器资源浪费,通常会将`Pods`文件夹忽略掉  [忽略Pods文件夹](#使用忽略文件细节)
 
   - 当需要从另外一台电脑上`clone`项目协作开发时,根据`podfile.lock`指定的框架版本号,通过`pod install`指令安装框架,这样可以保证每个人项目中的框架版本都是一致,不会引起冲突
+
+## 使用忽略文件细节
+
+  协作开发中,我们都会配置忽略文件,`github`为我们提供了各种语言的忽略文件,只需要下载使用即可,但默认项目中的所有内容都被提交到服务器上了,包括第三方框架
+
+  第三方框架会不断的更新,每次版本更新随着我们提交代码就会被再次提交到服务器,会造成服务器资源浪费,而项目中的Pods中存放着所有项目中的第三方框架,这些使我们不需要每次都提交的,所以如果你使用的是github上下载的忽略文件,还需要手动配置一下
+
+  通过`Xcode`打开`.gitignore`文件
+
+  ![忽略Pods.png](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/podLock/ignore.png?raw=true)
+
+  这里代表`Pods`中的内容全部都要备份到服务器上,现在我们是需要取消Pods的备份只需要去掉第`36`行`Pods/`前面的`"#"`号即可
+
+  ```bash
+  # CocoaPods
+  #
+  # We recommend against adding the Pods directory to your .gitignore. However
+  # you should judge for yourself, the pros and cons are mentioned at:
+  # https://guides.cocoapods.org/using/using-cocoapods.html#should-i-check-the-pods-directory-into-source-control
+  #
+  Pods/
+  ```
+
+  设置好后,如果显示隐藏文件,直接重命名忽略文件,去掉文件名即可;如果没有显示隐藏文件,可以通过终端设置
+  
+  1. 打开终端  
+  2. 进度项目路径  
+  3. 输入命令  
+
+  ```bash
+  mv Objective-C.gitignore .gitignore
+  ```
+
+  这样项目中的Pods中的文件就不再被提交了
+
+  注意点:
+
+  这种方式设置后,当其他人从服务器中下载了项目后,是没有Pods目录的,需要自己在本地执行pod install
+  并且最好不要加--no-repo-update参数
+  这样才能保证每次获取最新的框架
