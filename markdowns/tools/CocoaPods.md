@@ -358,10 +358,10 @@ Successfully uninstalled cocoapods-try-1.2.0
   mv Objective-C.gitignore .gitignore
   ```
 
-  这样项目中的Pods中的文件就不再被提交了
+  这样项目中的`Pods`中的文件就不再被提交了
 
   注意点:
 
-  这种方式设置后,当其他人从服务器中下载了项目后,是没有Pods目录的,需要自己在本地执行pod install
-  并且最好不要加--no-repo-update参数
+  这种方式设置后,当其他人从服务器中下载了项目后,是没有`Pods`目录的,需要自己在本地执行`pod install`
+  并且最好不要加`--no-repo-update`参数
   这样才能保证每次获取最新的框架
