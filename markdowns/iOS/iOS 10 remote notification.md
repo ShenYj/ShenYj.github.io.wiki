@@ -114,7 +114,17 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
   可以通过设置回调参数,根据回调参数内是否传入`UNNotificationPresentationOptionAlert`,如果有,则在前台收到推送时,也会有弹框提醒,在系统通知栏内可见推送消息,如果不传入,则不会有弹框提醒,系统通知栏不可见
   `completionHandler( UNNotificationPresentationOptionAlert | UNNotificationPresentationOptionSound );`
 
-- 对于收到推送后, 通知消息的获取  (非静默推送, 非后台模式)
+------
+
+### 推送触发的回调方法及业务说明  
+
+  这部分也属于注意点的内容, 但比较重要, 并且内容过多, 因此单独作为一个模块来记录
+
+  在重新整理这份资料前, 也查阅了部分网络文章, 部分和我整理的可能不一致, 我的结论来源于真机实测, 通过在回调方法中写入日志, 包含触发某一回调的时间、方法名称, 此刻App状态, 以及执行回调时是否包含推送内容, 如果存在疑问欢迎一起探讨, 如果有误, 请及时指出
+
+- 普通推送 (非静默推送, 非后台模式)  
+
+  标准的推送格式, 结合业务设置`alert`、`sound`、`badge`, 并且不包含 `content-available`
 
   - `App`被`Kill`掉, 或从未启动`App`
 
@@ -163,7 +173,9 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
     - 若开启了`Alert`, 在执行回调的同时, 若点击了`横幅`或去消息栏再点击推送消息, 还会触发回调方法:`userNotificationCenter:didReceiveNotificationResponse:withCompletionHandler:`
   
-- 后台推送, `iOS 7.0`开始允许应用收到通知后直接在后台（background）状态下运行一段代码，而无需用户点击,可用于从服务器获取内容更新。  
+- 后台推送  
+
+  `iOS 7.0`开始允许应用收到通知后直接在后台（background）状态下运行一段代码，而无需用户点击,可用于从服务器获取内容更新。  
 
   1. 首先确保`Background Mode`中除勾选`Remote notifications`
   2. 后台推送时增加`"content-available": 1`, 需要注意的是要与`alert`、`badge`等字段等同级, 比如放在`alert`中就无效了  
@@ -209,6 +221,19 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
       - `application.applicationState == UIApplicationStateBackground` -> 后台时回调
 
   - `App`被`Kill`掉  
+
+    - 除了系统的横幅等默认行为外, 代码层面什么都不会触发
+
+    - 点击`App`图标启动`App`, 触发回调方法: `applicationDidFinishLaunchingWithOptions:`  
+      此刻`App`状态为: `UIApplicationStateInactive`  
+      <mark>但是获取不到任何推送消息</mark>
+
+    - 点击横幅或消息栏消息启动`App`, 触发回调方法:  
+      ① `applicationDidFinishLaunchingWithOptions:`  
+      此刻`App`状态为: `UIApplicationStateInactive`  
+      并且启动选项中可以获取到消息内容  
+      ② `application:didReceiveRemoteNotification:fetchCompletionHandler:`  
+      此刻`App`状态为: `UIApplicationStateInactive`  
 
 - 静默推送  
 
