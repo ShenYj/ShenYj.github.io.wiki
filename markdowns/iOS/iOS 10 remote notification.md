@@ -3,9 +3,11 @@
 
 之前曾经简要整理过`iOS`远程推送各个回调的一些内容 [传送门](https://www.jianshu.com/nb/5150029)
 
-感觉脑子不够用了, 很多内容当时整理的不够详细清晰, 记忆也逐渐模糊, 若这篇文章有描述错误的地方, 还请及时指出
+感觉脑子不够用了, 很多内容当时整理的不够详细清晰, 记忆也逐渐模糊
 
 考虑很早的一些回调方法明显已经用不上了, 之前的部分文章也失去了回头再看的意义, 所以本篇文章主要以`iOS 10.0 +`为主, 重新梳理一下, 便于今后翻阅
+
+__若这篇文章有描述错误的地方, 还请及时指出__
 
 ------
 
@@ -82,8 +84,6 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 ```bash
 - (void)application:(UIApplication *)application didReceiveRemoteNotification:(NSDictionary *)userInfo fetchCompletionHandler:(void (^)(UIBackgroundFetchResult))completionHandler {
     //静默推送 显示蓝色Label
-    [self showLabelWithUserInfo:userInfo color:[UIColor blueColor]];
-
     completionHandler(UIBackgroundFetchResultNewData);
 }
 ```
@@ -116,11 +116,11 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
 ------
 
-### 推送触发的回调方法及业务说明  
+### 结合业务 推送触发的回调方法
 
-  这部分也属于注意点的内容, 但比较重要, 并且内容过多, 因此单独作为一个模块来记录
-
-  在重新整理这份资料前, 也查阅了部分网络文章, 部分和我整理的可能不一致, 我的结论来源于真机实测, 通过在回调方法中写入日志, 包含触发某一回调的时间、方法名称, 此刻App状态, 以及执行回调时是否包含推送内容, 如果存在疑问欢迎一起探讨, 如果有误, 请及时指出
+  在重新整理这份资料前, 也查阅了部分网络文章, 部分和我整理的可能不一致
+  
+  我的结论来源于真机实测, 通过在回调方法中写入日志, 包含触发某一回调的时间、方法名称, 此刻App状态, 以及执行回调时是否包含推送内容, 如果存在疑问欢迎一起探讨, 如果有误, 请及时指出
 
 - 普通推送 (非静默推送, 非后台模式)  
 
@@ -132,7 +132,7 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
     - 收到推送消息点击`App`图标启动
 
-       <mark>获取不到消息, 如果要做到准确一致, 需要结合服务端接口处理, 或通过后台模式处理该场景业务</mark>
+       在 `application:didFinishLaunchingWithOptions:` 中<mark>获取不到消息, 无法处理业务</mark>
 
     - 收到推送消息点击 横幅或消息栏中的消息 启动`App`
 
@@ -152,6 +152,12 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
       or
       application:didFinishLaunchingWithOptions:
       method needs to get the remote notification payload data and respond appropriately.`
+
+  - `App` 后台挂起  
+
+    - 点击消息栏/ 横幅  
+    触发回调: `userNotificationCenter:didReceiveNotificationResponse:withCompletionHandler:`
+    此时`App`当前状态: `UIApplicationStateInactive`
 
   - `App`后台运行时  
 
@@ -179,10 +185,14 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
   1. 首先确保`Background Mode`中除勾选`Remote notifications`
   2. 后台推送时增加`"content-available": 1`, 需要注意的是要与`alert`、`badge`等字段等同级, 比如放在`alert`中就无效了  
-  触发回调方法: `application:didReceiveRemoteNotification:fetchCompletionHandler:`
+  触发关键回调方法: `application:didReceiveRemoteNotification:fetchCompletionHandler:`
 
-  - `App`前台运行时, 与普通正常推送无任何区别, 触发回调方法: `userNotificationCenter:willPresentNotification:withCompletionHandler:`  
+  - `App`前台运行时
+  
+    - 与普通正常推送无任何区别, 触发回调方法: `userNotificationCenter:willPresentNotification:withCompletionHandler:`  
    此刻`App`状态为`UIApplicationStateActive`
+
+    - 前台收到推送后, 执行完会回调方法, 若此刻点击横幅或消息栏, 还会触发  `userNotificationCenter:didReceiveNotificationResponse:withCompletionHandler:`
 
   - `App`后台运行时
 
@@ -208,23 +218,24 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
     - 点击消息栏/横幅使`APP`回到前台时会触发回调方法:  
 
-      ① `application:didReceiveRemoteNotification:fetchCompletionHandler:`  
+      ① `application:didFinishLaunchingWithOptions:`  
       此刻`App`的状态为: `UIApplicationStateBackground`  
-      ② `userNotificationCenter:didReceiveNotificationResponse:withCompletionHandler:`  
+      ② `application:didReceiveRemoteNotification:fetchCompletionHandler:`  
+      此刻`App`的状态为: `UIApplicationStateBackground`  
+      ③ `userNotificationCenter:didReceiveNotificationResponse:withCompletionHandler:`  
       此刻`App`的状态为: `UIApplicationStateInactive`
 
-    - 这样在收到推送时, 即便应用在后台挂起, 用户未点击横幅或消息栏, 也是能够执行代码的  
-      需要注意的是, 当用户点击横幅/消息栏中的消息 或 点击`App`图标回到前台时, 还是会触发回调方法  
-      注意根据`applicationState`区分场景:  
-
-      - `application.applicationState == UIApplicationStateInactive` -> 挂起时回调  
-      - `application.applicationState == UIApplicationStateBackground` -> 后台时回调
+      - 这样在收到推送时, 即便应用在后台挂起, 用户未点击横幅或消息栏, 也是能够执行代码的  
+        需要注意的是, 当用户点击横幅/消息栏中的消息 或 点击`App`图标回到前台时, 会重复触发回调方法  
+        注意根据`applicationState`区分场景
 
   - `App`被`Kill`掉  
 
-    - 除了系统的横幅等默认行为外, 代码层面什么都不会触发
+    - 除了系统的横幅等默认行为外, 代码层面什么都不会触发  
+      <mark>但是获取不到任何推送消息</mark>
 
-    - 点击`App`图标启动`App`, 触发回调方法: `applicationDidFinishLaunchingWithOptions:`  
+    - 点击`App`图标启动`App`  
+      触发回调方法: `applicationDidFinishLaunchingWithOptions:`  
       此刻`App`状态为: `UIApplicationStateInactive`  
       <mark>但是获取不到任何推送消息</mark>
 
@@ -237,10 +248,19 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
 - 静默推送  
 
-  触发回调方法:`application:didReceiveRemoteNotification:fetchCompletionHandler:`
+  关键回调方法:`application:didReceiveRemoteNotification:fetchCompletionHandler:`
 
-  - 在后台推送配置基础上, 在`aps`中除了 `"content-available": 1`外, 不允许设置`alert`、`sound`、`badge`等字段
+  1. 在后台推送配置基础上, 在`aps`中除了 `"content-available": 1`外, 不允许设置`alert`、`sound`、`badge`等字段, 也就代表着不会有任何声音和界面的体现
 
-  - `App`被`Kill`掉或者`App`从未启动, 那么不会触发任何回调, 静默推送失去作用
+  2. `App`被`Kill`掉或者`App`从未启动, 那么不会触发任何回调, 静默推送失去作用
 
-  - TBD 
+  - `App`处于前台时
+  触发回调方法: `application:didReceiveRemoteNotification:fetchCompletionHandler:`  
+  此刻`App`状态: `UIApplicationStateActive`
+
+  - `App`处于后台时
+  触发回调方法: `application:didReceiveRemoteNotification:fetchCompletionHandler:`  
+  此刻`App`状态: `UIApplicationStateBackground`
+
+  - `App` 处于挂起/ 被`Kill`掉
+  不触发任何回调, 启动时在`application:didFinishLaunchingWithOptions:`获取不到推送消息
