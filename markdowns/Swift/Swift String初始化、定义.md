@@ -237,3 +237,5 @@ Cat!#
 ```
 
 ------
+
+[下一篇- Swift 5.x 常用Api 汇总](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-5.x-String常用api)

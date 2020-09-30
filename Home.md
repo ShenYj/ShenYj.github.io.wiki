@@ -14,6 +14,7 @@
   * [Swift 5.x 权限控制](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-权限)
   * [Swift Array常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Array常用-Api)
   * [Swift String初始化、定义](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-String初始化、定义)
+  * [Swift String常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-5.x-String常用api)
 
 ## React-Native 开发
 
