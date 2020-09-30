@@ -2,32 +2,43 @@
 ## Getting Started
 
 * iOS
-    * Common
-        * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
 
-    * Object-C
-    * Swift
-        * [Swift 权限控制](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-权限)
-        * [Swift Array常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Array常用-Api)
-        * [Swift String初始化、定义](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-String初始化、定义)
-        * [Swift String常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-5.x-String常用api)
+  <details><summary>Common</summary>
 
-*  React-Native 开发
-    * [React-Native学习日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native学习日记)
-    * [React-Native采坑日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native采坑日记)
+  * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
+
+  </details>
+
+  <details><summary>Object-C</summary>
+
+  </details>
+
+  <details><summary>Swift</summary>
+
+  * [Swift 权限控制](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-权限)
+  * [Swift Array常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Array常用-Api)
+  * [Swift String初始化、定义](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-String初始化、定义)
+  * [Swift String常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-5.x-String常用api)
+
+  </details>
+
+* React-Native 开发
+
+  * [React-Native学习日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native学习日记)
+  * [React-Native采坑日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native采坑日记)
 
 * 工具篇
-    * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
-    * [MacOS 工具](https://github.com/ShenYj/ShenYj.github.io/wiki/Mac-OS-工具箱)
-    * [UI自动化- UIRecorder](https://github.com/ShenYj/ShenYj.github.io/wiki/UIRecorder环境搭建和使用)
-    * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
-    * [Infer](https://github.com/ShenYj/ShenYj.github.io/wiki/Infer)
-    * [LLDB](https://github.com/ShenYj/ShenYj.github.io/wiki/LLDB)
-    * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
-    * [自动化测试框架](https://github.com/ShenYj/ShenYj.github.io/wiki/自动化测试框架)
+  * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
+  * [MacOS 工具](https://github.com/ShenYj/ShenYj.github.io/wiki/Mac-OS-工具箱)
+  * [UI自动化- UIRecorder](https://github.com/ShenYj/ShenYj.github.io/wiki/UIRecorder环境搭建和使用)
+  * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
+  * [Infer](https://github.com/ShenYj/ShenYj.github.io/wiki/Infer)
+  * [LLDB](https://github.com/ShenYj/ShenYj.github.io/wiki/LLDB)
+  * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
+  * [自动化测试框架](https://github.com/ShenYj/ShenYj.github.io/wiki/自动化测试框架)
 
 * TroubleShooting
-    * [Xcode 11使用 OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
+  * [Xcode 11使用 OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
 
 ## Social
 
