@@ -30,6 +30,7 @@
   * [递归enum](https://github.com/ShenYj/ShenYj.github.io/wiki/递归-enum)
   * [break跳出循环](https://github.com/ShenYj/ShenYj.github.io/wiki/递归-enum)
   * [变量名与关键字冲突](https://github.com/ShenYj/ShenYj.github.io/wiki/变量名与关键字冲突)
+  * [类的定义](https://github.com/ShenYj/ShenYj.github.io/wiki/类的定义)
 
   </details>
 
