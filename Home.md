@@ -1,17 +1,17 @@
 
-> #### 学习笔记.
-
------
+# 学习笔记
 
 ## iOS
 
- ### Common
+* Common
 
- * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
+  * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
 
- ### Object-C
+* Object-C
 
- ### Swift
+* Swift
+
+  * [Swift 5.x 权限控制](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-权限)
 
 ## React-Native 开发
 
