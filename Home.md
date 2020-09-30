@@ -38,6 +38,7 @@
   * [Swift 5.x 为什么需要泛型](https://github.com/ShenYj/ShenYj.github.io/wiki/为什么需要泛型)
   * [Swift 5.x 泛型函数定义](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型函数定义)
   * [Swift 5.x 泛型类型](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型类型)
+  * [Swift 5.x 泛型的类型约束](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型的类型约束)
 
 ## React-Native 开发
 
