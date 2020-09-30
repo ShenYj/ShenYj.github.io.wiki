@@ -19,6 +19,7 @@
   * [Swift 5.x Set 访问和修改](https://github.com/ShenYj/ShenYj.github.io/wiki/Set-访问和修改)
   * [Swift 5.x Dictionary操作](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary-的操作)
   * [Swift 5.x Dictionary和KeyValuePairs](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary和KeyValuePairs)
+  * [Swift 5.x 常用高阶函数](https://github.com/ShenYj/ShenYj.github.io/wiki/常用高阶函数)
 
 ## React-Native 开发
 
