@@ -98,3 +98,6 @@ print(possiblePlanet)
 ```bash
 nil
 ```
+
+[下一篇-enum 关联值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum关联值)
+

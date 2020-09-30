@@ -21,7 +21,7 @@
   * [Swift 5.x Dictionary和KeyValuePairs](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary和KeyValuePairs)
   * [Swift 5.x 常用高阶函数](https://github.com/ShenYj/ShenYj.github.io/wiki/常用高阶函数)
   * [Swift 5.x enum 原始值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum-原始值)
-  * [Swift 5.x enum关联值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum关联值)
+  * [Swift 5.x enum 关联值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum关联值)
 
 ## React-Native 开发
 
