@@ -40,6 +40,7 @@
   * [Swift 5.x 泛型类型](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型类型)
   * [Swift 5.x 泛型的类型约束](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型的类型约束)
   * [Swift 5.x 关联类型](https://github.com/ShenYj/ShenYj.github.io/wiki/关联类型)
+  * [Swift 5.x 为泛型定义要求](https://github.com/ShenYj/ShenYj.github.io/wiki/为泛型定义要求)
 
 ## React-Native 开发
 
