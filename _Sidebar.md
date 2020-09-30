@@ -43,6 +43,7 @@
   * [泛型函数定义](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型函数定义)
   * [泛型类型](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型类型)
   * [泛型的类型约束](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型的类型约束)
+  * [关联类型](https://github.com/ShenYj/ShenYj.github.io/wiki/关联类型)
 
   </details>
 
