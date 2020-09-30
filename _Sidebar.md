@@ -49,7 +49,7 @@
   * [自动化测试框架](https://github.com/ShenYj/ShenYj.github.io/wiki/自动化测试框架)
 
 * TroubleShooting
-  * [Xcode 11使用 OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
+  * [Xcode 11 + OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
 
 ## Social
 
