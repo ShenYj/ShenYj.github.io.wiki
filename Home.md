@@ -22,6 +22,7 @@
   * [Swift 5.x 常用高阶函数](https://github.com/ShenYj/ShenYj.github.io/wiki/常用高阶函数)
   * [Swift 5.x enum 原始值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum-原始值)
   * [Swift 5.x enum 关联值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum关联值)
+  * [Swift 5.x enum 遍历](https://github.com/ShenYj/ShenYj.github.io/wiki/遍历enum的case)
 
 ## React-Native 开发
 

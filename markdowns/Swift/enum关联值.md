@@ -44,3 +44,5 @@ case .qrCode(let qrCodeValue):
 ```bash
 UPC: 8, 123, 234, 43
 ```
+
+[下一篇 - enum 遍历](https://github.com/ShenYj/ShenYj.github.io/wiki/遍历enum的case)
