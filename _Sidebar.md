@@ -40,6 +40,7 @@
   * [协议: protocol](https://github.com/ShenYj/ShenYj.github.io/wiki/协议-protocol)
   * [协议和扩展](https://github.com/ShenYj/ShenYj.github.io/wiki/协议和扩展)
   * [为什么需要泛型](https://github.com/ShenYj/ShenYj.github.io/wiki/为什么需要泛型)
+  * [泛型函数定义](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型函数定义)
 
   </details>
 
