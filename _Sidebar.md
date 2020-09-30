@@ -41,6 +41,7 @@
   * [协议和扩展](https://github.com/ShenYj/ShenYj.github.io/wiki/协议和扩展)
   * [为什么需要泛型](https://github.com/ShenYj/ShenYj.github.io/wiki/为什么需要泛型)
   * [泛型函数定义](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型函数定义)
+  * [泛型类型](https://github.com/ShenYj/ShenYj.github.io/wiki/泛型类型)
 
   </details>
 
