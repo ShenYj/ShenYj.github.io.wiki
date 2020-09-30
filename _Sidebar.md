@@ -32,6 +32,7 @@
   * [变量名与关键字冲突](https://github.com/ShenYj/ShenYj.github.io/wiki/变量名与关键字冲突)
   * [类的定义](https://github.com/ShenYj/ShenYj.github.io/wiki/类的定义)
   * [类的继承和初始化](https://github.com/ShenYj/ShenYj.github.io/wiki/类的继承和初始化)
+  * [关键字: final](https://github.com/ShenYj/ShenYj.github.io/wiki/阻止子类重写-final)
 
   </details>
 
