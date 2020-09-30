@@ -35,6 +35,7 @@
   * [Swift 5.x 扩展: extension](https://github.com/ShenYj/ShenYj.github.io/wiki/扩展-extension)
   * [Swift 5.x 协议: protocol](https://github.com/ShenYj/ShenYj.github.io/wiki/协议-protocol)
   * [Swift 5.x 协议和扩展](https://github.com/ShenYj/ShenYj.github.io/wiki/协议和扩展)
+  * [Swift 5.x 为什么需要泛型](https://github.com/ShenYj/ShenYj.github.io/wiki/为什么需要泛型)
 
 ## React-Native 开发
 
