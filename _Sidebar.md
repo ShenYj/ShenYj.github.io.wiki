@@ -24,6 +24,7 @@
   * [Dictionary操作](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary-的操作)
   * [Dictionary和KeyValuePairs](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary和KeyValuePairs)
   * [常用高阶函数](https://github.com/ShenYj/ShenYj.github.io/wiki/常用高阶函数)
+  * [enum原始值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum-原始值)
 
   </details>
 
