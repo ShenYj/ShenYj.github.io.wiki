@@ -30,3 +30,5 @@ direction: south
 direction: east
 direction: west
 ```
+
+[下一篇 - 递归 enum](https://github.com/ShenYj/ShenYj.github.io/wiki/递归-enum)

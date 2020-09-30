@@ -27,6 +27,7 @@
   * [enum原始值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum-原始值)
   * [enum关联值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum关联值)
   * [enum遍历](https://github.com/ShenYj/ShenYj.github.io/wiki/遍历enum的case)
+  * [递归enum](https://github.com/ShenYj/ShenYj.github.io/wiki/递归-enum)
 
   </details>
 
