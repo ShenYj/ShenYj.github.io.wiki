@@ -21,6 +21,7 @@
   * [String常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-5.x-String常用api)
   * [Set定义、创建](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Set-定义、创建)
   * [Set访问和修改](https://github.com/ShenYj/ShenYj.github.io/wiki/Set-访问和修改)
+  * [Dictionary操作](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary-的操作)
 
   </details>
 
