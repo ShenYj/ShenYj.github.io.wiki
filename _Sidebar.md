@@ -6,6 +6,7 @@
   <details><summary>Common</summary>
 
   * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
+  * [iOS 启动时间测量](https://github.com/ShenYj/ShenYj.github.io/wiki/启动时间测量)
 
   </details>
 
