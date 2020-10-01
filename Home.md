@@ -46,6 +46,7 @@
   * [Swift 5.x 多线程](https://github.com/ShenYj/ShenYj.github.io/wiki/多线程)
   * [Swift 5.x 错误处理](https://github.com/ShenYj/ShenYj.github.io/wiki/错误处理)
   * [Swift 5.x DispatchSourceTimer](https://github.com/ShenYj/ShenYj.github.io/wiki/DispatchSourceTimer)
+  * [Swift 5.x 字符串截取演练](https://github.com/ShenYj/ShenYj.github.io/wiki/字符串截取演练)
 
 ## React-Native 开发
 
