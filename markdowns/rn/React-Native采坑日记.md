@@ -105,7 +105,7 @@
 fatal: unable to access 'https://chromium.googlesource.com/webm/libwebp/': Failed to connect to chromium.googlesource.com port 443: Operation timed out`  
 
   通过域名和报错信息也能猜出来啥原因了, 暂时想到两个方案:
-  1. 终端XXX (怕被简书再次疯, 这篇文章之前被封, 刚解封不久)  
+  1. 终端fq
   2. 修改源
   这里采取`方式2`, 修改源的方案
 
