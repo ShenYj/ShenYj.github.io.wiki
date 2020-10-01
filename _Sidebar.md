@@ -20,6 +20,7 @@
   * [Array常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Array常用-Api)
   * [String初始化、定义](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-String初始化、定义)
   * [String常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-5.x-String常用api)
+  * [String截取演练](https://github.com/ShenYj/ShenYj.github.io/wiki/字符串截取演练)
   * [Set定义、创建](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Set-定义、创建)
   * [Set访问和修改](https://github.com/ShenYj/ShenYj.github.io/wiki/Set-访问和修改)
   * [Dictionary操作](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary-的操作)
@@ -50,7 +51,6 @@
   * [多线程](https://github.com/ShenYj/ShenYj.github.io/wiki/多线程)
   * [错误处理](https://github.com/ShenYj/ShenYj.github.io/wiki/错误处理)
   * [DispatchSourceTimer](https://github.com/ShenYj/ShenYj.github.io/wiki/DispatchSourceTimer)
-  * [字符串截取演练](https://github.com/ShenYj/ShenYj.github.io/wiki/字符串截取演练)
 
   </details>
 

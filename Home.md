@@ -16,6 +16,7 @@
   * [Swift 5.x Array常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Array常用-Api)
   * [Swift 5.x String初始化、定义](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-String初始化、定义)
   * [Swift 5.x String常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-5.x-String常用api)
+  * [Swift 5.x String截取演练](https://github.com/ShenYj/ShenYj.github.io/wiki/字符串截取演练)
   * [Swift 5.x Set 定义、创建](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Set-定义、创建)
   * [Swift 5.x Set 访问和修改](https://github.com/ShenYj/ShenYj.github.io/wiki/Set-访问和修改)
   * [Swift 5.x Dictionary操作](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary-的操作)
@@ -46,7 +47,6 @@
   * [Swift 5.x 多线程](https://github.com/ShenYj/ShenYj.github.io/wiki/多线程)
   * [Swift 5.x 错误处理](https://github.com/ShenYj/ShenYj.github.io/wiki/错误处理)
   * [Swift 5.x DispatchSourceTimer](https://github.com/ShenYj/ShenYj.github.io/wiki/DispatchSourceTimer)
-  * [Swift 5.x 字符串截取演练](https://github.com/ShenYj/ShenYj.github.io/wiki/字符串截取演练)
 
 ## React-Native 开发
 
