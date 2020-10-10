@@ -38,6 +38,7 @@
   * [类的定义](https://github.com/ShenYj/ShenYj.github.io/wiki/类的定义)
   * [类的继承和初始化](https://github.com/ShenYj/ShenYj.github.io/wiki/类的继承和初始化)
   * [关键字: final](https://github.com/ShenYj/ShenYj.github.io/wiki/阻止子类重写-final)
+  * [关键字: mutating](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字-mutating-的作用)
   * [修饰类方法的关键字: static](https://github.com/ShenYj/ShenYj.github.io/wiki/修饰类方法的关键字)
   * [自定义运算符](https://github.com/ShenYj/ShenYj.github.io/wiki/自定义运算符)
   * [下标: subscript](https://github.com/ShenYj/ShenYj.github.io/wiki/下标-subscript)
