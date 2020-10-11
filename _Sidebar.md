@@ -8,6 +8,7 @@
   * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
   * [iOS 启动时间测量](https://github.com/ShenYj/ShenYj.github.io/wiki/启动时间测量)
   * [忽略编译器警告](https://github.com/ShenYj/ShenYj.github.io/wiki/忽略编译器警告)
+  * [DarkMode模式切换自动Log](https://github.com/ShenYj/ShenYj.github.io/wiki/TraitCollectionChange)
 
   </details>
 
