@@ -66,7 +66,7 @@
     * [Toast](https://github.com/scalessec/Toast-Swift)
 
   * 弹层视图
-    * [BulletinBoard](https://github.com/alexaubry/BulletinBoard) 很不错的卡片样式弹层
+    * [BulletinBoard](https://github.com/alexaubry/BulletinBoard) 很不错的卡片样式弹层 [官方文档](https://alexaubry.github.io/BulletinBoard/getting-started.html)
     * [Pulley](https://github.com/52inc/Pulley) 底部抽屉库
     * [SwiftMessages](https://github.com/SwiftKickMobile/SwiftMessages)
     * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit)
