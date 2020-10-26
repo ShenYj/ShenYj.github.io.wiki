@@ -53,6 +53,7 @@
     * [PhoneNumberKit](https://github.com/marmelroy/PhoneNumberKit) 专门针对电话号码格式做的一个输入框
     * [TextFieldEffects](https://github.com/raulriera/TextFieldEffects) 具有非常多、非常nice的输入框视图
     * [SkyFloatingLabelTextField](https://github.com/Skyscanner/SkyFloatingLabelTextField) 类似于OC的JVFloatLabeledTextField，编辑就会出现浮动的提示label
+    * [InputBarAccessoryView](https://github.com/nathantannar4/InputBarAccessoryView)
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
@@ -68,6 +69,7 @@
   * 弹层视图
     * [BulletinBoard](https://github.com/alexaubry/BulletinBoard) 很不错的卡片样式弹层 [官方文档](https://alexaubry.github.io/BulletinBoard/getting-started.html)
     * [Pulley](https://github.com/52inc/Pulley) 底部抽屉库
+    * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit)
     * [SwiftMessages](https://github.com/SwiftKickMobile/SwiftMessages)
     * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit)
     * [SCLAlertView-Swift](https://github.com/vikmeup/SCLAlertView-Swift)
@@ -88,6 +90,7 @@
 * Other
 
   * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) 应用内购
+  * [XCGLogger](https://github.com/DaveWoodCom/XCGLogger) log输出 推荐
   * [Log](https://github.com/delba/Log) log输出
   * [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) 设计模式
   * [BlueSocket](https://github.com/Kitura/BlueSocket) Socket framework for Swift
