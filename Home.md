@@ -31,7 +31,7 @@
   * [Swift 5.x enum 关联值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum关联值)
   * [Swift 5.x enum 遍历](https://github.com/ShenYj/ShenYj.github.io/wiki/遍历enum的case)
   * [Swift 5.x 递归enum](https://github.com/ShenYj/ShenYj.github.io/wiki/递归-enum)
-  * [Swift 5.x break跳出循环](https://github.com/ShenYj/ShenYj.github.io/wiki/递归-enum)
+  * [Swift 5.x break跳出循环](https://github.com/ShenYj/ShenYj.github.io/wiki/break)
   * [Swift 5.x 变量名与关键字冲突](https://github.com/ShenYj/ShenYj.github.io/wiki/变量名与关键字冲突)
   * [Swift 5.x 类的定义](https://github.com/ShenYj/ShenYj.github.io/wiki/类的定义)
   * [Swift 5.x 类的继承和初始化](https://github.com/ShenYj/ShenYj.github.io/wiki/类的继承和初始化)
