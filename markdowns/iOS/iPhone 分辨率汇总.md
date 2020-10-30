@@ -35,4 +35,6 @@
 
 - 从`iPhone X`这一代机型起, `statusBar`的高度由`20`调整到`44`; `tabBar`高度由`49`调整到`83`
   
-- 从`iPhone 11`这一代机型起, `statusBar`的高度由`44`调整到`47`
+- 从`iPhone 11`这一代机型中, `iPhone 11`的`statusBar`高度由`44`调整到`48`, 其余两款仍然是`44`
+
+- 从`iPhone 12`这一代机型中, `iPhone 12 mini`的`statusBar`高度调整为`44`, 其余三款调整为`47`
