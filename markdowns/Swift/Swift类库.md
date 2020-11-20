@@ -13,6 +13,15 @@
     * [Dollar](https://github.com/ankurp/Dollar) 高阶函数封装
     * [Guitar](https://github.com/artsabintsev/Guitar) 跨平台的正则校验
     * [Device](https://github.com/Ekhoo/Device) 支持 Mac
+    * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) IAP
+    * [BluetoothKit](https://github.com/rhummelmose/BluetoothKit) 蓝牙
+    * [SwiftOCR](https://github.com/NMAC427/SwiftOCR) 图像识别
+    * [StreamingKit](https://github.com/tumtumtum/StreamingKit) 播放网络音频 (OC库)
+    * [SnapKit](https://github.com/SnapKit/SnapKit) 自动布局框架
+    * [Cartography](https://github.com/robb/Cartography) 自动布局DSL
+    * [TextAttributes](https://github.com/delba/TextAttributes) 封装NSAttributedString的框架，让attributed strings处理更加简单，而且是链式结构，看起来更加直观
+    * [SwiftTheme](https://github.com/wxxsw/SwiftTheme) 换肤
+    * [MonkeyKing](https://github.com/nixzhu/MonkeyKing) 社会化分享框架，支持分享text、url、image、audio、file到WeChat、QQ、Alipay、Weibo
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
@@ -29,6 +38,7 @@
     * [Moya](https://github.com/Moya/Moya) 网络抽象层
     * [ESPullToRefresh](https://github.com/eggswift/pull-to-refresh) 下拉刷新
     * [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) JSON解析
+    * [MoyaMapper](https://github.com/MoyaMapper/MoyaMapper) 基于Moya和SwiftJSON, 通过插件的方式进行解析
     * [Argo](https://github.com/thoughtbot/Argo) 函数式json解析转换库
 
   * 颜色设置
@@ -42,36 +52,50 @@
 
 * UI类库
 
-  * [SnapKit](https://github.com/SnapKit/SnapKit) 自动布局框架
-  * [Cartography](https://github.com/robb/Cartography) 自动布局DSL
-  * [RAMAnimatedTabBarController](https://github.com/Ramotion/animated-tab-bar)
+  * [RAMAnimatedTabBarController](https://github.com/Ramotion/animated-tab-bar) 支持动画的TabBarController
+  * [ESTabBarController-swift](https://github.com/eggswift/ESTabBarController) 支持动画的TabBarController
   * [SwipeCellKit](https://github.com/SwipeCellKit/SwipeCellKit) UITableViewCell 滑动菜单
   * [Instructions](https://github.com/ephread/Instructions) 引导页
   * [Onboard](https://github.com/mamaral/Onboard) 导航页
+  * [SkeletonView](https://github.com/Juanpe/SkeletonView) 请求中的占位图控件
+  * [swiftScan](https://github.com/MxABC/swiftScan) 扫码
+  * [FlowingMenu](https://github.com/yannickl/FlowingMenu) 可替代抽屉
+  * [Gifu](https://github.com/kaishin/Gifu) 加载gif的框架，表现良好
+  * [ENSwiftSideMenu](https://github.com/evnaz/ENSwiftSideMenu)
+  * [LTScrollView](https://github.com/gltwy/LTScrollView) ScrollView嵌套ScrolloView（UITableView 、UICollectionView）解决方案
+  * [FSPagerView](https://github.com/WenchaoD/FSPagerView) 分页、轮播、引导页等
+  * [DNSPageView](https://github.com/Danie1s/DNSPageView) 轻量级的分页
+  * [JXMarqueeView](https://github.com/pujiaxin33/JXMarqueeView) 跑马灯
 
   * 控件库
     * [PhoneNumberKit](https://github.com/marmelroy/PhoneNumberKit) 专门针对电话号码格式做的一个输入框
     * [TextFieldEffects](https://github.com/raulriera/TextFieldEffects) 具有非常多、非常nice的输入框视图
     * [SkyFloatingLabelTextField](https://github.com/Skyscanner/SkyFloatingLabelTextField) 类似于OC的JVFloatLabeledTextField，编辑就会出现浮动的提示label
     * [InputBarAccessoryView](https://github.com/nathantannar4/InputBarAccessoryView)
+    * [LTMorphingLabel](https://github.com/lexrus/LTMorphingLabel) 拥有很多种特性的label，文字动画效果
+    * [ActiveLabel.swift](https://github.com/optonaut/ActiveLabel.swift) 支持Hashtags、Mentions、Links响应事件处理
+    * [Parchment](https://github.com/rechsteiner/Parchment) 菜单
+    * [BetterSegmentedControl](https://github.com/gmarm/BetterSegmentedControl) 分段控件
+    * [JXPagingView](https://github.com/pujiaxin33/JXPagingView) 
+类似微博主页、简书主页、QQ联系人页面等效果。多页面嵌套，既可以上下滑动，也可以左右滑动切换页面。支持HeaderView悬浮、支持下拉刷新、上拉加载更多
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
-    * [PeekPop](https://github.com/marmelroy/PeekPop) 3D Touch 动画
     * [Spring](https://github.com/MengTo/Spring) Spring 动画
     * [ACHNBrowserUI](https://github.com/Dimillian/ACHNBrowserUI) 动画类
     * [StarWars](https://github.com/Yalantis/StarWars.iOS) 很炫酷的转场动画效果，视图碎片化掉落
+    * [Advance](https://github.com/timdonnelly/Advance)
+    * [IBAnimatable](https://github.com/IBAnimatable/IBAnimatable) 主要使用于Interface Builder,不需要一行代码就可打造拥有炫酷动画效果的UI界面
 
   * 加载指示、HUD
     * [NVActivityIndicatorView](https://github.com/ninjaprox/NVActivityIndicatorView) 加载指示器
     * [Toast](https://github.com/scalessec/Toast-Swift)
 
   * 弹层视图
+    * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit) 提供了多种丰富样式的弹层
     * [BulletinBoard](https://github.com/alexaubry/BulletinBoard) 很不错的卡片样式弹层 [官方文档](https://alexaubry.github.io/BulletinBoard/getting-started.html)
     * [Pulley](https://github.com/52inc/Pulley) 底部抽屉库
-    * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit)
     * [SwiftMessages](https://github.com/SwiftKickMobile/SwiftMessages)
-    * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit)
     * [SCLAlertView-Swift](https://github.com/vikmeup/SCLAlertView-Swift)
     * [AMPopTip](https://github.com/andreamazz/AMPopTip) 文字提示
     * [XLActionController](https://github.com/xmartlabs/XLActionController)
@@ -86,9 +110,13 @@
 
   * [Nimble](https://github.com/Quick/Nimble)
   * [Quick](https://github.com/Quick/Quick)
+  * [MockFive](https://github.com/carabina/MockFive)
+  * [SwiftMock](https://github.com/mflint/SwiftMock) a mocking framework for Swift, 已经支持到了5.2, 仍在维护中的
+  * [Dobby](https://github.com/trivago/Dobby) mocking and stubbing
 
 * Other
 
+  * [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) log工具
   * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) 应用内购
   * [XCGLogger](https://github.com/DaveWoodCom/XCGLogger) log输出 推荐
   * [Log](https://github.com/delba/Log) log输出
