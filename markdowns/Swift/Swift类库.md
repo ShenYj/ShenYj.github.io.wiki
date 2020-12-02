@@ -22,6 +22,8 @@
     * [TextAttributes](https://github.com/delba/TextAttributes) 封装NSAttributedString的框架，让attributed strings处理更加简单，而且是链式结构，看起来更加直观
     * [SwiftTheme](https://github.com/wxxsw/SwiftTheme) 换肤
     * [MonkeyKing](https://github.com/nixzhu/MonkeyKing) 社会化分享框架，支持分享text、url、image、audio、file到WeChat、QQ、Alipay、Weibo
+    * [Nuke](https://github.com/kean/Nuke) 图片加载类库
+    * [Kingfisher](https://github.com/onevcat/Kingfisher) 图片加载类库
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
@@ -40,6 +42,7 @@
     * [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) JSON解析
     * [MoyaMapper](https://github.com/MoyaMapper/MoyaMapper) 基于Moya和SwiftJSON, 通过插件的方式进行解析
     * [Argo](https://github.com/thoughtbot/Argo) 函数式json解析转换库
+    * [HandyJSON](https://github.com/alibaba/HandyJSON) 阿里提供的JSON模型解析库
 
   * 颜色设置
     * [Hue](https://github.com/zenangst/Hue)
@@ -127,4 +130,3 @@
   * [Perfect](https://github.com/PerfectlySoft/Perfect) swift的服务器端开发框架（针对于移动后端开发、网站和web应用程序开发）
   * [AltStore](https://github.com/rileytestut/AltStore) 分发应用
   * [DiDiPrism](https://github.com/didi/DiDiPrism) 小桔棱镜，是一款专注于移动端操作行为的工具，涵盖APP操作回放、操作检测、以及数据可视化能力
-  
