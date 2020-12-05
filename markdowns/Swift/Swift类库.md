@@ -10,6 +10,7 @@
     * [IQKeyboardManagerSwift](https://github.com/hackiftekhar/IQKeyboardManager) 键盘处理
     * [SwifterSwift](https://github.com/SwifterSwift/SwifterSwift) extension
     * [CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift) 加密
+    * [SwiftyRSA](https://github.com/TakeScoop/SwiftyRSA)
     * [Dollar](https://github.com/ankurp/Dollar) 高阶函数封装
     * [Guitar](https://github.com/artsabintsev/Guitar) 跨平台的正则校验
     * [Device](https://github.com/Ekhoo/Device) 支持 Mac
