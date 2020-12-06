@@ -105,6 +105,7 @@
     * [XLActionController](https://github.com/xmartlabs/XLActionController)
     * [PopupDialog](https://github.com/Orderella/PopupDialog)
     * [Whisper](https://github.com/hyperoslo/Whisper) 使用简单、功能实用的消息及应用通知组件
+    * [GSMessages](https://github.com/wxxsw/GSMessages)
 
 * 性能分析
 
