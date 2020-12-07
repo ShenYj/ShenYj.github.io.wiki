@@ -12,6 +12,7 @@
   * [iPhone分辨率汇总](https://github.com/ShenYj/ShenYj.github.io/wiki/iPhone-分辨率汇总)
   * [Swift与OC桥接](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift与OC桥接)
   * [ios-minicap](https://github.com/ShenYj/ShenYj.github.io/wiki/ios-minicap)
+  * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
 
   </details>
 
