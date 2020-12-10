@@ -55,3 +55,5 @@ extension Person {
 let p = Person()
 p.speechChinese() // 此时会调用 speechEnglish()
 ```
+
+[参考链接](https://github.com/apple/swift/blob/main/test/attr/dynamicReplacement.swift)
