@@ -61,6 +61,7 @@
   * [Swift 5.x 单元测试笔记](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift下的单元测试)
   * [Swift 5.x 演练: 更多功能编辑页](https://github.com/ShenYj/MoreFuncPageDemo)
   * [Swift 5.x 实例对象内存结构](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift实例对象内存结构)
+  * [Swift 5.x 关键字: final、dynamic、objc和_dynamicReplacement](https://github.com/ShenYj/ShenYj.github.io/wiki/final、dynamic、objc和_dynamicReplacement)
 
 * SwiftUI
 
