@@ -1,6 +1,6 @@
 # final、dynamic、objc和_dynamicReplacement
 
-> 结构体的方法是静态调用, 而类方法默认不加任何修饰是通过`V-table`寒暑表来进行调度
+> 结构体的方法是静态调用, 而类方法默认不加任何修饰是通过`V-table`函数表来进行调度
 >
 > `Object-C`的分类方法会插入到类的方法表中, 而`Swift`的`extension`方法是静态调用(免去了`Object-C`插入扩展方法的异步操作, 理解为空间换取时间)
 >
