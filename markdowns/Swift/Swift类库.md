@@ -25,6 +25,7 @@
     * [MonkeyKing](https://github.com/nixzhu/MonkeyKing) 社会化分享框架，支持分享text、url、image、audio、file到WeChat、QQ、Alipay、Weibo
     * [Nuke](https://github.com/kean/Nuke) 图片加载类库
     * [Kingfisher](https://github.com/onevcat/Kingfisher) 图片加载类库
+    * [YiUUID](https://github.com/coderyi/YiUUID) uuid
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
