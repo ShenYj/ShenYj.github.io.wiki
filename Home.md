@@ -79,6 +79,7 @@
 * [Infer](https://github.com/ShenYj/ShenYj.github.io/wiki/Infer)
 * [LLDB](https://github.com/ShenYj/ShenYj.github.io/wiki/LLDB)
 * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
+* [podfile和podfile.lock文件](https://github.com/ShenYj/ShenYj.github.io/wiki/podfile和podfile.lock文件)
 * [自动化测试框架](https://github.com/ShenYj/ShenYj.github.io/wiki/自动化测试框架)
 
 ## TroubleShooting
