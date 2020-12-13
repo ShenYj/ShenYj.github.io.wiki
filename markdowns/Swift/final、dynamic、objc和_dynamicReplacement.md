@@ -19,7 +19,7 @@
     > 对编译器来说被修饰的方法会生成两个方法, 一个默认存在`Swift`类的方法表中, 另一个暴露给`Object-C`使用  
     > 在`Object-C`调用方法时, 会再调用`swift`定义的原有的方法
     >
-    > 如果是暴露给`Object-C`使用, 需要桥接, 类继承自`NSObject`
+    > `@objc`修饰后, 就可以通过`runtime API`获取对应的信息了, 如方法列表, 但如果需要给`Object-C`使用, 还需要继承自`NSObject`
 
 - `dynamic`
 
