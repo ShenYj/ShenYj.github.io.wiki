@@ -81,8 +81,9 @@
     * [ActiveLabel.swift](https://github.com/optonaut/ActiveLabel.swift) 支持Hashtags、Mentions、Links响应事件处理
     * [Parchment](https://github.com/rechsteiner/Parchment) 菜单
     * [BetterSegmentedControl](https://github.com/gmarm/BetterSegmentedControl) 分段控件
-    * [JXPagingView](https://github.com/pujiaxin33/JXPagingView) 
-类似微博主页、简书主页、QQ联系人页面等效果。多页面嵌套，既可以上下滑动，也可以左右滑动切换页面。支持HeaderView悬浮、支持下拉刷新、上拉加载更多
+    * [JXPagingView](https://github.com/pujiaxin33/JXPagingView)
+类似微博主页、简书主页、QQ联系人页面等效果。多页面嵌套，既可以上下滑动，也可以左右滑动切换页面。支持HeaderView悬浮、支持下拉刷新、上拉加载更多  
+    * [MFCard](https://github.com/MobileFirstInc/MFCard) 信用卡录入控件
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
@@ -107,6 +108,7 @@
     * [PopupDialog](https://github.com/Orderella/PopupDialog)
     * [Whisper](https://github.com/hyperoslo/Whisper) 使用简单、功能实用的消息及应用通知组件
     * [GSMessages](https://github.com/wxxsw/GSMessages)
+    * [CDAlertView](https://github.com/candostdagdeviren/CDAlertView) 高度可定制的Alertview
 
 * 性能分析
 
