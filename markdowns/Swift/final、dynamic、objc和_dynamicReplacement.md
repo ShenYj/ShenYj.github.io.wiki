@@ -1,6 +1,6 @@
 # final、dynamic、objc和_dynamicReplacement
 
-> 结构体的方法是静态调用(直接调用), 而类方法默认不加任何修饰是通过`sil-vtable`函数表来进行调度
+> 结构体的方法是静态调用(直接调用), 方法默认不加任何修饰是通过`sil-vtable`函数表来进行调度
 >
 > `Object-C`的分类方法会插入到类的方法表中, 而`Swift`的`extension`方法是静态调用(免去了`Object-C`插入扩展方法的异步操作, 理解为空间换取时间)
 >
@@ -14,17 +14,22 @@
 
 - `@objc`
 
-    标记暴露给`Object-C`, 被修饰的方法会生成两个方法, 一个默认存在`Swift`类的方法表中, 另一个暴露给`Object-C`使用
+    标记暴露给`Object-C`, 不会修改方法的调度方式, 仍为直接/静态调用
+
+    > 对编译器来说被修饰的方法会生成两个方法, 一个默认存在`Swift`类的方法表中, 另一个暴露给`Object-C`使用  
+    > 在`Object-C`调用方法时, 会再调用`swift`定义的原有的方法
+    >
+    > 如果是暴露给`Object-C`使用, 需要桥接, 类继承自`NSObject`
 
 - `dynamic`
 
-    被`dynamic`修饰的方法有了动态特性, 依旧是方发表调用  
+    被`dynamic`修饰的方法有了动态特性, 依旧是方法表调用(接/静态调用)  
 
     允许被交换调用(`@_dynamicReplacement(for: 方法名)`), 类似于`Object-C`的运行时方法动态交换
 
 - `@objc dynamic`
 
-    被`@objc dynamic`修饰后, 会变成动态转发
+    被`@objc dynamic`修饰后, 会变成动态消息转发
 
 - `@_dynamicReplacement`
 
