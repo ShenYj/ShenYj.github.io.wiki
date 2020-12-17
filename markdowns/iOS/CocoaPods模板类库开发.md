@@ -26,7 +26,13 @@ pod lib create LibName
 
 ## 2. `GitHub`新建同名仓库
 
-给本地项目通过`git remoe add origin 仓库地址`库或通过`GUI`来连接远程仓库
+- 给本地项目通过`git remoe add origin 仓库地址`库或通过`GUI`来连接远程仓库
+
+    e.g.
+
+    ```zsh
+    git remote add origin git@github.com:ShenYj/SBLibrary.git
+    ```
 
 ## 3. 在本地项目进行类库开发后
 
