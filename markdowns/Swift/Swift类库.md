@@ -125,6 +125,7 @@
 * Other
 
   * [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) log工具
+  * [RainbowSwift](https://github.com/onevcat/Rainbow) log工具
   * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) 应用内购
   * [XCGLogger](https://github.com/DaveWoodCom/XCGLogger) log输出 推荐
   * [Log](https://github.com/delba/Log) log输出
