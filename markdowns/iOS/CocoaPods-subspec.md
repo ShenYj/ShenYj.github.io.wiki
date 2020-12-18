@@ -1,0 +1,59 @@
+# CocoaPods-subspec
+
+以`SBLibrary`这个类库为例
+
+- 不使用`subspec`时`CocoaPods`集成类库后的目录结构
+
+    > ![without subspec](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/subspec/woSubspec.png?raw=true)
+
+- 使用`subspec`时`CocoaPods`集成类库后的目录结构
+
+    > ![with subspec](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/subspec/wSubspec.png?raw=true)
+
+***
+
+> 图片不稳定, 文本演示一下区别
+>
+> 当使用了`subspec`后, 项目中集成类库后的效果如下
+
+- 在我们的`Pods`项目中, `Pods/SBLibrary`真实路径是这样的
+
+```zsh
+.
+└── SBLibrary
+    └── Classes
+        └── Core
+            ├── FileManager+sbl.swift
+            └── Protocol
+                └── SandboxReadable.swift
+```
+
+- 在我们的`Pods`项目中, `Pods/SBLibrary`引用路径是这样的
+
+```zsh
+.
+Pods
+└── SBLibrary
+    └── Core
+        ├── FileManager+sbl.swift
+        └── SandboxReadable.swift
+```
+
+在做`framework`开的时候, 我的类库项目文件目录结构  
+  * 每个`subspec`一个独立文件夹管理  
+  * 每个`subspec`下可能还会根据功能等纬度拆分为各个文件夹存放文件
+    * 在真正项目中集成后, 会按照`subspec`压平, 每个`subspec`文件统一在一个文件夹中
+
+`subspec`的实现也很简单: [subspec](https://guides.cocoapods.org/syntax/podspec.html#subspec)
+
+- 关键参数设置示例
+
+```ruby
+  s.default_subspec = "Core"
+  s.requires_arc = true
+  
+  s.subspec "Core" do |ss|
+    ss.source_files = ['SBLibrary/Classes/Core/*.swift', 'SBLibrary/Classes/Core/Protocol/*.swift']
+    ss.framework  = "Foundation"
+  end
+```
