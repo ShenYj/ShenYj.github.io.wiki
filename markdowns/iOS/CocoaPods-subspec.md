@@ -48,12 +48,29 @@ Pods
 
 - 关键参数设置示例
 
-```ruby
-  s.default_subspec = "Core"
-  s.requires_arc = true
-  
-  s.subspec "Core" do |ss|
-    ss.source_files = ['SBLibrary/Classes/Core/*.swift', 'SBLibrary/Classes/Core/Protocol/*.swift']
-    ss.framework  = "Foundation"
-  end
-```
+  ```ruby
+    s.default_subspec = "Core"
+    s.requires_arc = true
+    
+    s.subspec "Core" do |ss|
+      ss.source_files = ['SBLibrary/Classes/Core/*.swift', 'SBLibrary/Classes/Core/Protocol/*.swift']
+      ss.framework  = "Foundation"
+    end
+
+    s.subspec "UI" do |ss|
+      ss.source_files = "SBLibrary/Classes/UI"
+      ss.framework  = "UIKit"
+    end
+  ```
+
+- 使用时, 安装指定模块
+
+  ```ruby
+  pod 'SBLibrary/UI'
+  ```
+
+- 指定要安装的子模块的集合
+
+  ```ruby
+  pod 'SBLibrary', :subspecs => ['Core', 'UI']
+  ```
