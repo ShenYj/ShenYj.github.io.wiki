@@ -12,8 +12,6 @@
   * [iPhone分辨率汇总](https://github.com/ShenYj/ShenYj.github.io/wiki/iPhone-分辨率汇总)
   * [Swift与OC桥接](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift与OC桥接)
   * [ios-minicap](https://github.com/ShenYj/ShenYj.github.io/wiki/ios-minicap)
-  * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
-  * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
 
 * Object-C
   
@@ -76,13 +74,19 @@
 
 * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
 * [工具箱](https://github.com/ShenYj/ShenYj.github.io/wiki/工具箱)
-* [UI自动化- UIRecorder](https://github.com/ShenYj/ShenYj.github.io/wiki/UIRecorder环境搭建和使用)
 * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
 * [Infer](https://github.com/ShenYj/ShenYj.github.io/wiki/Infer)
 * [LLDB](https://github.com/ShenYj/ShenYj.github.io/wiki/LLDB)
-* [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
-* [podfile和podfile.lock文件](https://github.com/ShenYj/ShenYj.github.io/wiki/podfile和podfile.lock文件)
-* [自动化测试框架](https://github.com/ShenYj/ShenYj.github.io/wiki/自动化测试框架)
+
+* 自动化
+  * [自动化测试框架](https://github.com/ShenYj/ShenYj.github.io/wiki/自动化测试框架)
+  * [UI自动化- UIRecorder](https://github.com/ShenYj/ShenYj.github.io/wiki/UIRecorder环境搭建和使用)
+
+* CocoaPods  
+  * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
+  * [podfile和podfile.lock文件](https://github.com/ShenYj/ShenYj.github.io/wiki/podfile和podfile.lock文件)
+  * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
+  * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
 
 ## TroubleShooting
 
