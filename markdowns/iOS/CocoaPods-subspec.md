@@ -112,3 +112,13 @@ Pods
 
 示例中每个`subspec`模块都需要依赖于三方库: `Moya`和`SwiftyJSON`
 同时`Core`又是我们类库中的核心, 其余两个都要基于`Core`
+
+私有库本地集成
+
+```ruby
+pod 'Componentization', :subspecs => ['Core', 'Course', 'IAP'], :path => '/Users/shenyj/Documents/Project/Componentization'
+```
+
+项目中`pod`集成后目录结构
+
+> ![subspec](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CocoaPods/subspec/pod_subspec.png?raw=true)
