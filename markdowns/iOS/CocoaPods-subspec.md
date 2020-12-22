@@ -74,3 +74,41 @@ Pods
   ```ruby
   pod 'SBLibrary', :subspecs => ['Core', 'UI']
   ```
+
+***
+
+- `subspec`依赖关系
+
+这里提到的依赖关系主要指的是我们自己开发的类库模块之间
+
+例如:
+
+```ruby
+  s.ios.deployment_target = '10.0'
+  s.swift_version = '5.0'
+  s.requires_arc = true
+  s.frameworks = 'Foundation', 'CFNetwork'
+  s.dependency 'Moya', '~> 14.0.0'
+  s.dependency 'SwiftyJSON', '~> 5.0.0'
+  s.default_subspec = "Core"
+  
+  # 核心库
+  s.subspec "Core" do |ss|
+    ss.source_files  = "Componentization/Classes/Core/"
+  end
+  
+  # 课程相关业务
+  s.subspec "Course" do |ss|
+    ss.source_files = "Componentization/Classes/Course/"
+    ss.exclude_files = ["Componentization/Classes/IAP/"]
+  end
+  
+  # 应用内购
+  s.subspec "IAP" do |ss|
+    ss.source_files = "Componentization/Classes/IAP/"
+    ss.dependency "Componentization/Core"
+  end
+```
+
+示例中每个`subspec`模块都需要依赖于三方库: `Moya`和`SwiftyJSON`
+同时`Core`又是我们类库中的核心, 其余两个都要基于`Core`
