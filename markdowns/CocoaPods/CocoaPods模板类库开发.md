@@ -34,6 +34,12 @@ pod lib create LibName
     git remote add origin git@github.com:ShenYj/SBLibrary.git
     ```
 
+    > 如果是私有库, 将仓库(索引库)添加到本地
+
+    ```zsh
+    git repo add LibName path
+    ```
+
 ## 3. 在本地项目进行类库开发后
 
 - 本地校验
@@ -55,6 +61,12 @@ pod lib create LibName
 ```zsh
 pod trunk push LibName.podspec
 ```
+
+  > 如果是私有库 (如果就在本项目目录下, 且当前目录下就有 podspec 文件, 则可省略为 `pod repo push <私有索引库名>`)
+
+  ```zsh
+  pod repo push LibName LibName.podspec
+  ```
 
 ***
 
