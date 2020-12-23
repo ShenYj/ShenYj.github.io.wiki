@@ -77,6 +77,22 @@ Pods
 
 ***
 
+- 在搜索类库时的展示也会显示出`Subspecs`
+
+```zsh
+-> SBLibrary (0.2.2)
+   A lightweight Basic library of Swift.
+   pod 'SBLibrary', '~> 0.2.2'
+   - Homepage: https://github.com/ShenYj/SBLibrary
+   - Source:   https://github.com/ShenYj/SBLibrary.git
+   - Versions: 0.2.2, 0.2.1, 0.1.1, 0.1.0 [trunk repo]
+   - Subspecs:
+     - SBLibrary/Core (0.2.2)
+     - SBLibrary/UI (0.2.2)
+```
+
+***
+
 - `subspec`依赖关系
 
 这里提到的依赖关系主要指的是我们自己开发的类库模块之间
