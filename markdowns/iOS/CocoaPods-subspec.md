@@ -100,7 +100,7 @@ Pods
   # 课程相关业务
   s.subspec "Course" do |ss|
     ss.source_files = "Componentization/Classes/Course/"
-    ss.exclude_files = ["Componentization/Classes/IAP/"]
+    ss.dependency "Componentization/Core"
   end
   
   # 应用内购
