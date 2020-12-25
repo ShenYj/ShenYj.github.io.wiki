@@ -65,7 +65,7 @@ pod trunk push LibName.podspec
   > 如果是私有库 (如果就在本项目目录下, 且当前目录下就有 podspec 文件, 则可省略为 `pod repo push <私有索引库名>`)
 
   ```zsh
-  pod repo push LibName LibName.podspec
+  pod repo push <私有索引库名> LibName.podspec
   ```
 
 ***
