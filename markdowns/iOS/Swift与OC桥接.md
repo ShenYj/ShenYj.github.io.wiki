@@ -20,6 +20,8 @@
 4. 这样就可以在Swift类中使用OC类了
 `lazy var person: Person = Person()`
 
+    > [Importing Objective-C into Swift](https://developer.apple.com/documentation/swift/imported_c_and_objective-c_apis/importing_objective-c_into_swift)
+
 ## OC项目中调用Swift类
 
 1. 还是在刚刚的Swift项目中,直接新建一个OC控制器类,将StoryBoard中初始控制器的身份检测器标识换成OC类
@@ -34,6 +36,7 @@
 4. 这样就可以在OC项目中使用Swift类了
 `Student *student = [[Student alloc] init];`
 
+    > [Importing Swift into Objective-C](https://developer.apple.com/documentation/swift/imported_c_and_objective-c_apis/importing_swift_into_objective-c)
 
 ## 如果手动创建桥接文件,需要手动配置路径(类似于PCH文件一样)
 
