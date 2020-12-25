@@ -2,7 +2,7 @@
 
     这篇笔记主要用来记录自己在实现开源库和私有库`CocoaPods`托管过程中
 
-    从产生疑问 `->` 最终理解 这一个过程的总结
+    从产生疑问 -> 最终理解 这一个过程的总结
 
 > 有关`pod lib`的基本使用, 参考 [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
 
