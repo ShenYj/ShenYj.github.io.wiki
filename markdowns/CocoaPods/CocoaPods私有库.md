@@ -100,6 +100,111 @@
 
 感觉这样结构上更加的清晰一些, 还能保证源码库内只存在源代码和资源文件, 不用存放记录不同版本的`podspec`文件
 
+## 其他差异
+
+- 比如没有将索引推送至`索引库`, 那么也就无法使用`pod search`
+
+- 索引库与源码库为相同的`git`仓库, 当添加到本地源后, 因为是相同仓库, 除了下载类库不同版本的`podspec`文件外, 还包含代码
+
+    ```zsh
+    .
+    ├── Componentization
+    │   ├── Assets
+    │   └── Classes
+    │       ├── Core
+    │       │   ├── xxx.swift
+    │       │   └── xxx.swift
+    │       ├── Course
+    │       │   ├── xxx.swift
+    │       │   └── xxx.swift
+    │       ├── IAP
+    │       │   ├── xxx.swift
+    │       │   └── xxx.swift
+    │       └── Record
+    │           ├── xxx.swift
+    │           └── xxx.swift
+    ├── Componentization.podspec
+    ├── Example
+    │   ├── Componentization
+    │   ├── Podfile
+    │   ├── Podfile.lock
+    │   ├── Pods
+    │   │   ├── Alamofire
+    │   │   │   ├── LICENSE
+    │   │   │   ├── README.md
+    │   │   │   └── Source
+    │   │   ├── HandyJSON
+    │   │   │   ├── LICENSE
+    │   │   │   ├── README.md
+    │   │   │   └── Source
+    │   │   │       ├── ...
+    │   │   ├── Local\ Podspecs
+    │   │   │   └── Componentization.podspec.json
+    │   │   ├── Manifest.lock
+    │   │   ├── Moya
+    │   │   │   ├── License.md
+    │   │   │   ├── Readme.md
+    │   │   │   └── Sources
+    │   │   │       └── ...
+    │   │   ├── Pods.xcodeproj
+    │   │   │   └── project.pbxproj
+    │   │   ├── RxSwift
+    │   │   │   
+    │   │   ├── SwifterSwift
+    │   │   │   ├── LICENSE
+    │   │   │   ├── README.md
+    │   │   │   └── Sources
+    │   │   │       └── ...
+    │   │   ├── SwiftyJSON
+    │   │   │   ├── LICENSE
+    │   │   │   ├── README.md
+    │   │   │   └── Source
+    │   │   │       └── ...
+    │   │   └── Target\ Support\ Files
+    │   │       ├── Alamofire
+    │   │       ├── Componentization
+    │   │       ├── HandyJSON
+    │   │       ├── Moya
+    │   │       ├── Pods-Componentization_Example
+    │   │       ├── Pods-Componentization_Tests
+    │   │       ├── RxSwift
+    │   │       ├── SwifterSwift
+    │   │       └── SwiftyJSON
+    │   └── Tests
+    │       ├── Info.plist
+    │       └── Tests.swift
+    ├── LICENSE
+    ├── README.md
+    └── _Pods.xcodeproj -> Example/Pods/Pods.xcodeproj
+    ```
+
+- 索引库与源码库为不同的`git`仓库, 那么本地索引库内不会包含源码, 更干净
+
+    比如我自己的私有索引库, 执行`pod add repo`添加源后本地的索引库路径下`/Users/shenyj/.cocoapods/repos/PrivateRepo`
+
+        ```zsh
+        .
+        ├── Componentization
+        │   └── 0.3.0
+        │       └── Componentization.podspec
+        └── README.md
+        ```
+    只有类库-> 版本 -> podspec文件
+
+    另外将`podspec`提交到索引库, 也可以使用`pod search`
+
+        -> Componentization (0.3.0)
+        网络层基础封装.
+        pod 'Componentization', '~> 0.3.0'
+        - Homepage: https://github.com/ShenYj/Componentization
+        - Source:   https://github.com/ShenYj/Componentization.git
+        - Versions: 0.3.0 [PrivateRepo repo]
+        - Subspecs:
+            - Componentization/Core (0.3.0)
+            - Componentization/Course (0.3.0)
+            - Componentization/Record (0.3.0)
+            - Componentization/IAP (0.3.0)
+
 - [x] 3.  基于`CocoaPods`的组件化, `pod repo push`这一步到底需不需要  
 
 对`CocoaPods`的使用理解还不够透彻, 如有错误还请及时指出
