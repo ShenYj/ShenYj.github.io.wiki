@@ -78,7 +78,7 @@
 
 比如我每个仓库既是源码库又是索引库
 
-> 方式一: 知名仓库地址
+> 方式一: 指明仓库地址
 
     pod 'SBLibrary', :git => 'https://github.com/ShenYj/SBLibrary.git'
 
