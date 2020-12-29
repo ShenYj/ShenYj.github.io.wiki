@@ -89,7 +89,7 @@
     pod 'SBLibrary'
     ...
 
-> 而单独设置一个索引库的情况下
+> 而单独设置一个索引库的情况下(当然这些私有库都已经被索引源锁托管)
 
     source 'https://github.com/ShenYj/PrivateRepo.git'
 
@@ -98,7 +98,7 @@
     pod 'private2'
     pod 'private2'
 
-感觉这样结构上更加的清晰一些, 还能保证源码库内只存在源代码和资源文件, 不用存放记录不同版本的`podspec`文件
+感觉这样结构上更加的清晰一些, 私有库多体现更明显, 还能保证源码库内只存在源代码和资源文件, 不用存放记录不同版本的`podspec`文件
 
 ## 其他差异
 
@@ -182,13 +182,12 @@
 
     比如我自己的私有索引库, 执行`pod add repo`添加源后本地的索引库路径下`/Users/shenyj/.cocoapods/repos/PrivateRepo`
 
-        ```zsh
         .
         ├── Componentization
         │   └── 0.3.0
         │       └── Componentization.podspec
         └── README.md
-        ```
+
     只有类库-> 版本 -> podspec文件
 
     另外将`podspec`提交到索引库, 也可以使用`pod search`
