@@ -206,4 +206,6 @@
 
 - [x] 3.  基于`CocoaPods`的组件化, `pod repo push`这一步到底需不需要  
 
+> 补充: 如果公司内部仓库为`http`, 最后`push`环节增加`--allow-warnings`即可
+
 对`CocoaPods`的使用理解还不够透彻, 如有错误还请及时指出
