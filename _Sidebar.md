@@ -96,6 +96,7 @@
     * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
     * [CocoaPods私有库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods私有库)
     * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
+    * [CocoaPods-Package](https://github.com/ShenYj/ShenYj.github.io/wiki/cocoapods-packager)
 
 * TroubleShooting
   * [Xcode 11 + OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)

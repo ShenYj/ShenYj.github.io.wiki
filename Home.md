@@ -89,6 +89,7 @@
   * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
   * [CocoaPods私有库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods私有库)
   * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
+  * [CocoaPods-Package](https://github.com/ShenYj/ShenYj.github.io/wiki/cocoapods-packager)
 
 ## TroubleShooting
 
