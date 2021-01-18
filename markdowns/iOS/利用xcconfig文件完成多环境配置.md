@@ -75,6 +75,12 @@
 
     刚刚`Config-MultiEnvByXCConfig.Release.xcconfig`同步生效了, 因为只设置了一个`xcconfig`文件, 对比`Debug`中是没有包含的
 
+    > 并且支持条件参数
+    >
+    ```Objc
+    OTHER_LDFLAGS[config=Debug][sdk=iphonesimulator*][arch=x86_64]=-framework "AFNetworking"
+    ```
+
 ***
 
 ## 四、`xcconfig`冲突
