@@ -13,6 +13,7 @@
   * [Swift与OC桥接](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift与OC桥接)
   * [ios-minicap](https://github.com/ShenYj/ShenYj.github.io/wiki/ios-minicap)
   * [宏定义中的`#`和`##`操作符](https://github.com/ShenYj/ShenYj.github.io/wiki/宏定义中的%23%23操作符)
+  * [多环境配置](https://github.com/ShenYj/ShenYj.github.io/wiki/多环境配置)
 
   </details>
 
