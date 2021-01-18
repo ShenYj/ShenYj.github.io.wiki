@@ -46,3 +46,7 @@
 > 不足之处
 >
 > 还是需要在`Project`、`build settings`下做配置, 比如在引入三方库, 配置`Framework Search Paths`等
+
+***
+
+下一篇: [利用`xcconfig`文件完成多环境配置](https://github.com/ShenYj/ShenYj.github.io/wiki/利用xcconfig文件完成多环境配置)

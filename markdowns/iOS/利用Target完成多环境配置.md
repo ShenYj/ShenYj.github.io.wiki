@@ -52,3 +52,7 @@
 > 方案不足之处:
 >
 > 配置零散, 尤其是在为`Target`设置不同环境变量(自定义宏)时
+
+***
+
+下一篇: [利用`Scheme`完成多环境配置](https://github.com/ShenYj/ShenYj.github.io/wiki/利用Scheme完成多环境配置)
