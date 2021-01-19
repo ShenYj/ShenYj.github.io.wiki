@@ -124,3 +124,10 @@ OTHER_LDFLAGS = $(inherited) -framework "AFNetworking"
 ```
 
 > 注意谁才是最终在`Project`-`Configurations`中的选中的`xcconfig`
+
+## 五、优先级（由高到低）
+
+1. 手动配置`Target Build Settings`
+2. `Target`中配置的`xcconfig`文件
+3. 手动配置`Project Build Settings`
+4. `Project`中配置的`xcconfig`文件
