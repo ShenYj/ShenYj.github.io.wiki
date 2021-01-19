@@ -127,6 +127,8 @@
 
 3. 回到`xcode`项目编译指定了`xcconfig`的`scheme`, 可以看到终端输入了内容
 
+    > ![iterm2](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/shell-log.png?raw=true)
+
     - 结果等同于在终端中手动执行
 
         ```zsh
@@ -136,3 +138,22 @@
         操作的意义在于实现了自动化
 
     通过`xcconfig`来调整参数, 执行编译可以完成每一次的调试
+
+4. 刚刚在`xcconfig`中写死了一个路径下的`macho`文件来进行调试, `xcode`为我们提供的环境变量, 利用环境变量稍加优化, 实现为当前项目生成的`macho`文件进行调试
+
+    ```Objc
+    MACHO_PATH = ${BUILD_DIR}/${CONFIGURATION}/${EFFECTIVE_PLATFORM_NAME}/*
+    CMD = nm
+    CMD_FLAG = -pa ${MACHO_PATH}
+    TTY = /dev/ttys002
+    ```
+
+    - 环境变量说明
+
+        `${BUILD_DIR}`                  当前编译的路径     .../Build  
+        `${CONFIGURATION}`              Build/Products  
+        `${EFFECTIVE_PLATFORM_NAME}`    可执行文件的路径 (Build/Products/Debug)
+
+    - 脚本的执行顺序, 在签名以前
+
+    > ![build](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/build-run-script-order.png?raw=true)
