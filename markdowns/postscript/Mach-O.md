@@ -8,6 +8,8 @@
 
 - `mach-o` = 文件配置(`Mach header`) + 二进制代码
 
+- [Mac OS X ABI Mach-O File Format Reference](https://web.archive.org/web/20090901205800/http://developer.apple.com/mac/library/documentation/DeveloperTools/Conceptual/MachORuntime/Reference/reference.html)
+
 ## 可执行文件调用过程
 
 1. 调用`fork`函数，创建一个`process`
@@ -17,3 +19,14 @@
 
     1. 将文件加载到内存
     2. 开始分析`Mach-O`中的`mach_header`，以确认它是有效的`Mach-O`文件
+
+***
+
+虽然`macOS`系统使用了很多UNIX上的特性，但它并没有使用ELF作为系统的可执行文件格式，而是使用自家独创的Mach-O文件格式。
+
+苹果一路走来支持的CPU及硬件平台变化较大, 从`PowerPC平台` -> `x86` -> `ARM`、`x86-64`
+
+为了解决软件在多个硬件平台上的兼容性问题，苹果开发了一个通用的二进制文件格式（Universal Binary）。
+又称为胖二进制（Fat Binary），通用二进制文件中将多个支持不同CPU架构的二进制文件打包成一个文件，系统在加载运行该程序时，会根据通用二进制文件中提供的多个架构来与当前系统平台做匹配，运行适合当前系统的那个版本。
+
+通用二进制的“通用”不止针对可以直接运行的可执行程序，系统中的动态库dylib、静态库.a文件以及框架等都可以是通用二进制文件，对它们也可以同样使用lipo命令来进行管理。
