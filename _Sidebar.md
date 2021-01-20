@@ -17,6 +17,7 @@
   * [Xcode与终端交互](https://github.com/ShenYj/ShenYj.github.io/wiki/Xcode与终端交互)
   * [剥离符号表strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
   * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
+  * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
 
   </details>
 
