@@ -6,11 +6,11 @@
 `Mach-O`格式用来替代`BSD`系统的`a.out`格式。  
 `Mach-O`文件格式保存了在 编译过程和链接过程中产生的机器代码和数据，从而为静态链接和动态 链接的代码提供了单一文件格式。
 
-- `mach-o` = 文件配置(`Mach header`) + 二进制代码
+- `mach-o` = 文件配置(`Mach header`) + 二进制代码 (bss段、data段、text段)
 
 - [Mac OS X ABI Mach-O File Format Reference](https://web.archive.org/web/20090901205800/http://developer.apple.com/mac/library/documentation/DeveloperTools/Conceptual/MachORuntime/Reference/reference.html)
 
-## 可执行文件调用过程
+## [可执行文件调用过程](https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/MachOTopics/1-Articles/executing_files.html#//apple_ref/doc/uid/TP40001829-97047-TPXREF111)
 
 1. 调用`fork`函数，创建一个`process`
 2. 调用`execve`或其衍生函数，在该进程上加载，执行我们的`Mach-O`文件

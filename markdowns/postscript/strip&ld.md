@@ -52,3 +52,11 @@ OTHER_LDFLAGS = -Xlinker -S
 > ![OTHER_LDFLAGS = -Xlinker -S](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/OTHER_LDFLAGS-XLinker-S.png?raw=true)
 
 明显输出信息减少, 通过链接器控制了目标文件中的符号信息(`-S`:调试信息不放入目标文件)
+
+***
+
+## 符号可见处理时机排序
+
+1. `Xcode`设置中的`-O1` `-Oz`编译优化选项, 生成`.o`文件时的优化  
+2. dead code strip 死代码剥离 链接过程中  
+3. strip 剥离符号 生成`Mach-O`过程中  

@@ -56,4 +56,8 @@
 
 ***
 
+## 参考资料
+
+[使用 Xcode 的 Target 区分开发和生产环境 、 关于管理多个 Target 的一些注意事项](https://swift.gg/2016/04/22/using-xcode-targets/)
+
 下一篇: [利用`Scheme`完成多环境配置](https://github.com/ShenYj/ShenYj.github.io/wiki/利用Scheme完成多环境配置)
