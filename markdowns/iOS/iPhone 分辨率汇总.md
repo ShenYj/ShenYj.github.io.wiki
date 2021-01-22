@@ -37,4 +37,4 @@
   
 - 从`iPhone 11`这一代机型中, `iPhone 11`的`statusBar`高度由`44`调整到`48`, 其余两款仍然是`44`
 
-- 从`iPhone 12`这一代机型中, `iPhone 12 mini`的`statusBar`高度调整为`44`, 其余三款调整为`47`
+- 从`iPhone 12`这一代机型中, <del>`iPhone 12 mini`的`statusBar`高度调整为`44`, 其余三款调整为`47`</del> `statusBar`高度调整为`44`
