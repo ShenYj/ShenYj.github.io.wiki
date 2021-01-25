@@ -18,13 +18,13 @@
   * [剥离符号表strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
   * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
   * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
-  * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool查看Mach-O)
+  * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)
 
   </details>
 
   <!-- 静态库、动态库相关 -->
   <details><summary>静态库、动态库</summary>
-  
+
   * [静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/静态库)
   * [脱离xcode使用clang编译.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/脱离xcode使用clang链接.a静态库)
   * [什么是.o文件的合集](https://github.com/ShenYj/ShenYj.github.io/wiki/什么是.o文件的合集)

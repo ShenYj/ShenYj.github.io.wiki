@@ -18,7 +18,7 @@
   * [剥离符号表strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
   * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
   * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
-  * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool查看Mach-O)
+  * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)
 
 <!-- 静态库、动态库相关 -->
 * 静态库、动态库相关
