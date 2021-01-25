@@ -28,6 +28,7 @@
   * [ar生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar生成.a静态库)
   * [什么是.o文件的合集](https://github.com/ShenYj/ShenYj.github.io/wiki/什么是.o文件的合集)
   * [ar和libtool合并.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar和libtool合并.a静态库)
+  * [手动将.a包装成Framework静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/framework静态库)
 
 * Object-C
   
