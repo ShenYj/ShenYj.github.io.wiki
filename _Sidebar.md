@@ -29,7 +29,7 @@
   * [脱离xcode使用clang编译.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/脱离xcode使用clang链接.a静态库)
   * [ar生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar生成.a静态库)
   * [什么是.o文件的合集](https://github.com/ShenYj/ShenYj.github.io/wiki/什么是.o文件的合集)
-  * [.a静态库合并](https://github.com/ShenYj/ShenYj.github.io/wiki/.a静态库合并)
+  * [ar和libtool合并.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar和libtool合并.a静态库)
 
   </details>
 
