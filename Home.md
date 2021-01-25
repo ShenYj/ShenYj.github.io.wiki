@@ -24,7 +24,7 @@
 * 静态库、动态库相关
 
   * [静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/静态库)
-  * [脱离xcode使用clang编译.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/脱离xcode使用clang链接.a静态库)
+  * [使用`clang`链接`.a`静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/脱离xcode使用clang链接.a静态库)
   * [什么是.o文件的合集](https://github.com/ShenYj/ShenYj.github.io/wiki/什么是.o文件的合集)
   * [ar查看.a静态库.o合集](https://github.com/ShenYj/ShenYj.github.io/wiki/ar查看.a静态库包含的目标文件)
   * [ar生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar生成.a静态库)
