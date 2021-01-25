@@ -24,10 +24,11 @@
 
   <!-- 静态库、动态库相关 -->
   <details><summary>静态库、动态库</summary>
-
+  
+  * [静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/静态库)
   * [脱离xcode使用clang编译.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/脱离xcode使用clang链接.a静态库)
   * [什么是.o文件的合集](https://github.com/ShenYj/ShenYj.github.io/wiki/什么是.o文件的合集)
-  
+
   </details>
 
   <!-- Object-C相关 -->
