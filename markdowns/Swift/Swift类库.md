@@ -96,6 +96,7 @@
   * 加载指示、HUD
     * [NVActivityIndicatorView](https://github.com/ninjaprox/NVActivityIndicatorView) 加载指示器
     * [Toast](https://github.com/scalessec/Toast-Swift)
+    * [LiquidLoader](https://github.com/yoavlt/LiquidLoader)
 
   * 弹层视图
     * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit) 提供了多种丰富样式的弹层
