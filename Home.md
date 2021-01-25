@@ -20,6 +20,10 @@
   * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
   * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool查看Mach-O)
 
+<!-- 静态库、动态库相关 -->
+* 静态库、动态库相关
+  * [脱离xcode使用clang编译.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/脱离xcode使用clang链接.a静态库)
+
 * Object-C
   
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)

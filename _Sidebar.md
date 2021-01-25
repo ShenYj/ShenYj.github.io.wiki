@@ -21,13 +21,22 @@
   * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool查看Mach-O)
 
   </details>
+  
+  <!-- 静态库、动态库相关 -->
+  <details><summary>静态库、动态库</summary>
 
+  * [脱离xcode使用clang编译.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/脱离xcode使用clang链接.a静态库)
+
+  </details>
+
+  <!-- Object-C相关 -->
   <details><summary>Object-C</summary>
 
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
 
   </details>
 
+  <!-- Swift相关 -->
   <details><summary>Swift</summary>
 
   * [权限控制](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-权限)
