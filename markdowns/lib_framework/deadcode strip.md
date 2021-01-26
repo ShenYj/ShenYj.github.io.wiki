@@ -1,6 +1,6 @@
 # deadcode strip
 
-- 死代码剥离
+- 死代码剥离, 作用与链接静态库
 
 作用效果及作用时机探究
 
@@ -219,11 +219,10 @@
 
 - 例如在我们使用分类的情况下, `deadcode strip`发生在链接环节, 而分类在运行时决议, 通过设置`-ObjC`就是告诉链接器不要剥离
 
-- `ld`(链接器)提供的参数
+- `ld`(链接器)提供的参数 (静态库)
     - `-all_load`: Loads all members of static archive libraries.
     - `-ObjC`: Loads all members of static archive libraries that implement an Objective-C class or category.
-    - `-force_load`: path_to_archive Loads all members of the specified static archive library.  Note: 
-    - `-all_load`: forces all members of all archives to be loaded.  This option allows you to target a specific archive.
+    - `-force_load`: path_to_archive Loads all members of the specified static archive library.  Note: `-all_load`: forces all members of all archives to be loaded.  This option allows you to target a specific archive.
     - `-noall_load`: This is the default.  This option is obsolete.
 
 - 通过`xcconfig`来取代`build settings`设置
