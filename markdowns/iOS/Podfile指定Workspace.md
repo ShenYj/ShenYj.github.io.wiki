@@ -130,3 +130,5 @@
         - `xcodeproj`在`CocoaPods 1.0`下过期, 在之后版本使用`project`
 
 4. 执行`pod install`完成配置
+
+- 配置完`CocoaPods`后会发现主工程有两个引用, 而且不论将`Podfile`放在`.xcworkspace`下还是主工程目录内, 都会这样, 手动删除一个即可
