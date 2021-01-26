@@ -34,7 +34,6 @@
   * [ar生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar生成.a静态库)
   * [ar和libtool合并.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar和libtool合并.a静态库)
   * [手动将.a包装成Framework静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/framework静态库)
-  * [deadcode-strip](https://github.com/ShenYj/ShenYj.github.io/wiki/deadcode-strip)
 
   </details>
 
