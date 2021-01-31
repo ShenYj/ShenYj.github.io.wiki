@@ -40,6 +40,9 @@
       * [ar查看.a静态库.o合集](https://github.com/ShenYj/ShenYj.github.io/wiki/ar查看.a静态库包含的目标文件)
       * [ar和libtool合并.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar和libtool合并.a静态库)
       * [手动将.a包装成Framework静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/framework静态库)
+    * 链接静态库的优化
+      * [deadcode strip](https://github.com/ShenYj/ShenYj.github.io/wiki/deadcode-strip)
+      * [Other Linker Flags (OTHER_LDFLAGS)]()
 
   </details>
 
