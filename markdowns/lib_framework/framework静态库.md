@@ -1,12 +1,10 @@
 # Framework静态库
 
-在`Mac OS/iOS`平台, `Framework`实际上是一种打包方式, 将库的二进制文件、头文件和有关的资源文件打包到一起, 方便管理和分发.
-
-`Framework`和系统的`UIKit.Framework`还是有很大区别的. 系统的`Framework`不需要拷贝到目标程序中, 我们自己做出来的`Framework`哪怕是动态的, 字后也还是要拷贝到`App`中(`App`和`Extension`的`Bundle`是共享的), 因此苹果又把这种`Framework`成为`Embedded Framework`.
+> 既然`.a`是`.o`的集合, `.framework`是`.a`的包装, 那么说明`.a`就是`.framework`的核心
 
 ***
 
-## 手动将`.a`包装成一个`Framework`静态库
+## 探究: 手动将`.a`包装成一个`Framework`静态库
 
 ### 一、准备
 
