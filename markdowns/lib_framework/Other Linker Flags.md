@@ -2762,3 +2762,32 @@
     100003266:	ba ba 02 00 00	movl	$698, %edx
     10000326b:	e8 06 00 00 00	callq	0x100003276 ## symbol stub for: ___assert_rtn
     ```
+
+***
+
+### 实际开发关联
+
+- 例如在我们使用分类的情况下, 通过设置`-ObjC`就是告诉链接器不要剥离代码
+
+    - 通过`xcconfig`来取代`build settings`设置
+
+        ```zsh
+        // 都不要剥离
+        OTHER_LDFLAGS=Xlinker -all_load
+        ```
+
+        ```zsh
+        // OC相关的代码不要剥离, 其他的该剥离剥离
+        OTHER_LDFLAGS=Xlinker -Objc
+        ```
+
+        ```zsh
+        // 指定哪些静态库不要剥离, 所以需要配置静态库路径
+        OTHER_LDFLAGS=Xlinker -force_load
+        LGSTATIC_FRAMEWORK_PATH=${BUILD_DIR}/${CONFIGURATION}${EFFECTIVE_PLATFORM_NAME}/xxxStaticFramework.framework/xxxFramework
+        ```
+
+        - 其中`Xlinker`的作用
+
+            - `OTHER_LDFLAGS`通过`clang`给`ld`传递参数  
+            - 并不是给`clang`的参数, `clang`没有这些参数(`-ObjC`...), 通过`Xlinker`告诉`clang`传递给`ld`
