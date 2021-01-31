@@ -23,17 +23,17 @@
 
 - `OCTest.m`
 
-    - 作为演示的静态库, 里面只提供了一个方法
+  - 作为演示的静态库, 里面只提供了一个方法
 
-        ```Objc
-        - (void)test:(_Nullable id)example {
-            NSLog(@"__TestExample");
-        }
-        ```
+    ```Objc
+    - (void)test:(_Nullable id)example {
+        NSLog(@"__TestExample");
+    }
+    ```
 
 - `test.m`代码
 
-    - 导入了`OCTest.h`, 但是并没有使用其任何功能(特意注释了代码来强调)  
+  - 导入了`OCTest.h`, 但是并没有使用其任何功能(特意注释了代码来强调)  
 
     ```Objc
     #import <Foundation/Foundation.h>
@@ -45,7 +45,6 @@
         NSLog(@"testApp ------");
         return 0;
     }
-
     ```
 
 - 外层的`build.sh`用来快速实现`libOCTest.a`链接, 并生成一个`test`的可执行文件
@@ -205,6 +204,7 @@
 > 所以没有被使用的静态库不会被链接到可执行文件中
 
 - 链接器为我们提供的参数
+
     - `-all_load`: Loads all members of static archive libraries.
     - `-ObjC`: Loads all members of static archive libraries that implement an Objective-C class or category.
     - `-force_load`: path_to_archive Loads all members of the specified static archive library.  Note: `-all_load`: forces all members of all archives to be loaded.  This option allows you to target a specific archive.
