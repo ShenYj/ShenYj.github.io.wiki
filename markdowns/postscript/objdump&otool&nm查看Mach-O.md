@@ -39,7 +39,8 @@
 
     - [Ag](https://github.com/ggreer/the_silver_searcher)
 
-        终端字符搜索神器，快而准，格式又美观，无敌
+        终端字符搜索神器，快而准，格式又美观，无敌  
+        [三方总结帮助文档](https://www.cnblogs.com/michael-xiang/p/10466890.html)
 
 ***
 
