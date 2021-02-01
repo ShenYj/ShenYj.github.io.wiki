@@ -131,6 +131,6 @@
 * [ObjectMapper + RealmSwift](https://github.com/ShenYj/ShenYj.github.io/wiki/ObjectMapper-RealmSwift)
 * [GitHub图片不显示](https://github.com/ShenYj/ShenYj.github.io/wiki/GitHub图片不显示)
 
-## 外部连接
+## 外部链接
 
 * [linux-ln](https://wangchujiang.com/linux-command/c/ln.html)
