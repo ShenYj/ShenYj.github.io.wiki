@@ -36,8 +36,8 @@ OTHER_LDFLAGS = -Xlinker -S
 
 - 命令补充
 
-    - `Xlinker`: 实际上执行的是`clang`的命令, 后面的参数传给`ld`  
-    - `-S`: 链接时不要将`debug information`放入到输出的文件中 (效果相当于`strip`)
+  - `Xlinker`: 实际上执行的是`clang`的命令, 后面的参数传给`ld`  
+  - `-S`: 链接时不要将`debug information`放入到输出的文件中 (效果相当于`strip`)
 
 编译后, 查看`xcode`-`Build Settings`设置
 
@@ -60,3 +60,9 @@ OTHER_LDFLAGS = -Xlinker -S
 1. `Xcode`设置中的`-O1` `-Oz`编译优化选项, 生成`.o`文件时的优化  
 2. `dead code strip` 死代码剥离 链接过程中  
 3. `strip` 剥离符号 生成`Mach-O`过程中  
+
+```zsh
+strip -x：除了全局符号都可以移除 （动态库使用）
+strip -S：移除调试符号（静态库使用） 
+strip：除了间接符号表中使用的符号，其他符号都移除（上架App使用）
+```
