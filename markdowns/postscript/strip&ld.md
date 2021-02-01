@@ -59,7 +59,7 @@ OTHER_LDFLAGS = -Xlinker -S
 
 1. `Xcode`设置中的`-O1` `-Oz`编译优化选项, 生成`.o`文件时的优化  
 2. `dead code strip` 死代码剥离 链接过程中  
-3. `strip` 剥离符号 生成`Mach-O`过程中  
+3. `strip` 剥离符号 已经生成`Mach-O`, 再去剥离 + 签名
 
 ```zsh
 strip -x：除了全局符号都可以移除 （动态库使用）
