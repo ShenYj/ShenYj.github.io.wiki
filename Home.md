@@ -39,9 +39,12 @@
       * [ar和libtool合并.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar和libtool合并.a静态库)
       * [手动将.a包装成Framework静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/framework静态库)
     * 链接静态库的优化
-      * [Other Linker Flags (OTHER_LDFLAGS)](https://github.com/ShenYj/ShenYj.github.io/wiki/Other-Linker-Flags)
+      * [Code Generation Options](https://github.com/ShenYj/ShenYj.github.io/wiki/Code-Generation-Options)
       * [deadcode strip](https://github.com/ShenYj/ShenYj.github.io/wiki/deadcode-strip)
-      * Link-Time Optimization
+      * [strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
+
+      * [Other Linker Flags (OTHER_LDFLAGS)](https://github.com/ShenYj/ShenYj.github.io/wiki/Other-Linker-Flags)
+      * [Link-Time Optimization](https://www.llvm.org/docs/LinkTimeOptimization.html)
 
 * Object-C
   
