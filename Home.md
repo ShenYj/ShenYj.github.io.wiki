@@ -5,6 +5,8 @@
 
 * 系统、底层
   * [编译器介绍](https://github.com/ShenYj/ShenYj.github.io/wiki/编译器)
+  * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
+  * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
 
 ## Apple
 
@@ -16,15 +18,12 @@
   * [DarkMode模式切换自动Log](https://github.com/ShenYj/ShenYj.github.io/wiki/TraitCollectionChange)
   * [iPhone分辨率汇总](https://github.com/ShenYj/ShenYj.github.io/wiki/iPhone-分辨率汇总)
   * [Swift与OC桥接](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift与OC桥接)
-  * [ios-minicap](https://github.com/ShenYj/ShenYj.github.io/wiki/ios-minicap)
   * [宏定义中的`#`和`##`操作符](https://github.com/ShenYj/ShenYj.github.io/wiki/宏定义中的%23%23操作符)
   * [多环境配置](https://github.com/ShenYj/ShenYj.github.io/wiki/多环境配置)
   * [已有.xcodeproj集成.xcworkspace](https://github.com/ShenYj/ShenYj.github.io/wiki/已有.xcodeproj集成.xcworkspace)
   * [.xcworkspace集成CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/Podfile指定Workspace)
   * [Xcode与终端交互](https://github.com/ShenYj/ShenYj.github.io/wiki/Xcode与终端交互)
   * [剥离符号表strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
-  * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
-  * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
   * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)
   * [终端lldb环境运行可执行文件](https://github.com/ShenYj/ShenYj.github.io/wiki/lldb运行可执行文件)
 
@@ -112,6 +111,7 @@
 
 * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
 * [工具箱](https://github.com/ShenYj/ShenYj.github.io/wiki/工具箱)
+* [ios-minicap](https://github.com/ShenYj/ShenYj.github.io/wiki/ios-minicap)
 * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
 * [Infer](https://github.com/ShenYj/ShenYj.github.io/wiki/Infer)
 * [LLDB](https://github.com/ShenYj/ShenYj.github.io/wiki/LLDB)
