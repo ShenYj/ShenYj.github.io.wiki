@@ -1,13 +1,6 @@
 
 # 学习笔记
 
-## 扩展
-
-* 系统、底层
-  * [编译器介绍](https://github.com/ShenYj/ShenYj.github.io/wiki/编译器)
-  * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
-  * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
-
 ## Apple
 
 * Common
@@ -128,6 +121,13 @@
   * [CocoaPods私有库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods私有库)
   * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
   * [CocoaPods-Package](https://github.com/ShenYj/ShenYj.github.io/wiki/cocoapods-packager)
+
+## 扩展
+
+* 系统、底层
+  * [编译器介绍](https://github.com/ShenYj/ShenYj.github.io/wiki/编译器)
+  * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
+  * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
 
 ## TroubleShooting
 
