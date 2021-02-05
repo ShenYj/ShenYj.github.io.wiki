@@ -88,3 +88,7 @@
 如果你本地没有`CMake`和`Ninja`两个编译环境, 并且安装失败或者是`CMake`编译阶段频繁失败, 可以使用我提供的编译好的`0.15.0`版本
 
 我已经`Fork`了`OCLint`仓库, [仓库地址](https://github.com/ShenYj/oclint) 并新建了一个`feature/0.15.0`的分支, 默认`build`被设置了忽略, 为了更明显的辨认, 我将文件夹名称改为`oclint-0.15.0-build`, 名称可以任意修改, 关键是环境路径一定要设置正确.
+
+## Releasing OCLint 20.11
+
+`Nov 18, 2020`更新 [v20.11](https://oclint.org/news/2020/11/18/release-20-11.html)
