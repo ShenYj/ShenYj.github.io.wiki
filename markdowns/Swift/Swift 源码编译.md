@@ -2,12 +2,12 @@
 
 ## 编译环境
 
-- `Big Sur` `11.0.1(20B29)`
-- `Python3` `3.8.5`
-- `CMake` `3.18.2`
-- `Ninja` `1.10.1`
+- `Big Sur` `11.2(20D64)`
+- `Python3` `3.9.1`
+- `CMake` `3.19.3`
+- `Ninja` `1.10.2`
 - `Sccache` `0.2.13` (可选)
-- `Xcode` `12.3(12C33)`
+- `Xcode` `12.4(12D4e)`
 
     > 第一次编译失败, CMake 版本为`3.17.2`, 之前本地编译OCLint时安装的一个版本, 如果编译的是更新的源码, 注意版本; Xcode版本与Swift源码版本有所要求, 版本不匹配会编译失败, 比如遇到什么指令集错误, Xcode内置SDK...; 其他工具不要求版本
     >
@@ -139,9 +139,35 @@
     | `-x`  |`--xcode`             | use CMake's Xcode generator                    |
     | `-h`  |`--help`              | help                           |
 
-    此处省略一亿个字, 期间我也失败过
+    此处省略一亿个字, 期间我也失败过, 提示某些`C++`函数找不到...
 
 4. 使用`VSCode`来调试`Swift`
 
     - 先给`VSCode`安装`CodeLLDB`插件
     - 配置`launch.json`文件
+        - 用`VS Code`打开`swift-source`文件夹, 点击`运行`->`要自定义运行和调试创建launch.json文件`->`LLDB`
+        - 默认添加后参数
+
+            ```json
+            {
+                // 使用 IntelliSense 了解相关属性。 
+                // 悬停以查看现有属性的描述。
+                // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+                "version": "0.2.0",
+                "configurations": [
+                
+                    {
+                        "type": "lldb",
+                        "request": "launch",
+                        "name": "Debug",
+                        "program": "${workspaceFolder}/build/Ninja-ReleaseAssert+stdlib-DebugAssert/swift-macosx-x86_64/bin/swift",
+                        "args": [],
+                        "cwd": "${workspaceFolder}"
+                    }
+                ]
+            }
+            ```
+
+        - 将`<your program>` 改成 `build/Ninja-ReleaseAssert+stdlib-DebugAssert/swift-macosx-x86_64/bin/swift` 保存后运行
+
+> [参考链接](https://blog.csdn.net/nsf724947554/article/details/110784648)
