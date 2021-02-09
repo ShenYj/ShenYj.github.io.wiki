@@ -129,6 +129,7 @@
   * [RainbowSwift](https://github.com/onevcat/Rainbow) log工具
   * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) 应用内购
   * [XCGLogger](https://github.com/DaveWoodCom/XCGLogger) log输出 推荐
+  * [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) log工具 star 12k+
   * [Log](https://github.com/delba/Log) log输出
   * [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) 设计模式
   * [BlueSocket](https://github.com/Kitura/BlueSocket) Socket framework for Swift
