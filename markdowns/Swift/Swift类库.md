@@ -71,6 +71,7 @@
   * [FSPagerView](https://github.com/WenchaoD/FSPagerView) 分页、轮播、引导页等
   * [DNSPageView](https://github.com/Danie1s/DNSPageView) 轻量级的分页
   * [JXMarqueeView](https://github.com/pujiaxin33/JXMarqueeView) 跑马灯
+  * [WhatsNewKit](https://github.com/SvenTiigi/WhatsNewKit) 新特性页面
 
   * 控件库
     * [PhoneNumberKit](https://github.com/marmelroy/PhoneNumberKit) 专门针对电话号码格式做的一个输入框
@@ -84,6 +85,8 @@
     * [JXPagingView](https://github.com/pujiaxin33/JXPagingView)
 类似微博主页、简书主页、QQ联系人页面等效果。多页面嵌套，既可以上下滑动，也可以左右滑动切换页面。支持HeaderView悬浮、支持下拉刷新、上拉加载更多  
     * [MFCard](https://github.com/MobileFirstInc/MFCard) 信用卡录入控件
+
+    * [WCLShineButton](https://github.com/imwcl/WCLShineButton) 一个特效按钮, 适合于点赞收藏赞
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
