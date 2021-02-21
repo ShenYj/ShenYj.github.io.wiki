@@ -76,10 +76,12 @@
   * 控件库
     * [PhoneNumberKit](https://github.com/marmelroy/PhoneNumberKit) 专门针对电话号码格式做的一个输入框
     * [TextFieldEffects](https://github.com/raulriera/TextFieldEffects) 具有非常多、非常nice的输入框视图
+    * [AttributedTextView](https://github.com/evermeer/AttributedTextView)
     * [SkyFloatingLabelTextField](https://github.com/Skyscanner/SkyFloatingLabelTextField) 类似于OC的JVFloatLabeledTextField，编辑就会出现浮动的提示label
     * [InputBarAccessoryView](https://github.com/nathantannar4/InputBarAccessoryView)
     * [LTMorphingLabel](https://github.com/lexrus/LTMorphingLabel) 拥有很多种特性的label，文字动画效果
     * [ActiveLabel.swift](https://github.com/optonaut/ActiveLabel.swift) 支持Hashtags、Mentions、Links响应事件处理
+    * [Atributika](https://github.com/psharanda/Atributika) Convert text with HTML tags, links, hashtags, mentions into NSAttributedString. Make them clickable with UILabel drop-in replacement.
     * [Parchment](https://github.com/rechsteiner/Parchment) 菜单
     * [BetterSegmentedControl](https://github.com/gmarm/BetterSegmentedControl) 分段控件
     * [JXPagingView](https://github.com/pujiaxin33/JXPagingView)
@@ -96,11 +98,17 @@
     * [Advance](https://github.com/timdonnelly/Advance)
     * [IBAnimatable](https://github.com/IBAnimatable/IBAnimatable) 主要使用于Interface Builder,不需要一行代码就可打造拥有炫酷动画效果的UI界面
 
-  * 加载指示、HUD
+  * 加载指示、HUD、Alert
+    * [PKHUD](https://github.com/pkluz/PKHUD)
+    * [KRProgressHUD](https://github.com/krimpedance/KRProgressHUD)
     * [NVActivityIndicatorView](https://github.com/ninjaprox/NVActivityIndicatorView) 加载指示器
     * [Toast](https://github.com/scalessec/Toast-Swift)
     * [Toaster](https://github.com/devxoul/Toaster)
+    * [AwaitToast](https://github.com/k-lpmg/AwaitToast) 简洁的顶部或底部的Toast
     * [LiquidLoader](https://github.com/yoavlt/LiquidLoader)
+    * [Loaf](https://github.com/schmidyy/Loaf)
+    * [StatusAlert](https://github.com/LowKostKustomz/StatusAlert)
+    * [GradientLoadingBar](https://github.com/fxm90/GradientLoadingBar)
 
   * 弹层视图
     * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit) 提供了多种丰富样式的弹层
@@ -110,10 +118,14 @@
     * [SCLAlertView-Swift](https://github.com/vikmeup/SCLAlertView-Swift)
     * [AMPopTip](https://github.com/andreamazz/AMPopTip) 文字提示
     * [XLActionController](https://github.com/xmartlabs/XLActionController)
+    * [PMAlertController](https://github.com/pmusolino/PMAlertController)
     * [PopupDialog](https://github.com/Orderella/PopupDialog)
     * [Whisper](https://github.com/hyperoslo/Whisper) 使用简单、功能实用的消息及应用通知组件
     * [GSMessages](https://github.com/wxxsw/GSMessages)
     * [CDAlertView](https://github.com/candostdagdeviren/CDAlertView) 高度可定制的Alertview
+    * [CFNotify](https://github.com/JT501/CFNotify)
+    * [PopupDialog](https://github.com/orderella/PopupDialog)
+    * [Sheet](https://github.com/ParkGwangBeom/Sheet)
 
 * 性能分析
 
