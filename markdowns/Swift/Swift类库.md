@@ -26,6 +26,11 @@
     * [Nuke](https://github.com/kean/Nuke) 图片加载类库
     * [Kingfisher](https://github.com/onevcat/Kingfisher) 图片加载类库
     * [YiUUID](https://github.com/coderyi/YiUUID) uuid
+    * [Schedule](https://github.com/luoxiu/Schedule) 定时器
+    * [SwiftTimer](https://github.com/100mango/SwiftTimer)
+    * [AwaitKit](https://github.com/yannickl/AwaitKit) The ES8 Async/Await control flow for Swift
+    * [Async](https://github.com/duemunk/Async) Syntactic sugar in Swift for asynchronous dispatches in Grand Central Dispatch
+    * [SheetyColors](https://github.com/chrs1885/SheetyColors) An action sheet styled color picker for iOS
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
@@ -70,6 +75,10 @@
   * [LTScrollView](https://github.com/gltwy/LTScrollView) ScrollView嵌套ScrolloView（UITableView 、UICollectionView）解决方案
   * [FSPagerView](https://github.com/WenchaoD/FSPagerView) 分页、轮播、引导页等
   * [DNSPageView](https://github.com/Danie1s/DNSPageView) 轻量级的分页
+  * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
+  * [Tabman](https://github.com/uias/Tabman) A powerful paging view controller with interactive indicator bars
+  * [Pageboy](https://github.com/uias/Pageboy)  A simple, highly informative page view controller
+  * [Parchment](https://github.com/rechsteiner/Parchment) 菜单
   * [SwipeMenuViewController](https://github.com/yysskk/SwipeMenuViewController)
   * [JXMarqueeView](https://github.com/pujiaxin33/JXMarqueeView) 跑马灯
   * [WhatsNewKit](https://github.com/SvenTiigi/WhatsNewKit) 新特性页面
@@ -83,13 +92,13 @@
     * [LTMorphingLabel](https://github.com/lexrus/LTMorphingLabel) 拥有很多种特性的label，文字动画效果
     * [ActiveLabel.swift](https://github.com/optonaut/ActiveLabel.swift) 支持Hashtags、Mentions、Links响应事件处理
     * [Atributika](https://github.com/psharanda/Atributika) Convert text with HTML tags, links, hashtags, mentions into NSAttributedString. Make them clickable with UILabel drop-in replacement.
-    * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
-    * [Parchment](https://github.com/rechsteiner/Parchment) 菜单
     * [BetterSegmentedControl](https://github.com/gmarm/BetterSegmentedControl) 分段控件
     * [JXPagingView](https://github.com/pujiaxin33/JXPagingView)
 类似微博主页、简书主页、QQ联系人页面等效果。多页面嵌套，既可以上下滑动，也可以左右滑动切换页面。支持HeaderView悬浮、支持下拉刷新、上拉加载更多  
     * [MFCard](https://github.com/MobileFirstInc/MFCard) 信用卡录入控件
     * [WCLShineButton](https://github.com/imwcl/WCLShineButton) 一个特效按钮, 适合于点赞收藏赞
+    * [NKVPhonePicker](https://github.com/NikKovIos/NKVPhonePicker) An UITextField subclass to simplify country code's picking. Swift 5.0
+    * [alerts-and-pickers](https://github.com/dillidon/alerts-and-pickers) Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone Code, Currency, Date...
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
