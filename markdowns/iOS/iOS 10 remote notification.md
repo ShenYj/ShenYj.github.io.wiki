@@ -108,11 +108,43 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
 - 获取`DeviceToken`, `iOS 13`起解析的方式发生了改变
 
+  ```swift
+  internal protocol DeviceTokenConvertable { }
+
+  internal extension DeviceTokenConvertable {
+      
+      /// 将 `Data`类型的 `DeviceToken`转化为字符串类型
+      ///
+      /// - Note: 注意: `iOS 13`返回格式有变
+      ///
+      func deviceTokenConverted(_ deviceTokenData: Data) -> String? {
+          
+          if ProcessInfo.processInfo.isOperatingSystemAtLeast(OperatingSystemVersion(majorVersion: 13, minorVersion: 0, patchVersion: 0)) {
+              return Array<UInt8>.init(deviceTokenData).map({String.init(format: "%02x", $0)}).joined(separator: "")
+          }
+          
+          guard let stringValue = deviceTokenData.string(encoding: .utf8) else { return nil }
+          return stringValue.replacingOccurrences(of: "<", with: "")
+              .replacingOccurrences(of: ">", with: "")
+              .replacingOccurrences(of: " ", with: "")
+      }
+  }
+
+  ```
+
 - 通过`requestAuthorizationWithOptions:`授权, 不设置`UNUserNotificationCenter` 的 `delegate`, 这样还会走之前`iOS 9`的回调方法
 
 - `userNotificationCenter: willPresentNotification: withCompletionHandler:`  
   可以通过设置回调参数,根据回调参数内是否传入`UNNotificationPresentationOptionAlert`,如果有,则在前台收到推送时,也会有弹框提醒,在系统通知栏内可见推送消息,如果不传入,则不会有弹框提醒,系统通知栏不可见
   `completionHandler( UNNotificationPresentationOptionAlert | UNNotificationPresentationOptionSound );`
+
+- `iOS 14.0` `UNNotificationPresentationOptions`新增`.banner`和`.list`来替代`.alert`
+
+  - `.banner` -> 对应前台时是否展示横幅提醒
+  - `.list`   -> 对应消息栏中是否显示这条消息记录
+
+  例如前台时只需要横幅, 那么回调中只设置`.banner`后, 不论是否点击横幅, 那么消息栏中都不会显示这条消息了
+  如果回调中设置了`.list`, 那么收到前台推送触发回调后, 无横幅提示, 但消息栏会保留这条消息的记录, 点击消息栏消息那么还会触发后台回调
 
 ------
 
