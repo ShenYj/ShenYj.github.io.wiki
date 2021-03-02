@@ -30,6 +30,7 @@
     * [SwiftTimer](https://github.com/100mango/SwiftTimer)
     * [AwaitKit](https://github.com/yannickl/AwaitKit) The ES8 Async/Await control flow for Swift
     * [Async](https://github.com/duemunk/Async) Syntactic sugar in Swift for asynchronous dispatches in Grand Central Dispatch
+    * [PromiseKit](https://github.com/mxcl/PromiseKit)
     * [SheetyColors](https://github.com/chrs1885/SheetyColors) An action sheet styled color picker for iOS
 
   * 持久化/缓存
@@ -39,6 +40,7 @@
     * [KeychainAccess](https://github.com/kishikawakatsumi/KeychainAccess) Keychain
     * [SwiftyUserDefaults](https://github.com/sunshinejr/SwiftyUserDefaults) 对NSUserDefaults的封装
     * [Track](https://github.com/maquannene/Track)
+    * [AwesomeCache](https://github.com/aschuch/AwesomeCache) Delightful on-disk cache (written in Swift)
 
   * 网络
     * [Alamofire](https://github.com/Alamofire/Alamofire)
@@ -136,6 +138,7 @@
     * [CFNotify](https://github.com/JT501/CFNotify)
     * [PopupDialog](https://github.com/orderella/PopupDialog)
     * [Sheet](https://github.com/ParkGwangBeom/Sheet)
+    * [FloatingPanel](https://github.com/scenee/FloatingPanel) 类似于高德地图那样的拖拽悬挂弹层
 
 * 性能分析
 
