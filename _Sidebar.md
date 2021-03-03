@@ -132,6 +132,7 @@
     * [CocoaPods依赖库版本控制](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods依赖库版本控制)
     * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
     * [CocoaPods私有库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods私有库)
+    * [pod lib/spec lint一直失败](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods类库开发校验失败)
     * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
     * [CocoaPods-Package](https://github.com/ShenYj/ShenYj.github.io/wiki/cocoapods-packager)
 
