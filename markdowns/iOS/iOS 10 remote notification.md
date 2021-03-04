@@ -122,11 +122,7 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
           if ProcessInfo.processInfo.isOperatingSystemAtLeast(OperatingSystemVersion(majorVersion: 13, minorVersion: 0, patchVersion: 0)) {
               return Array<UInt8>.init(deviceTokenData).map({String.init(format: "%02x", $0)}).joined(separator: "")
           }
-          
-          guard let stringValue = deviceTokenData.string(encoding: .utf8) else { return nil }
-          return stringValue.replacingOccurrences(of: "<", with: "")
-              .replacingOccurrences(of: ">", with: "")
-              .replacingOccurrences(of: " ", with: "")
+          return deviceTokenData.map { String(format: "%02.2hhx", $0) }.joined()
       }
   }
 
