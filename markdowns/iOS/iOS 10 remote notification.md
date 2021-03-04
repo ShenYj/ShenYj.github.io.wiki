@@ -33,29 +33,53 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
 ### 二、获取`DeviceToken`
 
-```bash
-- (void)application:(UIApplication *)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData *)deviceToken {
-    // 将来需要将此Token上传给后台服务器
-    if (!deviceToken) return;
-    NSString *deviceTokenString = @"";
-    if ([UIDevice currentDevice].systemVersion.floatValue >= 13.0) {
-        const unsigned *tokenBytes = [deviceTokenData bytes];
-        NSString *hexToken = [NSString stringWithFormat:@"%08x%08x%08x%08x%08x%08x%08x%08x",
-                              ntohl(tokenBytes[0]), ntohl(tokenBytes[1]), ntohl(tokenBytes[2]),
-                              ntohl(tokenBytes[3]), ntohl(tokenBytes[4]), ntohl(tokenBytes[5]),
-                              ntohl(tokenBytes[6]), ntohl(tokenBytes[7])];
-        deviceTokenString = hexToken;
-        NSLog(@" iOS 13 后 获取到 DeviceToken: %@",deviceTokenString);
-    }
-    else {
-        deviceTokenString = [NSString stringWithFormat:@"%@",deviceTokenData];
-        NSCharacterSet *set = [NSCharacterSet characterSetWithCharactersInString:@"\\<\\>"];
-        deviceTokenString = [deviceTokenString stringByTrimmingCharactersInSet:set];
-        deviceTokenString = [deviceTokenString stringByReplacingOccurrencesOfString:@" " withString:@""];
-        NSLog(@" iOS 13 以前 获取到 DeviceToken: %@",deviceTokenString);
-    }
-}
-```
+- `Objective-C`
+
+  ```Objective-C
+  - (void)application:(UIApplication *)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData *)deviceToken {
+      // 将来需要将此Token上传给后台服务器
+      if (!deviceToken) return;
+      NSString *deviceTokenString = @"";
+      if ([UIDevice currentDevice].systemVersion.floatValue >= 13.0) {
+          const unsigned *tokenBytes = [deviceTokenData bytes];
+          NSString *hexToken = [NSString stringWithFormat:@"%08x%08x%08x%08x%08x%08x%08x%08x",
+                                ntohl(tokenBytes[0]), ntohl(tokenBytes[1]), ntohl(tokenBytes[2]),
+                                ntohl(tokenBytes[3]), ntohl(tokenBytes[4]), ntohl(tokenBytes[5]),
+                                ntohl(tokenBytes[6]), ntohl(tokenBytes[7])];
+          deviceTokenString = hexToken;
+          NSLog(@" iOS 13 后 获取到 DeviceToken: %@",deviceTokenString);
+      }
+      else {
+          deviceTokenString = [NSString stringWithFormat:@"%@",deviceTokenData];
+          NSCharacterSet *set = [NSCharacterSet characterSetWithCharactersInString:@"\\<\\>"];
+          deviceTokenString = [deviceTokenString stringByTrimmingCharactersInSet:set];
+          deviceTokenString = [deviceTokenString stringByReplacingOccurrencesOfString:@" " withString:@""];
+          NSLog(@" iOS 13 以前 获取到 DeviceToken: %@",deviceTokenString);
+      }
+  }
+  ```
+
+- `Swift`
+
+  ```swift
+  internal protocol DeviceTokenConvertable { }
+
+  internal extension DeviceTokenConvertable {
+      
+      /// 将 `Data`类型的 `DeviceToken`转化为字符串类型
+      ///
+      /// - Note: 注意: `iOS 13`返回格式有变
+      ///
+      func deviceTokenConverted(_ deviceTokenData: Data) -> String? {
+          
+          if ProcessInfo.processInfo.isOperatingSystemAtLeast(OperatingSystemVersion(majorVersion: 13, minorVersion: 0, patchVersion: 0)) {
+              return Array<UInt8>.init(deviceTokenData).map({String.init(format: "%02x", $0)}).joined(separator: "")
+          }
+          return deviceTokenData.map { String(format: "%02.2hhx", $0) }.joined()
+      }
+  }
+
+  ```
 
 ### 三、`iOS 10 +` 使用到的回调方法
 
@@ -105,28 +129,6 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 ------
 
 ### 注意点
-
-- 获取`DeviceToken`, `iOS 13`起解析的方式发生了改变
-
-  ```swift
-  internal protocol DeviceTokenConvertable { }
-
-  internal extension DeviceTokenConvertable {
-      
-      /// 将 `Data`类型的 `DeviceToken`转化为字符串类型
-      ///
-      /// - Note: 注意: `iOS 13`返回格式有变
-      ///
-      func deviceTokenConverted(_ deviceTokenData: Data) -> String? {
-          
-          if ProcessInfo.processInfo.isOperatingSystemAtLeast(OperatingSystemVersion(majorVersion: 13, minorVersion: 0, patchVersion: 0)) {
-              return Array<UInt8>.init(deviceTokenData).map({String.init(format: "%02x", $0)}).joined(separator: "")
-          }
-          return deviceTokenData.map { String(format: "%02.2hhx", $0) }.joined()
-      }
-  }
-
-  ```
 
 - 通过`requestAuthorizationWithOptions:`授权, 不设置`UNUserNotificationCenter` 的 `delegate`, 这样还会走之前`iOS 9`的回调方法
 
@@ -292,3 +294,12 @@ UNUserNotificationCenter *userNotificationCenter = [UNUserNotificationCenter cur
 
   - `App` 处于挂起/ 被`Kill`掉
   不触发任何回调, 启动时在`application:didFinishLaunchingWithOptions:`获取不到推送消息
+
+  - [Receive Background Notifications](https://developer.apple.com/documentation/usernotifications/setting_up_a_remote_notification_server/pushing_background_updates_to_your_app)
+
+    When a device receives a background notification, the system may hold and delay the delivery of the notification, which can have the following side effects:
+      - When the system receives a new background notification, it discards the older notification and only holds the newest one.
+      - If something force quits or kills the app, the system discards the held notification.
+      - If the user launches the app, the system immediately delivers the held notification.
+    To deliver a background notification, the system wakes your app in the background. On iOS it then calls your app delegate’s application(_:didReceiveRemoteNotification:fetchCompletionHandler:) method. On watchOS, it calls your extension delegate’s didReceiveRemoteNotification(_:fetchCompletionHandler:) method. Your app has 30 seconds to perform any tasks and call the provided completion handler. For more information, see Handling Notifications and Notification-Related Actions.
+  
