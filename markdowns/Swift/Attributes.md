@@ -30,16 +30,14 @@
 
 > `Swift`中有两种属性-适用于声明的属性和适用于类型的属性。属性提供有关声明或类型的其他信息。通过一个`@`符号，后跟该属性的名称以及该属性可以接受的所有参数来指定属性
 
-        ```swift
         @attribute name
         @attribute name(attribute arguments)
-        ```
+        
 
 > 一些声明属性接受参数，这些参数指定有关该属性以及如何将其应用于特定声明的更多信息。这些属性参数用括号括起来，其格式由它们所属的属性定义。
 
     e.g.
 
-    ```swift
     @available(iOS 13.0, *)
     open class var secondaryLabel: UIColor { get }
 
@@ -59,7 +57,6 @@
     struct MyStruct {
         // struct definition
     }
-    ```
 
 ### 其他`Attributes`
 
