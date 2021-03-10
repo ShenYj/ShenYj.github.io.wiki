@@ -2,6 +2,8 @@
 
 -----
 
+[Adaptivity and Layout](https://developer.apple.com/design/human-interface-guidelines/ios/visual-design/adaptivity-and-layout/)
+
 ## 机型分辨率
 
 |      iPhone型号     |       pt        |  scale |       px        |     宽高比    |  statusBar  |     tabBar    |
