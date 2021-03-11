@@ -35,9 +35,9 @@
     let products = try decoder.decode([GroceryProduct].self, from: json)
 
 - 非可选项的`属性`一定要保持一致, 否则就会`decode`失败, 返回`nil`
-- 模型中的`属性`相对于`json`中的`key`可多可少
+- 模型中的`属性`相对于`json`中的`key`只多不少, 多出的属性
   - 如果是可选项, `decode`成功, 只不过是缺失的属性为`nil`
-  - 如果是必选项, `json`中不存在时, `decode`失败返回`nil`
+  - 如果是必选项, `json`中不存在时, 整个`json` `decode`失败, 返回`nil`
 
 ## 二、简单的映射
 
@@ -74,7 +74,7 @@
     let decoder = JSONDecoder()
     let products = try? decoder.decode([GroceryProduct].self, from: json)
 
-    print(products)
+    products?.forEach { print("name: \($0.name) points: \($0.points) description: \($0.description)") }
 
 - `CodingKeys`必须是嵌套在声明的`struct`中, 而且这个枚举名称固定格式
   - 比如我自定义个名字`CodingKeyss`, 就会`decoding`失败, 返回`nil`
