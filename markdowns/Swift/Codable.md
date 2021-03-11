@@ -1,6 +1,12 @@
 
 # Codable
 
+`Codable`协议在`Swift4.0`开始被引入，目标是取代现有的`NSCoding`协议，它对结构体，枚举和类都支持，能够把`JSON`这种弱类型数据转换成代码中使用的强类型数据
+
+  - [Codable](https://developer.apple.com/documentation/swift/codable)
+  - [JSONEncoder](https://developer.apple.com/documentation/foundation/jsonencoder)
+  - [JSONDecoder](https://developer.apple.com/documentation/foundation/jsondecoder)
+
 ## 一、基本使用
 
     import Foundation
@@ -233,3 +239,104 @@
 - 第一段是按照嵌套结构转成模型
 - 第二段是摘取有效部分组成一个模型(苹果示例代码)
   ![区别](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Swit/codeable_access_nested_data.png?raw=true)
+
+## 四、特殊/复杂`json`的处理
+
+- 准备数据
+
+    let json = """
+    {
+        "Banana": {
+            "points": 200,
+            "description": "A banana grown in Ecuador."
+        },
+        "Orange": {
+            "points": 100
+        }
+    }
+    """.data(using: .utf8)!
+
+> 这段数据中外层是个字典, 包含了多种水果, 内部同样是个字典
+> 常规思路, 我们可能更需要一个集合, 元素是字典(水果), 然后就可以这样定义模型类
+
+    struct Product {
+        let name: String
+        let points: Int
+        let description: String?
+    }
+
+- 示例代码
+
+    ```Swift
+    struct GroceryStore {
+
+        struct Product {
+            let name: String
+            let points: Int
+            let description: String?
+        }
+
+        var products: [Product]
+
+        init(products: [Product] = []) {
+            self.products = products
+        }
+    }
+
+    extension GroceryStore: Encodable {
+
+        struct ProductKey: CodingKey {
+
+            var stringValue: String
+            init?(stringValue: String) {
+                self.stringValue = stringValue
+            }
+
+            var intValue: Int? { return nil }
+            init?(intValue: Int) { return nil }
+
+            static let points = ProductKey(stringValue: "points")!
+            static let description = ProductKey(stringValue: "description")!
+        }
+
+        func encode(to encoder: Encoder) throws {
+
+            var container = encoder.container(keyedBy: ProductKey.self)
+
+            for product in products {
+                // Any product's `name` can be used as a key name.
+                let nameKey = ProductKey(stringValue: product.name)!
+                var productContainer = container.nestedContainer(keyedBy: ProductKey.self, forKey: nameKey)
+
+                // The rest of the keys use static names defined in `ProductKey`.
+                try productContainer.encode(product.points, forKey: .points)
+                try productContainer.encode(product.description, forKey: .description)
+            }
+        }
+    }
+
+    extension GroceryStore: Decodable {
+        public init(from decoder: Decoder) throws {
+            var products = [Product]()
+            let container = try decoder.container(keyedBy: ProductKey.self)
+            for key in container.allKeys {
+                // Note how the `key` in the loop above is used immediately to access a nested container.
+                let productContainer = try container.nestedContainer(keyedBy: ProductKey.self, forKey: key)
+                let points = try productContainer.decode(Int.self, forKey: .points)
+                let description = try productContainer.decodeIfPresent(String.self, forKey: .description)
+
+                // The key is used again here and completes the collapse of the nesting that existed in the JSON representation.
+                let product = Product(name: key.stringValue, points: points, description: description)
+                products.append(product)
+            }
+
+            self.init(products: products)
+        }
+    }
+
+    let decoder = JSONDecoder()
+    let decodedStore = try decoder.decode(GroceryStore.self, from: json)
+
+    print("The store is selling the following products:")
+    decodedStore.products.forEach{ print("\t name:\($0.name) - points:\($0.points) - description:\($0.description ?? "null")") }
+    ```
