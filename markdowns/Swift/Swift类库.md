@@ -159,11 +159,12 @@
 
 * Other
 
+  * [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) log工具 star 12k+
+  * [Then](https://github.com/devxoul/Then) initializers 语法糖
   * [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) log工具
   * [RainbowSwift](https://github.com/onevcat/Rainbow) log工具
   * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) 应用内购
   * [XCGLogger](https://github.com/DaveWoodCom/XCGLogger) log输出 推荐
-  * [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) log工具 star 12k+
   * [ScheduledNotificationsViewController](https://github.com/nicephoton/ScheduledNotificationsViewController) 本地通知调试工具
   * [Log](https://github.com/delba/Log) log输出
   * [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) 设计模式
@@ -173,5 +174,4 @@
   * [Perfect](https://github.com/PerfectlySoft/Perfect) swift的服务器端开发框架（针对于移动后端开发、网站和web应用程序开发）
   * [AltStore](https://github.com/rileytestut/AltStore) 分发应用
   * [DiDiPrism](https://github.com/didi/DiDiPrism) 小桔棱镜，是一款专注于移动端操作行为的工具，涵盖APP操作回放、操作检测、以及数据可视化能力
-  * [Then](https://github.com/devxoul/Then) initializers 语法糖
   * [URLNavigator](https://github.com/devxoul/URLNavigator) Swift的优雅URL路由
