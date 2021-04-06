@@ -28,8 +28,8 @@
     * [YiUUID](https://github.com/coderyi/YiUUID) uuid
     * [Schedule](https://github.com/luoxiu/Schedule) 定时器
     * [SwiftTimer](https://github.com/100mango/SwiftTimer)
-    * [AwaitKit](https://github.com/yannickl/AwaitKit) The ES8 Async/Await control flow for Swift
     * [Async](https://github.com/duemunk/Async) Syntactic sugar in Swift for asynchronous dispatches in Grand Central Dispatch
+    * [AwaitKit](https://github.com/yannickl/AwaitKit) The ES8 Async/Await control flow for Swift
     * [PromiseKit](https://github.com/mxcl/PromiseKit)
     * [SheetyColors](https://github.com/chrs1885/SheetyColors) An action sheet styled color picker for iOS
 
@@ -71,19 +71,25 @@
   * [Onboard](https://github.com/mamaral/Onboard) 导航页
   * [SkeletonView](https://github.com/Juanpe/SkeletonView) 请求中的占位图控件
   * [swiftScan](https://github.com/MxABC/swiftScan) 扫码
-  * [FlowingMenu](https://github.com/yannickl/FlowingMenu) 可替代抽屉
   * [Gifu](https://github.com/kaishin/Gifu) 加载gif的框架，表现良好
-  * [ENSwiftSideMenu](https://github.com/evnaz/ENSwiftSideMenu)
-  * [LTScrollView](https://github.com/gltwy/LTScrollView) ScrollView嵌套ScrolloView（UITableView 、UICollectionView）解决方案
-  * [FSPagerView](https://github.com/WenchaoD/FSPagerView) 分页、轮播、引导页等
-  * [DNSPageView](https://github.com/Danie1s/DNSPageView) 轻量级的分页
-  * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
-  * [Tabman](https://github.com/uias/Tabman) A powerful paging view controller with interactive indicator bars
-  * [Pageboy](https://github.com/uias/Pageboy)  A simple, highly informative page view controller
-  * [Parchment](https://github.com/rechsteiner/Parchment) 菜单
-  * [SwipeMenuViewController](https://github.com/yysskk/SwipeMenuViewController)
   * [JXMarqueeView](https://github.com/pujiaxin33/JXMarqueeView) 跑马灯
   * [WhatsNewKit](https://github.com/SvenTiigi/WhatsNewKit) 新特性页面
+  * [FaceAware](https://github.com/BeauNouvelle/FaceAware) 让UIImageView展示出更好的对焦效果
+
+  * 分页视图
+    * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
+    * [Tabman](https://github.com/uias/Tabman) A powerful paging view controller with interactive indicator bars
+    * [Parchment](https://github.com/rechsteiner/Parchment) 菜单
+    * [FSPagerView](https://github.com/WenchaoD/FSPagerView) 分页、轮播、引导页等
+    * [DNSPageView](https://github.com/Danie1s/DNSPageView) 轻量级的分页
+    * [LTScrollView](https://github.com/gltwy/LTScrollView) ScrollView嵌套ScrolloView（UITableView 、UICollectionView）解决方案
+    * [Pageboy](https://github.com/uias/Pageboy)  A simple, highly informative page view controller
+    * [SwipeMenuViewController](https://github.com/yysskk/SwipeMenuViewController) 分页视图
+    * [JXPagingView](https://github.com/pujiaxin33/JXPagingView)
+
+  * 抽屉
+    * [FlowingMenu](https://github.com/yannickl/FlowingMenu) 可替代抽屉 (Swift 4.2)
+    * [ENSwiftSideMenu](https://github.com/evnaz/ENSwiftSideMenu)
 
   * 控件库
     * [PhoneNumberKit](https://github.com/marmelroy/PhoneNumberKit) 专门针对电话号码格式做的一个输入框
@@ -95,7 +101,6 @@
     * [ActiveLabel.swift](https://github.com/optonaut/ActiveLabel.swift) 支持Hashtags、Mentions、Links响应事件处理
     * [Atributika](https://github.com/psharanda/Atributika) Convert text with HTML tags, links, hashtags, mentions into NSAttributedString. Make them clickable with UILabel drop-in replacement.
     * [BetterSegmentedControl](https://github.com/gmarm/BetterSegmentedControl) 分段控件
-    * [JXPagingView](https://github.com/pujiaxin33/JXPagingView)
 类似微博主页、简书主页、QQ联系人页面等效果。多页面嵌套，既可以上下滑动，也可以左右滑动切换页面。支持HeaderView悬浮、支持下拉刷新、上拉加载更多  
     * [MFCard](https://github.com/MobileFirstInc/MFCard) 信用卡录入控件
     * [WCLShineButton](https://github.com/imwcl/WCLShineButton) 一个特效按钮, 适合于点赞收藏赞
@@ -123,10 +128,11 @@
     * [GradientLoadingBar](https://github.com/fxm90/GradientLoadingBar)
 
   * 弹层视图
+    * [SwiftMessages](https://github.com/SwiftKickMobile/SwiftMessages) 样式丰富, 功能全面的弹层控件
+    * [FloatingPanel](https://github.com/scenee/FloatingPanel) 类似于高德地图那样的拖拽悬挂弹层
+    * [Pulley](https://github.com/52inc/Pulley) 底部抽屉库 类似于高德地图式的底层悬挂弹层
     * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit) 提供了多种丰富样式的弹层
     * [BulletinBoard](https://github.com/alexaubry/BulletinBoard) 很不错的卡片样式弹层 [官方文档](https://alexaubry.github.io/BulletinBoard/getting-started.html)
-    * [Pulley](https://github.com/52inc/Pulley) 底部抽屉库
-    * [SwiftMessages](https://github.com/SwiftKickMobile/SwiftMessages)
     * [SCLAlertView-Swift](https://github.com/vikmeup/SCLAlertView-Swift)
     * [AMPopTip](https://github.com/andreamazz/AMPopTip) 文字提示
     * [XLActionController](https://github.com/xmartlabs/XLActionController)
@@ -138,7 +144,6 @@
     * [CFNotify](https://github.com/JT501/CFNotify)
     * [PopupDialog](https://github.com/orderella/PopupDialog)
     * [Sheet](https://github.com/ParkGwangBeom/Sheet)
-    * [FloatingPanel](https://github.com/scenee/FloatingPanel) 类似于高德地图那样的拖拽悬挂弹层
 
 * 性能分析
 
