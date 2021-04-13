@@ -66,7 +66,7 @@
   * [RAMAnimatedTabBarController](https://github.com/Ramotion/animated-tab-bar) 支持动画的TabBarController
   * [ESTabBarController-swift](https://github.com/eggswift/ESTabBarController) 支持动画的TabBarController
   * [SwipeCellKit](https://github.com/SwipeCellKit/SwipeCellKit) UITableViewCell 滑动菜单
-  * [Instructions](https://github.com/ephread/Instructions) 引导页
+  * [Instructions](https://github.com/ephread/Instructions) 新手引导
   * [Onboard](https://github.com/mamaral/Onboard) 导航页
   * [SkeletonView](https://github.com/Juanpe/SkeletonView) 请求中的占位图控件
   * [swiftScan](https://github.com/MxABC/swiftScan) 扫码
@@ -74,6 +74,7 @@
   * [JXMarqueeView](https://github.com/pujiaxin33/JXMarqueeView) 跑马灯
   * [WhatsNewKit](https://github.com/SvenTiigi/WhatsNewKit) 新特性页面
   * [FaceAware](https://github.com/BeauNouvelle/FaceAware) 让UIImageView展示出更好的对焦效果
+  * [SwiftyFORM](https://github.com/neoneye/SwiftyFORM) 写表单页面, 需要`iOS 12+`
 
   * 分页视图
     * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
@@ -130,9 +131,11 @@
     * [Loaf](https://github.com/schmidyy/Loaf)
     * [StatusAlert](https://github.com/LowKostKustomz/StatusAlert)
     * [GradientLoadingBar](https://github.com/fxm90/GradientLoadingBar)
+    * [SwiftSpinner](https://github.com/icanzilb/SwiftSpinner) A beautiful activity indicator and modal alert written in Swift (originally developed for my app DoodleDoodle) Using blur effects, translucency, flat and bold design - all iOS 8 latest and greatest
 
   * 弹层视图
     * [SwiftMessages](https://github.com/SwiftKickMobile/SwiftMessages) 样式丰富, 功能全面的弹层控件
+    * [NotificationBanner](https://github.com/Daltron/NotificationBanner) The easiest way to display highly customizable in app notification banners in iOS
     * [FloatingPanel](https://github.com/scenee/FloatingPanel) 类似于高德地图那样的拖拽悬挂弹层
     * [Pulley](https://github.com/52inc/Pulley) 底部抽屉库 类似于高德地图式的底层悬挂弹层
     * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit) 提供了多种丰富样式的弹层
@@ -179,3 +182,4 @@
   * [AltStore](https://github.com/rileytestut/AltStore) 分发应用
   * [DiDiPrism](https://github.com/didi/DiDiPrism) 小桔棱镜，是一款专注于移动端操作行为的工具，涵盖APP操作回放、操作检测、以及数据可视化能力
   * [URLNavigator](https://github.com/devxoul/URLNavigator) Swift的优雅URL路由
+  * [ResponseDetective](https://github.com/netguru/ResponseDetective) 一个非嵌入式框架，用于拦截应用程序和服务器之间的任何传出请求和传入响应以用于调试目的.
