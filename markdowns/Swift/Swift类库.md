@@ -25,7 +25,6 @@
     * [MonkeyKing](https://github.com/nixzhu/MonkeyKing) 社会化分享框架，支持分享text、url、image、audio、file到WeChat、QQ、Alipay、Weibo
     * [Nuke](https://github.com/kean/Nuke) 图片加载类库
     * [Kingfisher](https://github.com/onevcat/Kingfisher) 图片加载类库
-    * [YiUUID](https://github.com/coderyi/YiUUID) uuid
     * [Schedule](https://github.com/luoxiu/Schedule) 定时器
     * [SwiftTimer](https://github.com/100mango/SwiftTimer)
     * [Async](https://github.com/duemunk/Async) Syntactic sugar in Swift for asynchronous dispatches in Grand Central Dispatch
@@ -103,9 +102,14 @@
     * [BetterSegmentedControl](https://github.com/gmarm/BetterSegmentedControl) 分段控件
 类似微博主页、简书主页、QQ联系人页面等效果。多页面嵌套，既可以上下滑动，也可以左右滑动切换页面。支持HeaderView悬浮、支持下拉刷新、上拉加载更多  
     * [MFCard](https://github.com/MobileFirstInc/MFCard) 信用卡录入控件
+    * [Loady](https://github.com/farshadjahanmanesh/loady) fully customizable loading button with 9 different styles
     * [WCLShineButton](https://github.com/imwcl/WCLShineButton) 一个特效按钮, 适合于点赞收藏赞
+    * [TransitionButton](https://github.com/AladinWay/TransitionButton) UIButton sublass for loading and transition animation
+    * [DynamicButton](https://github.com/yannickl/DynamicButton) Yet another animated flat buttons in Swift
     * [NKVPhonePicker](https://github.com/NikKovIos/NKVPhonePicker) An UITextField subclass to simplify country code's picking. Swift 5.0
     * [alerts-and-pickers](https://github.com/dillidon/alerts-and-pickers) Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone Code, Currency, Date...
+    * [BEMCheckBox](https://github.com/Boris-Em/BEMCheckBox) Tasteful Checkbox for iOS. (Check box)
+    * [M13Checkbox](https://github.com/Marxon13/M13Checkbox/blob/master/M13Checkbox.podspec) A customizeable checkbox for iOS
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
