@@ -9,6 +9,7 @@
     * [DeviceKit](https://github.com/devicekit/DeviceKit) 获取设备信息
     * [IQKeyboardManagerSwift](https://github.com/hackiftekhar/IQKeyboardManager) 键盘处理
     * [SwifterSwift](https://github.com/SwifterSwift/SwifterSwift) extension
+    * [SwiftyImage](https://github.com/devxoul/SwiftyImage) 生成UIImage的扩展, 很好用, 之前自己简单封装的扩展基本可以废弃了
     * [CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift) 加密
     * [SwiftyRSA](https://github.com/TakeScoop/SwiftyRSA)
     * [Dollar](https://github.com/ankurp/Dollar) 高阶函数封装
