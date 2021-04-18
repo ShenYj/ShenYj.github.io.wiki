@@ -106,6 +106,7 @@
     * [MFCard](https://github.com/MobileFirstInc/MFCard) 信用卡录入控件
     * [Loady](https://github.com/farshadjahanmanesh/loady) fully customizable loading button with 9 different styles
     * [WCLShineButton](https://github.com/imwcl/WCLShineButton) 一个特效按钮, 适合于点赞收藏赞
+    * [fave-button](https://github.com/janselv/fave-button) FaveButton is an iOS cute animated like button written in Swift.
     * [TransitionButton](https://github.com/AladinWay/TransitionButton) UIButton sublass for loading and transition animation
     * [DynamicButton](https://github.com/yannickl/DynamicButton) Yet another animated flat buttons in Swift
     * [NKVPhonePicker](https://github.com/NikKovIos/NKVPhonePicker) An UITextField subclass to simplify country code's picking. Swift 5.0
@@ -120,6 +121,8 @@
     * [StarWars](https://github.com/Yalantis/StarWars.iOS) 很炫酷的转场动画效果，视图碎片化掉落
     * [Advance](https://github.com/timdonnelly/Advance)
     * [IBAnimatable](https://github.com/IBAnimatable/IBAnimatable) 主要使用于Interface Builder,不需要一行代码就可打造拥有炫酷动画效果的UI界面
+    * [ViewAnimator](https://github.com/marcosgriselli/ViewAnimator)
+    * [Sica](https://github.com/cats-oss/Sica)
 
   * 加载指示、HUD、Alert
     * [PKHUD](https://github.com/pkluz/PKHUD)
