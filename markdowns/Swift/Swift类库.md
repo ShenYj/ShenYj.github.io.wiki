@@ -32,6 +32,7 @@
     * [AwaitKit](https://github.com/yannickl/AwaitKit) The ES8 Async/Await control flow for Swift
     * [PromiseKit](https://github.com/mxcl/PromiseKit)
     * [SheetyColors](https://github.com/chrs1885/SheetyColors) An action sheet styled color picker for iOS
+    * [CameraManager](https://github.com/imaginary-cloud/CameraManager) 摄像头, 拍照
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
@@ -113,6 +114,7 @@
     * [alerts-and-pickers](https://github.com/dillidon/alerts-and-pickers) Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone Code, Currency, Date...
     * [BEMCheckBox](https://github.com/Boris-Em/BEMCheckBox) Tasteful Checkbox for iOS. (Check box)
     * [M13Checkbox](https://github.com/Marxon13/M13Checkbox/blob/master/M13Checkbox.podspec) A customizeable checkbox for iOS
+    * [ImagePicker](https://github.com/hyperoslo/ImagePicker) 拍照+图片选择
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
