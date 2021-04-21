@@ -114,7 +114,13 @@
     * [alerts-and-pickers](https://github.com/dillidon/alerts-and-pickers) Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone Code, Currency, Date...
     * [BEMCheckBox](https://github.com/Boris-Em/BEMCheckBox) Tasteful Checkbox for iOS. (Check box)
     * [M13Checkbox](https://github.com/Marxon13/M13Checkbox/blob/master/M13Checkbox.podspec) A customizeable checkbox for iOS
-    * [ImagePicker](https://github.com/hyperoslo/ImagePicker) 拍照+图片选择
+
+    * 相簿
+      * [ImagePicker](https://github.com/hyperoslo/ImagePicker) 拍照+图片选择 `4.5k`
+      * [ZLPhotoBrowser](https://github.com/longitachi/ZLPhotoBrowser) 微信样式的图片选择器，支持预览/相册内拍照及录视频、拖拽/滑动选择，编辑图片/视频，支持多语言国际化等功能 `3.7k`
+      * [YPImagePicker](https://github.com/Yummypets/YPImagePicker) `3.4k`
+      * [TLPhotoPicker](https://github.com/tilltue/TLPhotoPicker) `facebook`样式 `1.7k`
+      * [Gallery](https://github.com/hyperoslo/Gallery) `1.3k`
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
