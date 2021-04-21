@@ -119,6 +119,7 @@
       * [ImagePicker](https://github.com/hyperoslo/ImagePicker) 拍照+图片选择 `4.5k`
       * [ZLPhotoBrowser](https://github.com/longitachi/ZLPhotoBrowser) 微信样式的图片选择器，支持预览/相册内拍照及录视频、拖拽/滑动选择，编辑图片/视频，支持多语言国际化等功能 `3.7k`
       * [YPImagePicker](https://github.com/Yummypets/YPImagePicker) `3.4k`
+      * [SKPhotoBrowser](https://github.com/suzuki-0000/SKPhotoBrowser) 受Facebook启发的简单PhotoBrowser / Viewer，由swift编写的twitter照片浏览器 `2.2k`
       * [TLPhotoPicker](https://github.com/tilltue/TLPhotoPicker) `facebook`样式 `1.7k`
       * [Gallery](https://github.com/hyperoslo/Gallery) `1.3k`
 
