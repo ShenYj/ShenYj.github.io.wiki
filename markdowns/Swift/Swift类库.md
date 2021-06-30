@@ -33,6 +33,7 @@
     * [PromiseKit](https://github.com/mxcl/PromiseKit)
     * [SheetyColors](https://github.com/chrs1885/SheetyColors) An action sheet styled color picker for iOS
     * [CameraManager](https://github.com/imaginary-cloud/CameraManager) 摄像头, 拍照
+    * [Localize-Swift](https://github.com/marmelroy/Localize-Swift) 本地化
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
@@ -48,7 +49,8 @@
     * [AlamofireNetworkActivityIndicator](https://github.com/Alamofire/AlamofireNetworkActivityIndicator) 网络指示器
     * [ReachabilitySwift](https://github.com/ashleymills/Reachability.swift) 用来检查应用当前的网络连接状况
     * [Moya](https://github.com/Moya/Moya) 网络抽象层
-    * [ESPullToRefresh](https://github.com/eggswift/pull-to-refresh) 下拉刷新
+    * [KafkaRefresh](https://github.com/OpenFeyn/KafkaRefresh)
+    * [ESPullToRefresh](https://github.com/eggswift/pull-to-refresh) 下拉刷新, 有些瑕疵
     * [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) JSON解析
     * [MoyaMapper](https://github.com/MoyaMapper/MoyaMapper) 基于Moya和SwiftJSON, 通过插件的方式进行解析
     * [Argo](https://github.com/thoughtbot/Argo) 函数式json解析转换库
@@ -77,6 +79,9 @@
   * [WhatsNewKit](https://github.com/SvenTiigi/WhatsNewKit) 新特性页面
   * [FaceAware](https://github.com/BeauNouvelle/FaceAware) 让UIImageView展示出更好的对焦效果
   * [SwiftyFORM](https://github.com/neoneye/SwiftyFORM) 写表单页面, 需要`iOS 12+`
+  * [MessageKit](https://github.com/MessageKit/MessageKit) A community-driven replacement for JSQMessagesViewController
+  * [MultiProgressView](https://github.com/mac-gallagher/MultiProgressView) An animatable view that depicts multiple progresses over time. Modeled after UIProgressView
+  * [Charts](https://github.com/danielgindi/Charts)
 
   * 分页视图
     * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
@@ -196,3 +201,5 @@
   * [DiDiPrism](https://github.com/didi/DiDiPrism) 小桔棱镜，是一款专注于移动端操作行为的工具，涵盖APP操作回放、操作检测、以及数据可视化能力
   * [URLNavigator](https://github.com/devxoul/URLNavigator) Swift的优雅URL路由
   * [ResponseDetective](https://github.com/netguru/ResponseDetective) 一个非嵌入式框架，用于拦截应用程序和服务器之间的任何传出请求和传入响应以用于调试目的.
+  * [AcknowList](https://github.com/vtourraine/AcknowList)
+  * [Highlightr](https://github.com/raspu/Highlightr) iOS & OSX Syntax Highlighter.
