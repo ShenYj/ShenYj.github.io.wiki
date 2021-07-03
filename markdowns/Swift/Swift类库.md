@@ -120,6 +120,12 @@
     * [BEMCheckBox](https://github.com/Boris-Em/BEMCheckBox) Tasteful Checkbox for iOS. (Check box)
     * [M13Checkbox](https://github.com/Marxon13/M13Checkbox/blob/master/M13Checkbox.podspec) A customizeable checkbox for iOS
 
+    * 进度条
+      * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
+      * [HGCircularSlider](https://github.com/HamzaGhazouani/HGCircularSlider)
+      * [MultiProgressView](https://github.com/mac-gallagher/MultiProgressView)
+      * [DockProgress](https://github.com/sindresorhus/DockProgress) `macOS`
+
     * 相簿
       * [ImagePicker](https://github.com/hyperoslo/ImagePicker) 拍照+图片选择 `4.5k`
       * [ZLPhotoBrowser](https://github.com/longitachi/ZLPhotoBrowser) 微信样式的图片选择器，支持预览/相册内拍照及录视频、拖拽/滑动选择，编辑图片/视频，支持多语言国际化等功能 `3.7k`
@@ -140,6 +146,7 @@
 
   * 加载指示、HUD、Alert
     * [PKHUD](https://github.com/pkluz/PKHUD)
+    * [ProgressHUD](https://github.com/relatedcode/ProgressHUD)
     * [KRProgressHUD](https://github.com/krimpedance/KRProgressHUD)
     * [NVActivityIndicatorView](https://github.com/ninjaprox/NVActivityIndicatorView) 加载指示器
     * [Toast](https://github.com/scalessec/Toast-Swift)
