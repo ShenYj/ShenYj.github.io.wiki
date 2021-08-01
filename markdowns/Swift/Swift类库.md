@@ -119,6 +119,7 @@
     * [alerts-and-pickers](https://github.com/dillidon/alerts-and-pickers) Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone Code, Currency, Date...
     * [BEMCheckBox](https://github.com/Boris-Em/BEMCheckBox) Tasteful Checkbox for iOS. (Check box)
     * [M13Checkbox](https://github.com/Marxon13/M13Checkbox/blob/master/M13Checkbox.podspec) A customizeable checkbox for iOS
+    * [Floaty](https://github.com/kciter/Floaty) Floating Action Button for iOS
 
     * 进度条
       * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
