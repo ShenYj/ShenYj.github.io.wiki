@@ -58,6 +58,7 @@
   * [Swift 5.x Set 访问和修改](https://github.com/ShenYj/ShenYj.github.io/wiki/Set-访问和修改)
   * [Swift 5.x Dictionary操作](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary-的操作)
   * [Swift 5.x Dictionary和KeyValuePairs](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary和KeyValuePairs)
+  * [Swift 5.x Dictionary与String转换](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary与String)
   * [Swift 5.x 常用高阶函数](https://github.com/ShenYj/ShenYj.github.io/wiki/常用高阶函数)
   * [Swift 5.x enum 原始值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum-原始值)
   * [Swift 5.x enum 关联值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum关联值)

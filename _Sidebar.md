@@ -66,6 +66,7 @@
   * [Set访问和修改](https://github.com/ShenYj/ShenYj.github.io/wiki/Set-访问和修改)
   * [Dictionary操作](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary-的操作)
   * [Dictionary和KeyValuePairs](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary和KeyValuePairs)
+  * [Dictionary与String转换](https://github.com/ShenYj/ShenYj.github.io/wiki/Dictionary与String)
   * [常用高阶函数](https://github.com/ShenYj/ShenYj.github.io/wiki/常用高阶函数)
   * [enum原始值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum-原始值)
   * [enum关联值](https://github.com/ShenYj/ShenYj.github.io/wiki/enum关联值)
