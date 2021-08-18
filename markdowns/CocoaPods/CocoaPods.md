@@ -133,6 +133,12 @@
    sudo gem install -n /usr/local/bin cocoapods
    ```
 
+- 如果需要指定某一版本
+
+  ```bash
+  sudo gem install -n /usr/local/bin cocoapods -v 1.10.2
+  ```
+
 - 检查版本, 确认安装成功
 
    ```bash
