@@ -80,7 +80,6 @@
   * [FaceAware](https://github.com/BeauNouvelle/FaceAware) 让UIImageView展示出更好的对焦效果
   * [SwiftyFORM](https://github.com/neoneye/SwiftyFORM) 写表单页面, 需要`iOS 12+`
   * [MessageKit](https://github.com/MessageKit/MessageKit) A community-driven replacement for JSQMessagesViewController
-  * [MultiProgressView](https://github.com/mac-gallagher/MultiProgressView) An animatable view that depicts multiple progresses over time. Modeled after UIProgressView
   * [Charts](https://github.com/danielgindi/Charts)
 
   * 分页视图
@@ -124,7 +123,7 @@
     * 进度条
       * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
       * [HGCircularSlider](https://github.com/HamzaGhazouani/HGCircularSlider)
-      * [MultiProgressView](https://github.com/mac-gallagher/MultiProgressView)
+      * [MultiProgressView](https://github.com/mac-gallagher/MultiProgressView) An animatable view that depicts multiple progresses over time. Modeled after UIProgressView
       * [DockProgress](https://github.com/sindresorhus/DockProgress) `macOS`
 
     * 相簿
@@ -211,3 +210,4 @@
   * [ResponseDetective](https://github.com/netguru/ResponseDetective) 一个非嵌入式框架，用于拦截应用程序和服务器之间的任何传出请求和传入响应以用于调试目的.
   * [AcknowList](https://github.com/vtourraine/AcknowList)
   * [Highlightr](https://github.com/raspu/Highlightr) iOS & OSX Syntax Highlighter.
+  
