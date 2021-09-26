@@ -119,6 +119,7 @@
     * [BEMCheckBox](https://github.com/Boris-Em/BEMCheckBox) Tasteful Checkbox for iOS. (Check box)
     * [M13Checkbox](https://github.com/Marxon13/M13Checkbox/blob/master/M13Checkbox.podspec) A customizeable checkbox for iOS
     * [Floaty](https://github.com/kciter/Floaty) Floating Action Button for iOS
+    * [ImageSlideshow](https://github.com/zvonicek/ImageSlideshow) `1.5k` 图片预览轮播
 
     * 进度条
       * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
@@ -127,12 +128,13 @@
       * [DockProgress](https://github.com/sindresorhus/DockProgress) `macOS`
 
     * 相簿
-      * [ImagePicker](https://github.com/hyperoslo/ImagePicker) 拍照+图片选择 `4.5k`
+      * [ImagePicker](https://github.com/hyperoslo/ImagePicker) 拍照+图片选择 `4.6k`
       * [ZLPhotoBrowser](https://github.com/longitachi/ZLPhotoBrowser) 微信样式的图片选择器，支持预览/相册内拍照及录视频、拖拽/滑动选择，编辑图片/视频，支持多语言国际化等功能 `3.7k`
-      * [YPImagePicker](https://github.com/Yummypets/YPImagePicker) `3.4k`
-      * [SKPhotoBrowser](https://github.com/suzuki-0000/SKPhotoBrowser) 受Facebook启发的简单PhotoBrowser / Viewer，由swift编写的twitter照片浏览器 `2.2k`
-      * [TLPhotoPicker](https://github.com/tilltue/TLPhotoPicker) `facebook`样式 `1.7k`
-      * [Gallery](https://github.com/hyperoslo/Gallery) `1.3k`
+      * [YPImagePicker](https://github.com/Yummypets/YPImagePicker) `3.6k`
+      * [SKPhotoBrowser](https://github.com/suzuki-0000/SKPhotoBrowser) 受Facebook启发的简单PhotoBrowser / Viewer，由swift编写的twitter照片浏览器 `2.3k`
+      * [TLPhotoPicker](https://github.com/tilltue/TLPhotoPicker) `facebook`样式 `1.8k`
+      * [Gallery](https://github.com/hyperoslo/Gallery) `1.4k`
+      * [PhotoBrowser](https://github.com/JiongXing/PhotoBrowser) `1.1k`
 
   * 动画
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
