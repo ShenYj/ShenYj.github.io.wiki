@@ -212,4 +212,5 @@
   * [ResponseDetective](https://github.com/netguru/ResponseDetective) 一个非嵌入式框架，用于拦截应用程序和服务器之间的任何传出请求和传入响应以用于调试目的.
   * [AcknowList](https://github.com/vtourraine/AcknowList)
   * [Highlightr](https://github.com/raspu/Highlightr) iOS & OSX Syntax Highlighter.
+  * [Rainbow](https://github.com/onevcat/Rainbow) Delightful console output for Swift developers.
   
