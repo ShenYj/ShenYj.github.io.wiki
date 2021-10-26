@@ -50,7 +50,7 @@
     * [ReachabilitySwift](https://github.com/ashleymills/Reachability.swift) 用来检查应用当前的网络连接状况
     * [Moya](https://github.com/Moya/Moya) 网络抽象层
     * [KafkaRefresh](https://github.com/OpenFeyn/KafkaRefresh)
-    * [ESPullToRefresh](https://github.com/eggswift/pull-to-refresh) 下拉刷新, 有些瑕疵
+    * [ESPullToRefresh](https://github.com/eggswift/pull-to-refresh) 下拉刷新, 有些瑕疵 MJ依旧很香
     * [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) JSON解析
     * [MoyaMapper](https://github.com/MoyaMapper/MoyaMapper) 基于Moya和SwiftJSON, 通过插件的方式进行解析
     * [Argo](https://github.com/thoughtbot/Argo) 函数式json解析转换库
@@ -81,6 +81,7 @@
   * [SwiftyFORM](https://github.com/neoneye/SwiftyFORM) 写表单页面, 需要`iOS 12+`
   * [MessageKit](https://github.com/MessageKit/MessageKit) A community-driven replacement for JSQMessagesViewController
   * [Charts](https://github.com/danielgindi/Charts)
+  * [CollectionViewPagingLayout](https://github.com/amirdew/CollectionViewPagingLayout) 一个相当优秀的CollectionView layout库
 
   * 分页视图
     * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
@@ -202,6 +203,7 @@
   * [ScheduledNotificationsViewController](https://github.com/nicephoton/ScheduledNotificationsViewController) 本地通知调试工具
   * [Log](https://github.com/delba/Log) log输出
   * [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) 设计模式
+  * [Starscream](https://github.com/daltoniam/Starscream) Socket库
   * [BlueSocket](https://github.com/Kitura/BlueSocket) Socket framework for Swift
   * [xSwift](https://github.com/exercism/swift)
   * [swift-html](https://github.com/pointfreeco/swift-html)
