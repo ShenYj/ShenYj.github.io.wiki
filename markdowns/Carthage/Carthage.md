@@ -76,7 +76,16 @@
 
 ## 顺藤摸瓜
 
-在尝试修复这个`PR`期间， 还见识到了一些从未用过的脚本命令:
+- 在尝试修复这个`PR`期间， 还见识到了一些从未用过的脚本命令:
 
-- [set -u/set -o nounset、set -e、 set -o pipefail](http://www.ruanyifeng.com/blog/2017/11/bash-set.html)
-- [trap](https://www.cnblogs.com/maxgongzuo/p/6372898.html)
+  - [set -u/set -o nounset、set -e、 set -o pipefail](http://www.ruanyifeng.com/blog/2017/11/bash-set.html)
+  - [trap](https://www.cnblogs.com/maxgongzuo/p/6372898.html)
+
+- 接触了`travis`、`Circle CI 1.0/2.0`和`GitHub WorkFlow`这三种`CI`方案
+
+  - 根目录下存在`.travis.yml`文件的使用的是`travis CI`方案
+  - 根目录下存在`.circle.yml`文件的使用的是`Circle CI 1.0`方案
+  - 根目录下存在`.circle/.config.yml`文件的使用的是`Circle CI 2.0`方案
+  - 根目录下存在`.github/workflows/xx.yml`文件的使用的是`GitHub WorkFlows CI`方案  
+
+  在此期间， 我翻看了几个`Rx`类库对比， 得到了自己对这几个`CI`方案浅显的判断结论， 我觉得帮助最大的就是`NSObject_Rx`这个库，通过`Git`提交记录， 类库从最初的`travis`迁移到`circle ci 1.0`, 又升级到`2.0`
