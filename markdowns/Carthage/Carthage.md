@@ -9,6 +9,8 @@
 
 - [命令简介](#命令简介)
 - [关键参数补充](#关键参数补充)
+- [关于这次CI遇到的问题](#关于这次CI遇到的问题)
+- [顺藤摸瓜](#顺藤摸瓜)
 
 ## 命令简介
 
@@ -26,7 +28,9 @@
 | validate        | Validate that the versions in Cartfile.resolved are compatible with the Cartfile requirements
 | version         | Display the current version of Carthage
 
-> 关于`Carthage`的安装使用， 直接查询`GitHub`上的`Readme`就够了， 只能用简单和详细来描述了， 没有总结的必要了
+> 关于`Carthage`的安装使用， 直接查询`GitHub`上的`Readme`就够了， 只能用简单和详细来描述了， 没有总结的必要了 
+>  
+> [Artifacts](https://github.com/Carthage/Carthage/blob/master/Documentation/Artifacts.md)
 
 ### `update`与`bootstrap`区别
 
@@ -47,5 +51,32 @@
 | --no-build           |
 | --no-use-binaries    | Pass --no-use-binaries to make Carthage rebuild the dependency from source, which will produce an XCFramework. <br>  This flag indicates Carthage to not use the pre-built frameworks released in GitHub, but build from scratch. Why would we want that if it takes more time? Because pre-built frameworks do not always work well for your project (it is corrupted or it was built with another Swift or XCode version) and they don’t support step-by-step debugging.
 
-> 摘自`Carthage`的官方描述
+> 摘自`Carthage`的官方描述  
+>
 > [其他参考外链](https://medium.com/wolox/how-to-carthage-efficiently-4913b8378898)
+
+## 关于这次CI遇到的问题
+
+- `Carthage`  
+  - [0.37.0 — Architectural Alchemy](https://github.com/Carthage/Carthage/releases/tag/0.37.0)  
+  - [0.38.0 — Prebuilt Parity](https://github.com/Carthage/Carthage/releases)
+  - [Using Carthage with Xcode 12](https://github.com/Carthage/Carthage/blob/master/Documentation/Xcode12Workaround.md)  
+
+  从`issuses`和官方文档中可以看出， `0.37`和`0.38`是两个关键的版本, 尤其是`0.37`这个版本  
+
+- `Xcode 12`
+  - `xcframework`
+  - `M1`
+
+  苹果这期间新发布的`M1`模拟器指令集与`iPhone`真机(arm64)冲突了， `Carthage`很尴尬， 对此`Carthage`也给出了方案（[Using Carthage with Xcode 12](https://github.com/Carthage/Carthage/blob/master/Documentation/Xcode12Workaround.md) ），就是将`M1`的模拟器指令集移除， 所以在很多开源库中可见的那段脚本， 实际就是`Carthage`提供的方案
+
+针对这次的问题， 我将用三个开源库来分别实现一次`Travis`、`Circle CI 2.0`和`GitHub WorkFlow`的使用， 扩展自己对于`CI`方面的经验
+
+> TBD...
+
+## 顺藤摸瓜
+
+在尝试修复这个`PR`期间， 还见识到了一些从未用过的脚本命令:
+
+- [set -u/set -o nounset、set -e、 set -o pipefail](http://www.ruanyifeng.com/blog/2017/11/bash-set.html)
+- [trap](https://www.cnblogs.com/maxgongzuo/p/6372898.html)
