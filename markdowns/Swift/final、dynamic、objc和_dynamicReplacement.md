@@ -61,3 +61,8 @@
 
     [参考链接](https://github.com/apple/swift/blob/main/test/attr/dynamicReplacement.swift)
 
+## 补充
+
+自由函数和那些在结构体上调用的方法是静态派发 (statically dispatched) 的。对于这些函数的调用，在编译的时候就已经确定了。对于静态派发的调用，编译器可能会实施 内联 (inline) 优化，也就是说，完全不去做函数调用，而是将函数调用替换为函数中需要执行的代码。优化器还能够帮助丢弃或者简化那些在编译时就能确定不会被实际执行的代码。
+
+类或者协议上的方法可能是动态派发 (dynamically dispatched) 的。编译器在编译时不需要知道哪个函数将被调用。在 Swift 中，这种动态特性要么由 vtable 来完成，要么通过 selector 和 objc_msgSend 来完成，前者的处理方式和 Java 或是 C++ 中类似，而后者只针对那些用 @objc 修饰的类和协议上的方法。
