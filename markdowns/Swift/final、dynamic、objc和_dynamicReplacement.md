@@ -38,27 +38,26 @@
 
     > 注: `@_dynamicReplacement`关键字需要使用在`extension`中
 
-***
+    e.g. `@_dynamicReplacement`
 
-e.g. `@_dynamicReplacement`
+    ```swift
+    class Person {
 
-```swift
-class Person {
-
-    dynamic func speechChinese() {
-        print("speechChinese")
+        dynamic func speechChinese() {
+            print("speechChinese")
+        }
     }
-}
 
-extension Person {
-    @_dynamicReplacement(for: speechChinese())
-    func speechEnglish() {
-        print("speechEnglish")
+    extension Person {
+        @_dynamicReplacement(for: speechChinese())
+        func speechEnglish() {
+            print("speechEnglish")
+        }
     }
-}
 
-let p = Person()
-p.speechChinese() // 此时会调用 speechEnglish()
-```
+    let p = Person()
+    p.speechChinese() // 此时会调用 speechEnglish()
+    ```
 
-[参考链接](https://github.com/apple/swift/blob/main/test/attr/dynamicReplacement.swift)
+    [参考链接](https://github.com/apple/swift/blob/main/test/attr/dynamicReplacement.swift)
+
