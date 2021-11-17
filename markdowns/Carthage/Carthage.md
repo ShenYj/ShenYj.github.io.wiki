@@ -54,6 +54,13 @@
 > 摘自`Carthage`的官方描述  
 >
 > [其他参考外链](https://medium.com/wolox/how-to-carthage-efficiently-4913b8378898)
+>
+> 更多命令介绍可以直接通过帮助命令查看:
+>
+  >```bash
+  >carthage help update
+  >```
+  >
 
 ## 关于这次CI遇到的问题
 
