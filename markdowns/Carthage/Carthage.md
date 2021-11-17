@@ -55,7 +55,7 @@
 >
 > [其他参考外链](https://medium.com/wolox/how-to-carthage-efficiently-4913b8378898)
 >
-> 更多命令介绍可以直接通过帮助命令查看:
+> 更多命令介绍可以直接通过帮助命令查看[link](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CI/Carthage%20help%20update.txt):
 >
   >```bash
   >carthage help update
