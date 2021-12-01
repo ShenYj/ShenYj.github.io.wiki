@@ -140,6 +140,7 @@
   * CocoaPods  
     * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
     * [podfile和podfile.lock文件](https://github.com/ShenYj/ShenYj.github.io/wiki/podfile和podfile.lock文件)
+    * [CocoaPods版本隔离](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods版本隔离)
     * [CocoaPods依赖库版本控制](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods依赖库版本控制)
     * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
     * [CocoaPods私有库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods私有库)
