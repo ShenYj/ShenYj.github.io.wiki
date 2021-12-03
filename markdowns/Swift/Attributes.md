@@ -32,7 +32,6 @@
 
         @attribute name
         @attribute name(attribute arguments)
-        
 
 > 一些声明属性接受参数，这些参数指定有关该属性以及如何将其应用于特定声明的更多信息。这些属性参数用括号括起来，其格式由它们所属的属性定义。
 
@@ -72,6 +71,12 @@
 - objc
 - propertyWrapper
 - testable
+
+Links:
+
+- [How to use #available to check for API availability](https://www.hackingwithswift.com/example-code/language/how-to-use-available-to-check-for-api-availability)
+- [How to use @available to deprecate old APIs](https://www.hackingwithswift.com/example-code/language/how-to-use-available-to-deprecate-old-apis)
+- [Swift API Availability](https://nshipster.com/available/)
 
 ## `二、Type Attributes`
 
