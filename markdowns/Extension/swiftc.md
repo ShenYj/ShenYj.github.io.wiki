@@ -1,7 +1,7 @@
 # swiftc
 
 - [Swiftc简介](#Swiftc简介)
-- [Swiftc编译过程](#Swift编译过程)
+- [Swiftc编译过程](#Swiftc编译过程)
 
 ## Swiftc简介
 
