@@ -15,6 +15,8 @@ Clang是一个由Apple主导编写，基于LLVM的C/C++/Objective-C编译器
 
 Clang是一个C++编写、基于LLVM、发布于LLVM BSD许可证下的C/C++/Objective-C/ Objective-C++编译器。它与GNU C语言规范几乎完全兼容(当然，也有部分不兼容的内容， 包括编译命令选项也会有点差异)，并在此基础上增加了额外的语法特性，比如C函数重载 (通过__attribute__((overloadable))来修饰函数)，其目标(之一)就是超越GCC
 
+![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/Clang与LLVM关系.png?raw=true)
+
 ## Object-C编译过程
 
 ![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/clang编译过程.png?raw=true)
