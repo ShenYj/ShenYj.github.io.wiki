@@ -113,3 +113,21 @@ union isa_t {
 - `extra_rc`:当表示该对象的引用计数值，实际上是引用计数值减 1， 例如，如果对象的引用计数为 10，那么 extra_rc 为 9。如果引用计数大于 10， 则需要使用到下面的 has_sidetable_rc
 
 > ![isa64情况](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/isa64情况.jpeg?raw=true)
+
+## isa指针
+
+> ![isa64情况](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/isa流程图.png?raw=true)
+>
+> 对象的isa指针指向所属的类  
+类的isa指针指向了所属的元类  
+元类的isa指向了根元类，根元类指向了自己  
+>
+> 类的superClass 指向父类最终到根类  
+根类的superclass指向nil  
+元类的superclass 指向父元类，最终到根元类  
+根元类的superclass 指向根类  
+>
+
+重点
+> - 继承是描述类与类之间的关系，而实例对象之间没有关系
+> - 根源类继承自NSObject，NSObject继承关系来自与 nil
