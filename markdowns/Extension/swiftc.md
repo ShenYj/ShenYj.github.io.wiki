@@ -1,9 +1,10 @@
 # swiftc
 
-- [Swiftc简介](#Swiftc简介)
-- [Swiftc编译过程](#Swiftc编译过程)
+- [Swiftc简介](#swiftc简介)
+- [Swiftc编译过程](#swiftc编译过程)
+- [Clang与swiftc对比](#Clang与swiftc对比)
 
-## Swiftc简介
+## swiftc简介
 
 Swift准确说有两种形式， 一种是类似python的那种基于解释器的运行方式； 还有一种就是在不使用解释器的情况下， 直接编译成可执行文件。第一种依赖swift这个解释器， 第二种依赖swiftc这个编译器前端。
 
@@ -13,7 +14,7 @@ swift直接跳转到了解释器模式， 而swiftc则尝试寻找swift文件，
 
 无法使用传统的clang去编译一个swift程序， 因为在xcode中编译swift代码的程序是swift这个“编译器”。之所以这样， 是因为swift在语言解释的时候和传统的clang有本质的区别， 感兴趣的可以查看[Chris Lattner亲自解释了原因](https://www.youtube.com/watch?v=Ntj8ab-5cvE)
 
-## Swiftc编译过程
+## swiftc编译过程
 
 ![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/swiftc编译过程.png?raw=true)
 
@@ -40,6 +41,10 @@ LLVM IR生成:IR生成(在lib/IRGen中实现)将SIL降低为LLVM IR 代码，此
 5、生成汇编代码
 
 6、生成可执行代码
+
+## Clang与swiftc对比
+
+![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/oc&swift编译过程.png?raw=true)
 
 ## 外链
 
