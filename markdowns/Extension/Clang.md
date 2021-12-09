@@ -2,6 +2,7 @@
 
 - [Clang简介](#Clang简介)
 - [Object-C编译过程](#Object-C编译过程)
+- [Clang与swiftc对比](#Clang与swiftc对比)
 - [Clang常用命令](#Clang常用命令)
   - [xcrun](xcrun)
 - [外链](#外链)
@@ -48,6 +49,10 @@ LLVM对IR进行优化后，会针对不同架构生成不同的目标代码，�
 7、连接器
 
 把编译产生的.o文件和（dylib,a,tbd）文件，生成一个mach-o文件
+
+## Clang与swiftc对比
+
+![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/oc&swift编译过程.png?raw=true)
 
 ## Clang常用命令
 
