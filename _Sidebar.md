@@ -52,6 +52,7 @@
 
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
   * [isa](https://github.com/ShenYj/ShenYj.github.io/wiki/isa)
+  * [类的内存分析](https://github.com/ShenYj/ShenYj.github.io/wiki/类的内存分析)
   </details>
 
   <!-- Swift相关 -->
@@ -117,6 +118,12 @@
   </details>
 
   <details><summary>SwiftUI</summary>
+
+  </details>
+
+  <details><summary>macOS</summary>
+
+  * AppKit
 
   </details>
 
