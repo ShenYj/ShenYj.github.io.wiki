@@ -192,15 +192,23 @@ struct class_rw_t {
 
 从源码中，我们可以知道class_rw_t是一个结构体，存储了方法列表，属性列表，协议列表等等。
 
-class_rw_t是在运行时生成的，它在realizeClass中生成，它包含了class_ro_t。  
-它在_objc_init方法中关于dyld的回调的map_images中最终将分类的方法与协议都插入到自己的方法列表、协议列表中。  
-它不包含成员变量列表，因为成员变量列表是在编译期就确定好的，它只保存在class_ro_t中。不过class_rw_t中包含了一个指向class_ro_t的指针。
-
 #### class_ro_t
 
 class_ro_t的内存结构
 
 ![class_ro_t](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/class_data_bits_t_class_ro_t.png?raw=true)
+
+- `class_rw_t`是在运行时生成的，它在`realizeClass`中生成，它包含了`class_ro_t`。
+它在`_objc_init`方法中关于`dyld`的回调的`map_images`中最终将分类的方法与协议都插入到自己的方法列表、协议列表中。  
+它不包含成员变量列表，因为成员变量列表是在编译期就确定好的，它只保存在`class_ro_t`中。不过`class_rw_t`中包含了一个指向`class_ro_t`的指针。
+
+- `class_ro_t`存放的是编译期间就确定的；而`class_rw_t`是在`runtime`时才确定，它会先将`class_ro_t`的内容拷贝过去，然后再将当前类的分类的这些属性、方法等拷贝到其中。所以可以说`class_rw_t`是`class_ro_t`的超集，当然实际访问类的方法、属性等也都是访问的`class_rw_t`中的内容
+
+- `class_rw_t`中的`property_list`中只有属性，没有成员变量
+  - 通过`{}`定义的成员变量，会存储在类的`bits`属性中，通过`bits -> data() ->ro() -> ivars`获取成员变量列表，除了包括成员变量，还包括属性定义的成员变量
+  - 通过`@property`定义的属性，也会存储在`bits`属性中，通过`bits -> data() -> properties() -> list`获取属性列表，其中只包含属性
+
+- 类中的方法列表除了包括实例方法，还包括属性的`set方法` 和 `get方法`, 还有系统在底层添加了一个c++的`.cxx_destruct`方法
 
 ## 外链
 
