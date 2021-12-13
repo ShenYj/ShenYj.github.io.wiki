@@ -213,3 +213,4 @@ class_ro_t的内存结构
 ## 外链
 
 - [深入理解 Objective-C：(八) explicit_atomic 汇编分析](https://www.reexpound.com/2021/05/21/深入理解-objective-c：八-explicit_atomic-汇编分析/)
+- [Type Encodings](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ObjCRuntimeGuide/Articles/ocrtTypeEncodings.html#//apple_ref/doc/uid/TP40008048-CH100)
