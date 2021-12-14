@@ -48,6 +48,8 @@ struct objc_class : objc_object {
 
 ### cache_t
 
+![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/关于Cache_t原理分析图.jpg?raw=true)
+
 cache_t的主要成员
 
 - `_buckets`： `struct bucket_t *`类型的一个结构体指针
@@ -214,3 +216,4 @@ class_ro_t的内存结构
 
 - [深入理解 Objective-C：(八) explicit_atomic 汇编分析](https://www.reexpound.com/2021/05/21/深入理解-objective-c：八-explicit_atomic-汇编分析/)
 - [Type Encodings](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ObjCRuntimeGuide/Articles/ocrtTypeEncodings.html#//apple_ref/doc/uid/TP40008048-CH100)
+- [Declared Properties](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ObjCRuntimeGuide/Articles/ocrtPropertyIntrospection.html#//apple_ref/doc/uid/TP40008048-CH101-SW1)

@@ -167,7 +167,7 @@
   * [GitHub图片不显示](https://github.com/ShenYj/ShenYj.github.io/wiki/GitHub图片不显示)
 
 * 扩展
-  * [编译器介绍](https://github.com/ShenYj/ShenYj.github.io/wiki/编译器)
+  * [编译器](https://github.com/ShenYj/ShenYj.github.io/wiki/编译器)
     * [llvm](https://github.com/ShenYj/ShenYj.github.io/wiki/llvm)
     * [Clang](https://github.com/ShenYj/ShenYj.github.io/wiki/Clang)
     * [swiftc](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftc)
