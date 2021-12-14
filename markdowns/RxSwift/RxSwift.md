@@ -5,6 +5,7 @@
 - [学习历程](#学习历程)
 - [MVVM](#MVVM)
 - [RxSwift版本变化](#RxSwift版本变化)
+- [RxSwift学习资源](#RxSwift学习资源)
 
 ## 学习历程
 
@@ -70,3 +71,35 @@
 |:---------:|:---------------------------:|
 | RxSwift 5 | [What’s new in RxSwift 5](https://freak4pc.medium.com/whats-new-in-rxswift-5-f7a5c8ee48e7) |
 | RxSwift 6 | [What’s new in RxSwift 6](https://dev.to/freak4pc/what-s-new-in-rxswift-6-2nog) |
+
+## RxSwift学习资源
+
+每个人都有自己的学习方法，但无非就是看资料+实践
+
+以我的`RxSwift`学习经历来讲应该算是少数，毕竟不是每家公司都允许你在赶项目的同时去学习新技术的，我是有一定自信的，因为`RN`我就是这么干的，但不得不说在学习曲线上`RxSwift`还是比较高的
+
+换个角度，也不是每个码农都愿意去牺牲自己时间的，在日常`RxSwift`技术交流的时候，不乏冒出一些声音，XXXX不就行了吗，没必要XXXXX，可能对他们来说这就是卷吧。
+
+在此，我整理了一些自己觉得不错的资料：
+
+- 单篇文章
+
+  - [RxSwift 核心实现原理](http://chuquan.me/2020/08/24/rxswift-core-implement/)
+  - [谈谈RxSwift中的错误处理](https://juejin.cn/post/6844903584903987214)
+  - [Testing Your RxSwift Code](https://www.raywenderlich.com/7408-testing-your-rxswift-code) RxSwift作者的文章
+  - [Throttle vs Debounce in RxSwift](https://medium.com/fantageek/throttle-vs-debounce-in-rxswift-86f8b303d5d4) 如果这篇文章看后你还是不懂节流和防抖，那就告别RxSwift吧
+
+- 系统性资料
+
+  - 逻辑教育Cooci讲师的一套文章[RxSwift](https://www.jianshu.com/p/5533c99bfa8e)
+  - RxSwift仓库下链接的翻译的中文文档 [RxSwift: ReactiveX for Swift](https://beeth0ven.github.io/RxSwift-Chinese-Documentation/)
+  - 中文资料 [RxSwift](http://rxswift.tbd.ink/RxSwiftStudy/Operator/Scheduler.html)
+
+- 书
+
+  - [RxSwift: Reactive Programming with Swift](https://www.raywenderlich.com/books/rxswift-reactive-programming-with-swift)
+
+- 项目
+
+  - [SwiftHub](https://github.com/khoren93/SwiftHub)
+  
