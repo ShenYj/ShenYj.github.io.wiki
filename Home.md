@@ -19,6 +19,7 @@
   * [剥离符号表strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
   * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)
   * [终端lldb环境运行可执行文件](https://github.com/ShenYj/ShenYj.github.io/wiki/lldb运行可执行文件)
+  * [self和super](https://github.com/ShenYj/ShenYj.github.io/wiki/self和super)
 
 <!-- 静态库、动态库相关 -->
 * 静态库、动态库相关
@@ -42,6 +43,8 @@
 
       * [Other Linker Flags (OTHER_LDFLAGS)](https://github.com/ShenYj/ShenYj.github.io/wiki/Other-Linker-Flags)
       * [Link-Time Optimization](https://www.llvm.org/docs/LinkTimeOptimization.html)
+  * [动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库)
+    * TBD
 
   <details><summary>Object-C</summary>
     
@@ -108,6 +111,7 @@
 
   <details><summary>Swift RxSwift</summary>
 
+  * [RxSwift](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift)
   * [短信倒计时](https://github.com/ShenYj/ShenYj.github.io/wiki/获取短信倒计时)
 
   </details>
