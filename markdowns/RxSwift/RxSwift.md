@@ -3,8 +3,8 @@
 ![.](https://github.com/ReactiveX/RxSwift/blob/main/assets/RxSwift_Logo.png?raw=true)
 
 - [学习历程](#学习历程)
-- [`MVVM`](#`MVVM`)
-- [`RxSwift`版本变化](#`RxSwift`版本变化)
+- [MVVM](#MVVM)
+- [RxSwift版本变化](#RxSwift版本变化)
 
 ## 学习历程
 
@@ -34,7 +34,7 @@
 
 - 因为发布了`RxSwift 6`这个大版本，而我对`RxSwift`衍生库依赖性较强，开始推动这些衍生库的更新，顺便就进去了，拉我进去的就是`Moya`的作者，为什么强调一下，因为在学习`RxSwift`后发现了一连串有意思的事情，比如`Moya 15.0`的发布，此处省略一万字。
 
-## `MVVM`
+## MVVM
 
 作为一名iOS开发者，感觉苹果在开发者文档这做的不是很专业，从苹果的示例代码和demo可见，很随意，比如在iOS移动端架构上没有一个官方的模板，网上的示例demo也都是五花八门，由于`Swift`语法更加灵活，代码风格更加的多变，让我最不能接受的就是：
 
@@ -62,7 +62,7 @@
 - [RxSwift + MVVM: how to feed ViewModels](https://medium.com/blablacar/rxswift-mvvm-66827b8b3f10)
 - [ViewModel in RxSwift world](https://medium.com/@SergDort/viewmodel-in-rxswift-world-13d39faa2cf5#.qse37r6jw)
 
-## `RxSwift`版本变化
+## RxSwift版本变化
 
 虽然想要整理`RxSwift`的版本变化，但我不会一条条的去罗列，因为其他人的文章也是翻译的`Shai Mishali`作者的文章，在此我罗列了原文的链接，有意的的是作者看起来是个喜新厌旧的人，发的文章还不在一块
 
