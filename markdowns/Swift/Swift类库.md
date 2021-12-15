@@ -192,6 +192,34 @@
   * [SwiftMock](https://github.com/mflint/SwiftMock) a mocking framework for Swift, 已经支持到了5.2, 仍在维护中的
   * [Dobby](https://github.com/trivago/Dobby) mocking and stubbing
 
+* Rx & MVVM
+
+  * [RxSwift](https://github.com/ReactiveX/RxSwift) 核心， 包含RxSwift、RxCocoa和RxRelay
+  * [RxSwiftExt](https://github.com/RxSwiftCommunity/RxDataSources) 操作符扩展
+  * [RxOptional](https://github.com/RxSwiftCommunity/RxOptional) 操作符扩展
+  * [NSObject-Rx](https://github.com/RxSwiftCommunity/NSObject-Rx) 基于`NSObject`的垃圾袋扩展
+
+  * 以下是一些具体业务场景的衍生库，根据需要选择
+
+    * [RxAlamofire](https://github.com/RxSwiftCommunity/RxAlamofire)
+    * [RxKeyboard](https://github.com/RxSwiftCommunity/RxKeyboard)
+    * [RxRealm](https://github.com/RxSwiftCommunity/RxRealm)
+    * [RxWebKit](https://github.com/RxSwiftCommunity/RxWebKit)
+    * [RxAlert](https://github.com/RxSwiftCommunity/RxAlert)
+    * [RxCoreLocation](https://github.com/RxSwiftCommunity/RxCoreLocation)
+    * [RxDataSources](https://github.com/RxSwiftCommunity/RxDataSources) 实现复杂列表时会用得到
+    * [RxGesture](https://github.com/RxSwiftCommunity/RxGesture)
+    * [RxAnimated](https://github.com/RxSwiftCommunity/RxAnimated)
+    * [RxKingfisher](https://github.com/RxSwiftCommunity/RxKingfisher)
+    * [RxLocalizer](https://github.com/RxSwiftCommunity/RxLocalizer) 需要注意， iOS 12+
+    * [RxTheme](https://github.com/RxSwiftCommunity/RxTheme)
+    * [RxReachability](https://github.com/RxSwiftCommunity/RxReachability)
+    * [RxNimble](https://github.com/RxSwiftCommunity/RxNimble)
+
+  * MVVM
+    * [CleanArchitectureRxSwift](https://github.com/sergdort/CleanArchitectureRxSwift)
+    * [SwiftHub](https://github.com/khoren93/SwiftHub) RxSwift+MVVM的开源项目
+
 * Other
 
   * [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) log工具 star 12k+
