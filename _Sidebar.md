@@ -23,6 +23,13 @@
 
   </details>
 
+  <!-- 蓝牙 -->
+  <details><summary>蓝牙</summary>
+
+  * [BLE地址类型](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE地址类型)
+
+  </details>
+
   <!-- 静态库、动态库相关 -->
   <details><summary>静态库、动态库</summary>
 
