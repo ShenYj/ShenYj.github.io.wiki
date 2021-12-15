@@ -54,6 +54,7 @@
   <details><summary>Object-C</summary>
 
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
+  * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
   * [类的内存分析](https://github.com/ShenYj/ShenYj.github.io/wiki/类的内存分析)
     * [isa](https://github.com/ShenYj/ShenYj.github.io/wiki/isa)
     * [objc_object](https://github.com/ShenYj/ShenYj.github.io/wiki/objc_object)
