@@ -27,6 +27,7 @@
   <details><summary>蓝牙</summary>
 
   * [BLE地址类型](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE地址类型)
+  * [蓝牙开发-CoreBluetooth基础](https://github.com/ShenYj/ShenYj.github.io/wiki/蓝牙开发-CoreBluetooth)
 
   </details>
 
