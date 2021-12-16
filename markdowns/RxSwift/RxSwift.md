@@ -9,6 +9,8 @@
 
 ## 学习历程
 
+![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/RxSwift/RxSwift&apple.jpeg?raw=true)
+
 我是`2021年4月份`才开始使用并学习`RxSwift`的
 
 > 为什么是使用并学习， 而不是学习并使用?  
