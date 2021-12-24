@@ -17,4 +17,10 @@ runtime 使用了发送消息 `objc_msgSend` 的方式对 `initialize` 方法进
     - 如果原类有分类，并且分类重写`initialize`，则会调用分类中的`initialize`(按着编译的反顺序，越后编译越先被执行, 源码的处理方式是插入到方法列表的前部)
     - 当子类没有`initialize`，会调用父类的 `initialize`，父类可能被调用多次
 
+- `initialize` 方法调用流程
+
+    `lookUpImpOrForward -> realizeAndInitializeIfNeeded_locked -> initializeAndLeaveLocked -> initializeAndMaybeRelock -> initializeNonMetaClass -> callInitialize -> initialize`
+
+    `initialize` 方法在第一次消息发送的时候才调用，所以并不会影响类和分类的加载情况
+
 ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/initialize.png?raw=true)

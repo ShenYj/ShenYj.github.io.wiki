@@ -59,6 +59,7 @@
   
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
   * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
+  * [initialize方法](https://github.com/ShenYj/ShenYj.github.io/wiki/initialize)
   * [类型编码](https://github.com/ShenYj/ShenYj.github.io/wiki/类型编码)
   * [类的内存分析](https://github.com/ShenYj/ShenYj.github.io/wiki/类的内存分析)
     * [isa](https://github.com/ShenYj/ShenYj.github.io/wiki/isa)
