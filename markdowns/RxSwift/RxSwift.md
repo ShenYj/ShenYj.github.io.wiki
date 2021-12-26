@@ -86,11 +86,11 @@
 
 - 单篇文章
 
+  - [Throttle vs Debounce in RxSwift](https://medium.com/fantageek/throttle-vs-debounce-in-rxswift-86f8b303d5d4) 初次接触Rx时，对它的理解是抽象的，比如看了很多操作符，不知道具体能做什么，这篇文章强烈推荐去看一下，以很具体的场景为例，让你感受Rx的魅力，如果这篇文章看后你还是不懂节流和防抖，那就告别RxSwift吧
   - [RxSwift 核心实现原理](http://chuquan.me/2020/08/24/rxswift-core-implement/)
   - [谈谈RxSwift中的错误处理](https://juejin.cn/post/6844903584903987214)
   - [Testing Your RxSwift Code](https://www.raywenderlich.com/7408-testing-your-rxswift-code) RxSwift作者的文章
-  - [Throttle vs Debounce in RxSwift](https://medium.com/fantageek/throttle-vs-debounce-in-rxswift-86f8b303d5d4) 如果这篇文章看后你还是不懂节流和防抖，那就告别RxSwift吧
-
+  
 - 系统性资料
 
   - 逻辑教育Cooci讲师的一套文章[RxSwift](https://www.jianshu.com/p/5533c99bfa8e)
