@@ -8,10 +8,10 @@
 ```C++
 OBJC_EXPORT void
 objc_msgSend(void /* id self, SEL op, ... */ )
-    OBJC_AVAILABLE(10.0, 2.0, 9.0, 1.0, 2.0);
+    OBJC_AVAILABLE(10.0, 2.0, 9.0, 1.0, 2.0);
 OBJC_EXPORT void
 objc_msgSendSuper(void /* struct objc_super *super, SEL op, ... */ )
-    OBJC_AVAILABLE(10.0, 2.0, 9.0, 1.0, 2.0);
+    OBJC_AVAILABLE(10.0, 2.0, 9.0, 1.0, 2.0);
     
 /// Specifies the superclass of an instance. 
 struct objc_super {
