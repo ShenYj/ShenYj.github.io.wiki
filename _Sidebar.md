@@ -69,14 +69,13 @@
   * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
   * [initialize方法](https://github.com/ShenYj/ShenYj.github.io/wiki/initialize)
   * [类型编码](https://github.com/ShenYj/ShenYj.github.io/wiki/类型编码)
-
   * [类的内存分析](https://github.com/ShenYj/ShenYj.github.io/wiki/类的内存分析)
     * [isa](https://github.com/ShenYj/ShenYj.github.io/wiki/isa)
     * [objc_object](https://github.com/ShenYj/ShenYj.github.io/wiki/objc_object)
     * [objc_class](https://github.com/ShenYj/ShenYj.github.io/wiki/objc_class)
       * [cache_t](https://github.com/ShenYj/ShenYj.github.io/wiki/cache_t)  
   
-  * [_objc_init函数](https://github.com/ShenYj/ShenYj.github.io/wiki/cache_t/objc_init)
+  * [_objc_init函数](https://github.com/ShenYj/ShenYj.github.io/wiki/objc_init)
 
   </details>
 
