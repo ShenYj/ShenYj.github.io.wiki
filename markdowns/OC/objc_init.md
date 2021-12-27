@@ -1,4 +1,20 @@
-# _objc_init
+# 应用程序的加载
+
+![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/app启动流程.png?raw=true)
+
+- [dyld加载流程](#dyld加载流程)
+- [外链](#外链)
+
+通过设置断点，在调用堆栈处验证：app启动从`dyld`的`_dyld_start`函数开始
+
+## dyld加载流程
+
+`dyld`（the dynamic link editor）是苹果的动态链接器，是苹果操作系统的重要组成部分，在app被编译打包成可执行文件格式的 Mach-O 文件后，交由`dyld`负责连接，加载程序
+
+
+
+
+## _objc_init
 
 `objc-os.mm`中源码
 
@@ -43,3 +59,8 @@ void _objc_init(void)
 #endif
 }
 ```
+
+
+## 外链
+
+* [OpenSource](https://opensource.apple.com/tarballs/dyld/)
