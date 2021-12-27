@@ -9,6 +9,7 @@
   * [iOS 启动时间测量](https://github.com/ShenYj/ShenYj.github.io/wiki/启动时间测量)
   * [忽略编译器警告](https://github.com/ShenYj/ShenYj.github.io/wiki/忽略编译器警告)
   * [DarkMode模式切换自动Log](https://github.com/ShenYj/ShenYj.github.io/wiki/TraitCollectionChange)
+  * [xcode调试环境变量](https://github.com/ShenYj/ShenYj.github.io/wiki/xcode调试环境变量)
   * [iPhone分辨率汇总](https://github.com/ShenYj/ShenYj.github.io/wiki/iPhone-分辨率汇总)
   * [Swift与OC桥接](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift与OC桥接)
   * [宏定义中的`#`和`##`操作符](https://github.com/ShenYj/ShenYj.github.io/wiki/宏定义中的%23%23操作符)
