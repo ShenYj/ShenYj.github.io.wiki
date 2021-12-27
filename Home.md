@@ -127,7 +127,7 @@
 
   <details><summary>Swift RxSwift</summary>
 
-  * [RxSwift](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift)
+  * [RxSwift学习阶段性总结：2021.12.15](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift)
   * [uc-获取验证码](https://github.com/ShenYj/ShenYj.github.io/wiki/获取短信倒计时)
 
   </details>
