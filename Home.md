@@ -3,7 +3,8 @@
 
 ## Apple
 
-* Common
+  <!-- Common -->
+  <details><summary>Common</summary>
 
   * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
   * [iOS 启动时间测量](https://github.com/ShenYj/ShenYj.github.io/wiki/启动时间测量)
@@ -23,45 +24,54 @@
   * [终端lldb环境运行可执行文件](https://github.com/ShenYj/ShenYj.github.io/wiki/lldb运行可执行文件)
   * [self和super](https://github.com/ShenYj/ShenYj.github.io/wiki/self和super)
 
-* 蓝牙
+  </details>
+
+  <!-- 蓝牙 -->
+  <details><summary>蓝牙</summary>
 
   * [BLE地址类型](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE地址类型)
-  * [蓝牙开发-CoreBluetooth基础](https://github.com/ShenYj/ShenYj.github.io/wiki/蓝牙开发-CoreBluetooth)
+  * [CoreBluetooth基础](https://github.com/ShenYj/ShenYj.github.io/wiki/蓝牙开发-CoreBluetooth)
   * [iOS 11蓝牙变化](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-11蓝牙变化)
   * [iOS蓝牙通讯-速率](https://github.com/ShenYj/ShenYj.github.io/wiki/蓝牙通讯-速率)
   * [实时更新外设RSSI](https://github.com/ShenYj/ShenYj.github.io/wiki/实时更新外设RSSI)
   * [iOS蓝牙开发小结](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS蓝牙开发小结)
 
-<!-- 静态库、动态库相关 -->
-* 静态库、动态库相关
+  </details>
+
+  <!-- 静态库、动态库相关 -->
+  <details><summary>静态库、动态库相关</summary>
 
   * [静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/静态库)
-    * 生成`.a`静态库
-      * [ar生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar生成.a静态库)
-      * [libtool生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/libtool生成.a静态库)
-    * 使用`.a`静态库
-      * [使用.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/使用.a静态库)
-      * [使用`AFN`静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/链接AFN-.a静态库)
-    * 静态库的探究
-      * [静态库的本质](https://github.com/ShenYj/ShenYj.github.io/wiki/静态库的本质)
-      * [ar查看.a静态库.o合集](https://github.com/ShenYj/ShenYj.github.io/wiki/ar查看.a静态库包含的目标文件)
-      * [ar和libtool合并.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar和libtool合并.a静态库)
-      * [手动将.a包装成Framework静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/framework静态库)
-    * 链接静态库的优化
-      * [Code Generation Options](https://github.com/ShenYj/ShenYj.github.io/wiki/Code-Generation-Options)
-      * [deadcode strip](https://github.com/ShenYj/ShenYj.github.io/wiki/deadcode-strip)
-      * [strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
+      * 生成`.a`静态库
+        * [ar生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar生成.a静态库)
+        * [libtool生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/libtool生成.a静态库)
+      * 使用`.a`静态库
+        * [使用.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/使用.a静态库)
+        * [使用`AFN`静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/链接AFN-.a静态库)
+      * 静态库的探究
+        * [静态库的本质](https://github.com/ShenYj/ShenYj.github.io/wiki/静态库的本质)
+        * [ar查看.a静态库.o合集](https://github.com/ShenYj/ShenYj.github.io/wiki/ar查看.a静态库包含的目标文件)
+        * [ar和libtool合并.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar和libtool合并.a静态库)
+        * [手动将.a包装成Framework静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/framework静态库)
+      * 链接静态库的优化
+        * [Code Generation Options](https://github.com/ShenYj/ShenYj.github.io/wiki/Code-Generation-Options)
+        * [deadcode strip](https://github.com/ShenYj/ShenYj.github.io/wiki/deadcode-strip)
+        * [strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
 
-      * [Other Linker Flags (OTHER_LDFLAGS)](https://github.com/ShenYj/ShenYj.github.io/wiki/Other-Linker-Flags)
-      * [Link-Time Optimization](https://www.llvm.org/docs/LinkTimeOptimization.html)
-  * [动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库)
-    * TBD
+        * [Other Linker Flags (OTHER_LDFLAGS)](https://github.com/ShenYj/ShenYj.github.io/wiki/Other-Linker-Flags)
+        * [Link-Time Optimization](https://www.llvm.org/docs/LinkTimeOptimization.html)
+    * [动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库)
+      * TBD
 
+  </details>
+
+  <!-- Object-C -->
   <details><summary>Object-C</summary>
   
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
   * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
   * [应用程序的加载](https://github.com/ShenYj/ShenYj.github.io/wiki/应用程序的加载)
+  * [load方法](https://github.com/ShenYj/ShenYj.github.io/wiki/load)
   * [initialize方法](https://github.com/ShenYj/ShenYj.github.io/wiki/initialize)
   * [类型编码](https://github.com/ShenYj/ShenYj.github.io/wiki/类型编码)
   * [类的内存分析](https://github.com/ShenYj/ShenYj.github.io/wiki/类的内存分析)
@@ -72,6 +82,7 @@
   
   </details>
 
+  <!-- Swift 基础 -->
   <details><summary>Swift 基础</summary>
 
   * [Swift 5.x 权限控制](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-权限)
@@ -142,6 +153,7 @@
 
   </details>
 
+  <!-- macOS -->
   <details><summary>macOS</summary>
 
   * AppKit TBD
@@ -153,7 +165,7 @@
 * [React-Native学习日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native学习日记)
 * [React-Native采坑日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native采坑日记)
 
-## 工具篇
+## 工具
 
 * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
 * [工具箱](https://github.com/ShenYj/ShenYj.github.io/wiki/工具箱)
