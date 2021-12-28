@@ -203,3 +203,5 @@
 * [Apple OpenSource](https://opensource.apple.com/tarballs/)
 * [linux-ln](https://wangchujiang.com/linux-command/c/ln.html)
 * [swift-tips](https://github.com/ShenYj/swift-tips)
+* [iPad 侧拉和分屏浏览快速启动](https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForSlideOverAndSplitView.html#//apple_ref/doc/uid/TP40015145-CH13-SW1)
+* [Picture in Picture Quick Start](https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForPictureInPicture.html)
