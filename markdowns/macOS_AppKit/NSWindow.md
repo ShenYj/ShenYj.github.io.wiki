@@ -12,6 +12,13 @@
   * [创建窗口](#创建窗口)
   * [窗口通知](#窗口通知)
   * [contentView](#contentView)
+  * [设置窗口的image和title](#设置窗口的image和title)
+  * [设置窗口的背景颜色](#设置窗口的背景颜色)
+  * [关闭窗口时终止应用](#关闭窗口时终止应用)
+  * [在窗口标题区域增加视图](#在窗口标题区域增加视图)
+  * [居中显示](#居中显示)
+  * [控制窗口的显示位置](#控制窗口的显示位置)
+  * [应用关闭后点击Dock菜单再次打开应用](#应用关闭后点击Dock菜单再次打开应用)
 * [总结](#总结)
 * [外链](#外链)
 
@@ -220,12 +227,140 @@ func createWindow() {
     self.window.contentViewController = vc
     ```
 
+### 设置窗口的image和title
+
+- 窗口的标题由Title 属性直接设置即可
+- image 需要先设置窗口的`representedURL`后在设置`standardWindowButton`来设置`image`
+
+    ```swift
+    window.representedURL = URL(string: "WindowTitle")
+    let image = NSImage(named: NSImage.Name.init("logo"))
+    window.standardWindowButton(.documentIconButton)?.image = image
+    ```
+
+    效果图
+
+    ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/macOS/设置window的image.png?raw=true)
+
+### 设置窗口的背景颜色
+
+刚开始接触NSWindow时， 我还是按照iOS习惯的方式去设置contentView或view的颜色，发现行不通
+
+其实NSWindow如果需要设定背景色，直接设置`backgroundColor`属性就行了
+
+```swift
+window.backgroundColor = NSColor.green
+```
+
+效果图
+
+![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/macOS/设置window背景色.png?raw=true)
+
+### 关闭窗口时终止应用
+
+默认情况下当你关闭最后的窗口后发现`dock`上应用进程还在， 如果需要保证关闭最后一个窗口或者关闭应用唯一的窗口时应用自动退出， 有两种方式
+
+- 在AppDelegate 中增加如下代码
+
+    ```swift
+    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { true }
+    ```
+
+- 监听通知，判断关闭的窗口为当前主程序window 时执行关闭应用
+
+    ```swfit
+    func applicationDidFinishLaunching(_ aNotification: Notification) {
+        // Insert code here to initialize your application
+        NotificationCenter.default.addObserver(self, selector: #selector(windowClose(notification:)), name: NSWindow.willCloseNotification, object: nil)
+    }
+
+    @objc func windowClose(notification: Notification) {
+        if let window = notification.object {
+            if window as? NSObject == NSApplication.shared.keyWindow {
+                NSApp.terminate(self)
+            }
+        }
+    }
+    ```
+
+### 在窗口标题区域增加视图
+
+通过获取contentView 的父视图，可以将提示信息或操作按钮（如注册按钮）增加到窗口顶部区域，提醒用户操作
+
+```swift
+func addButtonToTitleBar() {
+    let titleView = modalWindow.standardWindowButton(.closeButton)?.superview
+    let button = NSButton()
+    let x = (modalWindow.contentView?.frame.width)! - 100
+    let frame = CGRect(x: x, y: 0, width: 80, height: 24)
+    button.frame = frame
+    button.title = "Register"
+    button.bezelStyle = .roundRect
+    titleView?.addSubview(button)
+}
+```
+
+效果图
+
+![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/macOS/标题区增加视图.png?raw=true)
+
+### 居中显示
+
+- 调用窗口的center 方法
+
+  由于窗口有历史记忆功能，会记住上次应用运行时退出前的frame位置， 因此需要现在界面中通过代码设置它的`isRestoreable`属性为`false`
+
+  ```swift
+  self.window?.isRestorable = false
+  self.window?.center()
+  ```
+
+- 在视图控制器的`viewDidAppear`方法中获取当前`view`的窗口属性对象后进行处理
+
+    ```swift
+    override func viewDidAppear() {
+        super.viewDidAppear()
+        self.view.window?.isResizable = false
+        self.view.window?.center()
+    }
+    ```
+
+### 控制窗口的显示位置
+
+调用窗口的`setFrame`方法可以控制窗口的位置，如果希望通过代码控制窗口的位置，同样也必须关闭`isRestorable`属性
+
+```swift
+self.window?.isRestorable = false
+self.window?.setFrame(CGRect(x: 0, y: 0, width: 100, height: 100), display: true)
+```
+
+### 应用关闭后点击Dock菜单再次打开应用
+
+在`AppDelegate`中实现协议方法，在防范重重新打开窗口
+
+```swift
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+    self.window.makeKeyAndOrderFront(self)
+    return true
+}
+```
+
 ## 总结
 
 窗口的注意点
 
 - 任何窗口的关闭要么通过点击左上角的系统关闭按钮，要么通过代码执行窗口的`close`方法来关闭
 - 对于任何一种模态窗口，关闭后还必须额外调用结束模态的方法去结束状态。如果点击了窗口的左上角关闭按钮，而没有执行结束模态的方法，整个应用仍然处于模态状态，应用的其他窗口无法正常工作
+
+一般情况下很少需要单独创建和管理窗口对象。
+
+窗口的创建都是基于项目场景模板创建的，或者通过WindowController 创建和管理的。
+
+- 新建一个项目，工程自动生成MainMenu.xib中会包含一个窗口对象，这个窗口是由AppDelegate 管理的
+- 新建一个项目，勾选Create Document-Based Application，自动生成的Document.xib 会包含一个窗口对象，它是由NSDocument 类来管理的
+- 新建一个NSWindowController 的子类WindowController， 勾选使用xib， 自动生成的WindowController.xib 中包含一个窗口对象
+
+实际项目开发中，推荐创建一个NSWindowController类，然后调用它的`showWindow`方式来显示
 
 ## 外链
 
