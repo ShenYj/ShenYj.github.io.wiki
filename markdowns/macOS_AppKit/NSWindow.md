@@ -98,6 +98,7 @@ class ViewController: NSViewController {
                               defer: false)
         window.title = "modal window"
         window.center()
+        window.isReleasedWhenClosed = false
         return window
     }()
 
@@ -126,6 +127,8 @@ class ViewController: NSViewController {
 > 如果用户直接点击窗口左上角的关闭按钮，此刻虽然窗口关闭了，但是整个应用仍然处于模态状态，任何操作都无法得到相应。因此需要监听窗口关闭事件，增加结束模态的方法的调用。
 
 > 此处为了便于代码的阅读， 写在了`ViewController`下， 监听模态的结束，可以放在`AppDelegate`中
+
+> 默认window被关闭后会自动被释放， 当你关闭模态状态再次展示这个懒加载的window时会crash， 关闭子自动释放内存`isReleasedWhenClosed`后就可以重新的模态展示了
 
 ```swift
 func applicationDidFinishLaunching(_ aNotification: Notification) {
