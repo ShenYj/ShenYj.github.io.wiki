@@ -22,13 +22,23 @@
 * [总结](#总结)
 * [外链](#外链)
 
+创建好macOS的App后，默认产生的`Main.storyboard`含有了三个层次：
+
+`Application Scene`、`Window Controller Scene`、`View Controller Scene`。
+
+`Mac App`标准结层次构：`Application` → `(WindowController→Window)` → `(ViewController→View)`
+
 ## 窗口 NSWindow 简介
 
 应用UI视图的容器， 负责接收用户的鼠标、键盘等系统事件，转发消息到相关的接收者对象。
 
+![.](https://developer.apple.com/library/archive/documentation/General/Conceptual/MOSXAppProgrammingGuide/Art/main_event_loop_2x.png)
+
 AppKit提供的一些子类化的窗口还可以实现一些辅助的交互功能，比如文件打开/保存的对话框、字体颜色选择器等
 
 ### 活动窗口与非活动窗口
+
+![.](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/WinPanel/Art/main_key_inactive.png)
 
 每个应用程序启动后至少会打开一个窗口。运行多个应用时，屏幕上会打开多个窗口。我们把当前用户正在工作的应用的窗口成为活动窗口，其他应用的窗口相应的成为非活动窗口
 
@@ -37,6 +47,8 @@ AppKit提供的一些子类化的窗口还可以实现一些辅助的交互功�
 可以接收输入事件（键盘、鼠标、触控板等外部设备）的窗口对象成为键盘窗口（Key Window），当前的活动窗口也成为主窗口（Main Window）。一个时刻只能有一个键盘窗口（响应键盘鼠标等外设的窗口）和一个主窗口，又可以是不同的窗口。
 
 比如当主窗口可以接收输入事件时，它同时是键盘窗口
+
+更多介绍可以阅读苹果文档[Window Layering and Types of Windows](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/WinPanel/Concepts/ChangingMainKeyWindow.html#//apple_ref/doc/uid/20000236-129044)
 
 ### 面板 NSPanel
 
@@ -125,6 +137,8 @@ func applicationDidFinishLaunching(_ aNotification: Notification) {
     NSApplication.shared.stopModal()
 }
 ```
+
+> 在其他资料中，在`NSApplication.shared.runModal(for: window)`后直接执行了关闭`window.close()`，进行模态展示后直接调用`close()`并不会将其关闭，事实上，当一个窗口以 `runModel(for:)` 的方式显示出来之后，应用会进入一个模态过程。这个动作相当于启动了一个阻塞的线程，启动方法调用之后的所有代码都会被阻塞住，只有在调用了 `stopModel` 停止 模态过程 后，代码才会继续执行。
 
 ## 模态会话窗口 Modal Session
 
@@ -364,5 +378,10 @@ self.window?.setFrame(CGRect(x: 0, y: 0, width: 100, height: 100), display: true
 
 ## 外链
 
+* [Window Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/WinPanel/Introduction.html)
+  * [Window Layering and Types of Windows](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/WinPanel/Concepts/ChangingMainKeyWindow.html#//apple_ref/doc/uid/20000236-129044)
+* [Mac App Programming Guide](https://developer.apple.com/library/archive/documentation/General/Conceptual/MOSXAppProgrammingGuide/Introduction/Introduction.html)
 * [AppKit](https://developer.apple.com/documentation/appkit)
   * [Windows, Panels, and Screens](https://developer.apple.com/documentation/appkit/windows_panels_and_screens)
+* [macOS 开发之 Windows 和 WindowController](https://blog.smslit.cn/2019/04/01/macOS-dev-windows-and-windowcontroller/)
+* [Windows and WindowController Tutorial for macOS](https://www.raywenderlich.com/613-windows-and-windowcontroller-tutorial-for-macos)
