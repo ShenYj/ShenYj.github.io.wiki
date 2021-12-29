@@ -218,3 +218,7 @@
 * [swift-tips](https://github.com/ShenYj/swift-tips)
 * [iPad 侧拉和分屏浏览快速启动](https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForSlideOverAndSplitView.html#//apple_ref/doc/uid/TP40015145-CH13-SW1)
 * [Picture in Picture Quick Start](https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForPictureInPicture.html)
+
+## 生活
+
+* [EP3246咖啡机设定](https://github.com/ShenYj/ShenYj.github.io/wiki/EP3246咖啡机设定)
