@@ -71,6 +71,7 @@
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
   * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
   * [应用程序的加载](https://github.com/ShenYj/ShenYj.github.io/wiki/应用程序的加载)
+  * [non-lazy classes & lazy classes](https://github.com/ShenYj/ShenYj.github.io/wiki/non-lazy_classes)
   * [load方法](https://github.com/ShenYj/ShenYj.github.io/wiki/load)
   * [initialize方法](https://github.com/ShenYj/ShenYj.github.io/wiki/initialize)
   * [类型编码](https://github.com/ShenYj/ShenYj.github.io/wiki/类型编码)
