@@ -300,9 +300,29 @@
 
 ## load方法的实现、实现方式对类加载到内存的影响
 
-|  主类   |   分类  | 类加载方式 |   类加载情况           |  分类加载情况
-|:------:|:------:|:---------:|:--------------------:|:-------------------------------:|
-|  load  |  load  | non-lazy  | 类在`map_images`加载   | 分类在`load_image`加载
-|  load  |    -   | non-lazy  | 类在`map_images`加载   | 分类方法已经通过`mach-o`读取到`ro`里
-|   -    |  load  | non-lazy  | 类在`map_images`加载   | 分类方法已经通过`mach-o`读取到`ro`里
-|   -    |    -   | lazy      | 类在第一次消息转发时加载 | 分类方法已经通过`mach-o`读取到`ro`里
+- 懒加载类 与 懒加载分类
+
+    其中`realizeClassMaybeSwiftMaybeRelock`是消息流程中慢速查找中有的函数，即在第一次调用消息时才有的函数
+
+- 非懒加载类 与 非懒加载分类
+
+    `map_images -> map_images_nolock -> _read_images -> readClass -> _getObjc2NonlazyClassList -> realizeClassWithoutSwift -> methodizeClass -> attachToClass`， 此时的mlists是一维数组，然后走到load_images部分
+
+    `load_images --> loadAllCategories -> load_categories_nolock -> load_categories_nolock -> attachCategories -> attachLists`，此时的mlists是二维数组
+
+- 非懒加载类 与 懒加载分类 `即主类实现了+load方法，分类未实现+load方法`
+
+    类 和 分类的加载是在`read_images`就加载数据了， 其中data数据在编译时期就已经完成了
+
+- 懒加载类 与 非懒加载分类
+
+    懒加载类 + 非懒加载分类的数据加载，只要分类实现了`load`，会迫使主类提前加载,即 主类 强行转换为 非懒加载类
+
+  ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/load_images流程图.jpeg?raw=true)
+
+    |  主类   |   分类  | 类加载方式 |   类加载情况           |  分类加载情况
+    |:------:|:------:|:---------:|:--------------------:|:-------------------------------:|
+    |  load  |  load  | non-lazy  | 类在`map_images`加载   | 分类在`load_images`加载
+    |  load  |    -   | non-lazy  | 类在`map_images`加载   | 分类方法已经通过`mach-o`读取到`ro`里
+    |   -    |  load  | non-lazy  | 类在`map_images`加载   | 分类方法已经通过`mach-o`读取到`ro`里
+    |   -    |    -   | lazy      | 类在第一次消息转发时加载  | 分类方法已经通过`mach-o`读取到`ro`里
