@@ -121,6 +121,7 @@
     * [M13Checkbox](https://github.com/Marxon13/M13Checkbox/blob/master/M13Checkbox.podspec) A customizeable checkbox for iOS
     * [Floaty](https://github.com/kciter/Floaty) Floating Action Button for iOS
     * [ImageSlideshow](https://github.com/zvonicek/ImageSlideshow) `1.5k` 图片预览轮播
+    * [Swift Markdown](https://github.com/ShenYj/swift-markdown)
 
     * 进度条
       * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
