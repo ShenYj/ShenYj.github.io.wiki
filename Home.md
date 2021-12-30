@@ -220,6 +220,7 @@
   * [Mac App Programming Guide](https://developer.apple.com/library/archive/documentation/General/Conceptual/MOSXAppProgrammingGuide/Introduction/Introduction.html)
 * Swift
   * [What's new in Swift](https://www.hackingwithswift.com/swift)
+  * [Swift Programming Language Evolution](https://github.com/apple/swift-evolution)
   * [swift-tips](https://github.com/ShenYj/swift-tips)
 * SwiftUI
   * [Fucking SwiftUI](https://fuckingswiftui.com)
