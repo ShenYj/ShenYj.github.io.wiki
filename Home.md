@@ -177,8 +177,7 @@
     * [pod lib/spec lint一直失败](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods类库开发校验失败)
     * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
     * [CocoaPods-Package](https://github.com/ShenYj/ShenYj.github.io/wiki/cocoapods-packager)
-  * Carthage  
-    * [Carthage](https://github.com/ShenYj/ShenYj.github.io/wiki/Carthage)
+  * [Carthage](https://github.com/ShenYj/ShenYj.github.io/wiki/Carthage)
 
 * [工具箱](https://github.com/ShenYj/ShenYj.github.io/wiki/工具箱)
 * [ios-minicap](https://github.com/ShenYj/ShenYj.github.io/wiki/ios-minicap)
