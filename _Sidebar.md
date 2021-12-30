@@ -166,6 +166,17 @@
 
 * 工具篇
   * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
+    * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
+    * [podfile和podfile.lock文件](https://github.com/ShenYj/ShenYj.github.io/wiki/podfile和podfile.lock文件)
+    * [CocoaPods版本隔离](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods版本隔离)
+    * [CocoaPods依赖库版本控制](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods依赖库版本控制)
+    * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
+    * [CocoaPods私有库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods私有库)
+    * [pod lib/spec lint一直失败](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods类库开发校验失败)
+    * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
+    * [CocoaPods-Package](https://github.com/ShenYj/ShenYj.github.io/wiki/cocoapods-packager)
+  * [Carthage](https://github.com/ShenYj/ShenYj.github.io/wiki/Carthage)
+  
   * [工具箱](https://github.com/ShenYj/ShenYj.github.io/wiki/工具箱)
   * [ios-minicap](https://github.com/ShenYj/ShenYj.github.io/wiki/ios-minicap)
   * [libimobiledevice](https://github.com/ShenYj/ShenYj.github.io/wiki/libimobiledevice)
@@ -176,20 +187,6 @@
   * 自动化
     * [自动化测试框架](https://github.com/ShenYj/ShenYj.github.io/wiki/自动化测试框架)
     * [UI自动化- UIRecorder](https://github.com/ShenYj/ShenYj.github.io/wiki/UIRecorder环境搭建和使用)
-
-  * CocoaPods  
-    * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
-    * [podfile和podfile.lock文件](https://github.com/ShenYj/ShenYj.github.io/wiki/podfile和podfile.lock文件)
-    * [CocoaPods版本隔离](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods版本隔离)
-    * [CocoaPods依赖库版本控制](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods依赖库版本控制)
-    * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
-    * [CocoaPods私有库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods私有库)
-    * [pod lib/spec lint一直失败](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods类库开发校验失败)
-    * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
-    * [CocoaPods-Package](https://github.com/ShenYj/ShenYj.github.io/wiki/cocoapods-packager)
-  
-  * Carthage  
-    * [Carthage](https://github.com/ShenYj/ShenYj.github.io/wiki/Carthage)
 
 * TroubleShooting
   * [Xcode 11 + OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
