@@ -92,3 +92,7 @@
 ## Releasing OCLint 20.11
 
 `Nov 18, 2020`更新 [v20.11](https://oclint.org/news/2020/11/18/release-20-11.html)
+
+## Releasing OCLint 21.10
+
+`Oct 26, 2021`更新 [v21.10](https://oclint.org/news/2021/10/26/release-21-10.html)
