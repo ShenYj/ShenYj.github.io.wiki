@@ -293,8 +293,8 @@
   - `methodizeClass`
 
 - 非懒加载类（`map_images`的时候 加载所有数据）
-  - `_getObjc2NonlazyClassList`
   - `readClass`
+  - `_getObjc2NonlazyClassList`
   - `realizeClassWithoutSwift`
   - `methodizeClass`
 
