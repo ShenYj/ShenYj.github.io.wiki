@@ -308,7 +308,7 @@
 
     `map_images -> map_images_nolock -> _read_images -> readClass -> _getObjc2NonlazyClassList -> realizeClassWithoutSwift -> methodizeClass -> attachToClass`， 此时的mlists是一维数组，然后走到load_images部分
 
-    `load_images --> loadAllCategories -> load_categories_nolock -> load_categories_nolock -> attachCategories -> attachLists`，此时的mlists是二维数组
+    `load_images --> loadAllCategories -> load_categories_nolock -> attachCategories -> attachLists`，此时的mlists是二维数组
 
 - 非懒加载类 与 懒加载分类 `即主类实现了+load方法，分类未实现+load方法`
 
