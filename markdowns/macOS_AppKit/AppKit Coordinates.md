@@ -65,7 +65,6 @@ class ViewController: NSViewController {
         view.frame = NSRect(x: 10, y: 10, width: 200, height: 200)
         view.wantsLayer = true
         view.layer?.backgroundColor = NSColor.orange.cgColor
-        view.translatesAutoresizingMaskIntoConstraints = false
         return view
     }()
     
@@ -101,6 +100,8 @@ class FlippedView: NSView {
 ```
 
 ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/macOS/isFlipped_true.png?raw=true)
+
+代码在 [MacOS-AppKit-Tutorial](https://github.com/ShenYj/MacOS-AppKit-Tutorial.git)的`FlippedView` target下
 
 ## 外链
 
