@@ -35,7 +35,8 @@
   * [iOS蓝牙通讯-速率](https://github.com/ShenYj/ShenYj.github.io/wiki/蓝牙通讯-速率)
   * [实时更新外设RSSI](https://github.com/ShenYj/ShenYj.github.io/wiki/实时更新外设RSSI)
   * [iOS蓝牙开发小结](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS蓝牙开发小结)
-
+  * [Basic Rate(BR)和Low Energy(LE)](https://github.com/ShenYj/ShenYj.github.io/wiki/BR_LE)
+  
   </details>
 
   <!-- 静态库、动态库相关 -->
