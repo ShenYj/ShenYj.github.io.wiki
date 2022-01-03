@@ -1,5 +1,7 @@
 # Basic Rate(BR)和Low Energy(LE)
 
+![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/CoreBluetooth/无线传输频段速率图.JPG?raw=true)
+
 蓝牙协议包括两种技术：Basic Rate(BR)和Low Energy(LE)
 
 这两种技术都包括搜索(discovery)、管理、连接(connection)管理机制
