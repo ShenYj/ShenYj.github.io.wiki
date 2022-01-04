@@ -34,3 +34,6 @@ self.class与super.class？
 
 当在父类的方法列表中找到之后通过`objc_super`中的`receiver`去调用该方法的。  
 `objc_super -> receiver`就是此时的`self`，因此最终都为`self.class`，获取的都为类对象因此是一样的。
+
+- `[self class]`方法调用的本质是 发送消息，调用`class`的消息流程，拿到元类的类型，在这里是因为类已经加载到内存，所以在读取时是一个字符串类型，这个字符串类型是在`map_images`的`readClass`时已经加入表中
+- `[super class]`打印的结果与`[self class]`相同，原因是当前的`super`是一个关键字，在这里只调用`objc_msgSendSuper2`，其实他的消息接收者和`[self class]`是一模一样的

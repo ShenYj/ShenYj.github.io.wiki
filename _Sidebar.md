@@ -21,20 +21,20 @@
   * [剥离符号表strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
   * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)
   * [终端lldb环境运行可执行文件](https://github.com/ShenYj/ShenYj.github.io/wiki/lldb运行可执行文件)
-  * [self和super](https://github.com/ShenYj/ShenYj.github.io/wiki/self和super)
 
   </details>
 
   <!-- 蓝牙 -->
   <details><summary>蓝牙</summary>
 
-  * [BLE地址类型](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE地址类型)
   * [蓝牙开发-CoreBluetooth基础](https://github.com/ShenYj/ShenYj.github.io/wiki/蓝牙开发-CoreBluetooth)
   * [iOS 11蓝牙变化](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-11蓝牙变化)
   * [iOS蓝牙通讯-速率](https://github.com/ShenYj/ShenYj.github.io/wiki/蓝牙通讯-速率)
   * [实时更新外设RSSI](https://github.com/ShenYj/ShenYj.github.io/wiki/实时更新外设RSSI)
   * [iOS蓝牙开发小结](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS蓝牙开发小结)
-  * [Basic Rate(BR)和Low Energy(LE)](https://github.com/ShenYj/ShenYj.github.io/wiki/BR_LE)
+  * [Bluetooth® Classic和Bluetooth® Low Energy](https://github.com/ShenYj/ShenYj.github.io/wiki/Classic_LE)
+    * [BLE协议栈](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE协议栈)
+      * [BLE地址类型](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE地址类型)
 
   </details>
 
@@ -74,7 +74,9 @@
   * [non-lazy classes & lazy classes](https://github.com/ShenYj/ShenYj.github.io/wiki/non-lazy_classes)
   * [load方法](https://github.com/ShenYj/ShenYj.github.io/wiki/load)
   * [initialize方法](https://github.com/ShenYj/ShenYj.github.io/wiki/initialize)
+  * [方法的本质](https://github.com/ShenYj/ShenYj.github.io/wiki/方法的本质)
   * [类型编码](https://github.com/ShenYj/ShenYj.github.io/wiki/类型编码)
+  * [self和super](https://github.com/ShenYj/ShenYj.github.io/wiki/self和super)
   * [类的内存分析](https://github.com/ShenYj/ShenYj.github.io/wiki/类的内存分析)
     * [isa](https://github.com/ShenYj/ShenYj.github.io/wiki/isa)
     * [objc_object](https://github.com/ShenYj/ShenYj.github.io/wiki/objc_object)
