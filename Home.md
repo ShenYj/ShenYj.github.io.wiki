@@ -35,7 +35,8 @@
   * [iOS蓝牙开发小结](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS蓝牙开发小结)
   * [Bluetooth® Classic和Bluetooth® Low Energy](https://github.com/ShenYj/ShenYj.github.io/wiki/Classic_LE)
     * [BLE协议栈](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE协议栈)
-      * [BLE地址类型](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE地址类型)
+      * [Generic Access Profile (GAP)](https://github.com/ShenYj/ShenYj.github.io/wiki/GAP)
+        * [BLE地址类型](https://github.com/ShenYj/ShenYj.github.io/wiki/BLE地址类型)
 
   </details>
 
