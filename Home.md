@@ -236,6 +236,7 @@
 * [linux-ln](https://wangchujiang.com/linux-command/c/ln.html)
 * [iPad 侧拉和分屏浏览快速启动](https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForSlideOverAndSplitView.html#//apple_ref/doc/uid/TP40015145-CH13-SW1)
 * [Picture in Picture Quick Start](https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForPictureInPicture.html)
+* [Exif Version 2.3](https://www.cipa.jp/std/documents/e/DC-008-2012_E.pdf)
 
 ## 生活
 
