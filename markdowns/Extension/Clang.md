@@ -103,15 +103,15 @@ LLVM对IR进行优化后，会针对不同架构生成不同的目标代码，�
     Object-C代码在这一部会进行runtime的桥接：property合成，ARC处理等
 
       - IR 的部分基础语法
-        > @： 全局标识
-        > %： 局部标识
-        > alloca：开辟空间
-        > align： 内存对齐
-        > i32： 32个bit，4个字节
-        > store：写入内存
-        > load：读取数据（从内存读取到cpu）
-        > call： 调用函数
-        > ret： 返回
+        > @： 全局标识  
+        > %： 局部标识  
+        > alloca：开辟空间  
+        > align： 内存对齐  
+        > i32： 32个bit，4个字节  
+        > store：写入内存  
+        > load：读取数据（从内存读取到cpu）  
+        > call： 调用函数  
+        > ret： 返回  
       - IR 的优化
       LLVM的优化级别分别是`-O0` `-O1` `-O2` `-O3` `-Os`  
       e.g.: `clang -Os -S -fobjc-arc -emit-llvm main.m -o main.ll`
