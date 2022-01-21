@@ -2,7 +2,7 @@
 
 ## iOS中提供了4个框架用于实现蓝牙连接
 
-- `GameKit.framework`(用法简单,只能用于`iOS`设备间,i`OS 7`过期)
+- `GameKit.framework`(用法简单,只能用于`iOS`设备间,`iOS 7`过期)
 - `MultipeerConnectivity.framework`(只能`iOS`设备间,`iOS 7`用来替代`GameKit`,`WiFi`蓝牙都支持,`WiFi`优先级高)
 - `ExternalAccessory.framework`(可用于第三方蓝牙设备交互,但需要蓝牙设备经过苹果`MFi`认证)
 - `CoreBluetooth`(可用于第三方蓝牙设备交互,必须要支持蓝牙`4.0`)
