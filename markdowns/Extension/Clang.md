@@ -5,6 +5,7 @@
 - [Clang与swiftc对比](#Clang与swiftc对比)
 - [Clang常用命令](#Clang常用命令)
   - [xcrun](xcrun)
+- [Clang插件开发](#Clang插件开发)
 - [外链](#外链)
 
 ## Clang简介
@@ -123,6 +124,8 @@ LLVM对IR进行优化后，会针对不同架构生成不同的目标代码，�
 - `xcrun -sdk iphonesimulator clang -arch arm64 -rewrite-objc main.m -o main-arm64.cpp` (模拟器)
 
 - `xcrun -sdk iphoneos clang -arch arm64 -rewrite-objc main.m -o main- arm64.cpp` (手机)
+
+## [Clang插件开发](https://github.com/ShenYj/ShenYj.github.io/wiki/Clang插件开发)
 
 ## 链接
 
