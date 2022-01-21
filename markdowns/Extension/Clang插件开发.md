@@ -13,7 +13,7 @@
 
     [llvm-project](https://github.com/llvm/llvm-project), 仓库地址中已经提供了编译步骤
 
-- Cmake
+- CMake
 
 > clang、compiler-rt、libcxx 、libcxxabi 原始仓库以及早期版本的llvm仓库都已经归档，被整合到了llvm-project一个仓库下
 
@@ -151,10 +151,12 @@ clang和clangTooling两个target编译成功后就开始开始clang插件开发�
 
 这时我们直接运行项目会build失败, 关键字`flat namespace `
 
-```zsh
-error: unable to load plugin '/Users/shenyj/Documents/Code/GitHubSources/llvm-project/build/Debug/lib/clang-plugin-demo.dylib': 'dlopen(/Users/shenyj/Documents/Code/GitHubSources/llvm-project/build/Debug/lib/clang-plugin-demo.dylib, 0x0009): symbol not found in flat namespace '__ZN4llvm15SmallVectorBaseIjE13mallocForGrowEmmRm''
-/Users/shenyj/Library/Developer/Xcode/DerivedData/WorkSpace-epmwormffbdoiaermqldmxamnvsq/Build/Intermediates.noindex/Test.build/Debug-iphonesimulator/Test.build/Objects-normal/x86_64/main.dia:1:1: warning: Could not read serialized diagnostics file: error("Failed to open diagnostics
-```
+<details><summary>编译失败log</summary>
+
+    error: unable to load plugin '/Users/shenyj/Documents/Code/GitHubSources/llvm-project/build/Debug/lib/clang-plugin-demo.dylib': 'dlopen(/Users/shenyj/Documents/Code/GitHubSources/llvm-project/build/Debug/lib/clang-plugin-demo.dylib, 0x0009): symbol not found in flat namespace '__ZN4llvm15SmallVectorBaseIjE13mallocForGrowEmmRm''
+    /Users/shenyj/Library/Developer/Xcode/DerivedData/WorkSpace-epmwormffbdoiaermqldmxamnvsq/Build/Intermediates.noindex/Test.build/Debug-iphonesimulator/Test.build/Objects-normal/x86_64/main.dia:1:1: warning: Could not read serialized diagnostics file: error("Failed to open diagnostics
+
+</details>
 
 这就是前面我们提到的环境问题，插件版本不同步导致
 
