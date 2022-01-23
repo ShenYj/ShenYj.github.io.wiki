@@ -136,28 +136,104 @@
   0x100550b60: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
   ```
 
-  使用相同的`p`对象, 不同格式输出:
+  > LLDB 现在支持 GDB 速记格式语法，但是命令后不能有空格 [GDB 到 LLDB 命令映射](https://lldb.llvm.org/use/map.html)
 
-- x/4gx
+- x/4xg
 
   ```bash
-  (lldb) x/4gx p
+  (lldb) x/4xg p
   0x100550b50: 0x001d80010000228d 0x0000000100001078
   0x100550b60: 0x0000000000000000 0x0000000000000000
   ```
 
-- x/4gw
+  完整的lldb命令是： `memory read --size 8 --format x --count 4 p`
 
-  ```bash
-  (lldb) x/4gw p
-  0x100550b50: 0x0000228d 0x001d8001 0x00001078 0x00000001
-  ```
+  参数解读:  `从地址 p上 读取内存并显示 4 个8字节（g）  以十六进制(x) 展示`  
 
-  参数解读:  
-  `4` : 打印4段, 否则需要眼睛人工分段查看  
-  `g` : 格式化输出（iOS为小端存储模式, 数据的高字节存储在高地址中，数据的低字节存储在低地址，对比`x`与`x/4gx`结果,`x/4gx`是按照正常的书写格式输出, 低位在右, 高位在左）  
-  `x` : 每一段以十六进制打印  
-  `w` ：以十六进制打印，但只输出八位
+  > 按照GDB的格式: `x/nfu addr`(`memory read/个数+格式+每一个的字节数 内存地址`)  
+
+    <details><summary>GDB - Examining Memory - x/nfu addr </summary>
+
+      n, f, and u are all optional parameters that specify how much memory to display and how to format it; addr is an expression giving the address where you want to start displaying memory. If you use defaults for nfu, you need not type the slash ‘/’. Several commands set convenient defaults for addr.
+
+      n, the repeat count
+      The repeat count is a decimal integer; the default is 1. It specifies how much memory (counting by units u) to display. If a negative number is specified, memory is examined backward from addr.
+
+      f, the display format
+      The display format is one of the formats used by print (‘x’, ‘d’, ‘u’, ‘o’, ‘t’, ‘a’, ‘c’, ‘f’, ‘s’), ‘i’ (for machine instructions) and ‘m’ (for displaying memory tags). The default is ‘x’ (hexadecimal) initially. The default changes each time you use either x or print.
+
+      u, the unit size
+      The unit size is any of
+
+          b Bytes.
+
+          h Halfwords (two bytes).
+
+          w Words (four bytes). This is the initial default.
+
+          g Giant words (eight bytes).
+
+    </details>
+
+  - `4` : the repeat count
+    - 打印4段, 否则需要肉眼分段查看, 对应全名参数为`--count 4`
+  - `x` : the display format
+    - 每一段的打印格式，以十六进制打印, 对应全名参数为`--format x`  
+        <details><summary>lldb --format 支持的格式有</summary>
+
+          "default"
+          'B' or "boolean"
+          'b' or "binary"
+          'y' or "bytes"
+          'Y' or "bytes with ASCII"
+          'c' or "character"
+          'C' or "printable character"
+          'F' or "complex float"
+          's' or "c-string"
+          'd' or "decimal"
+          'E' or "enumeration"
+          'x' or "hex"
+          'X' or "uppercase hex"
+          'f' or "float"
+          'o' or "octal"
+          'O' or "OSType"
+          'U' or "unicode16"
+          "unicode32"
+          'u' or "unsigned decimal"
+          'p' or "pointer"
+          "char[]"
+          "int8_t[]"
+          "uint8_t[]"
+          "int16_t[]"
+          "uint16_t[]"
+          "int32_t[]"
+          "uint32_t[]"
+          "int64_t[]"
+          "uint64_t[]"
+          "float16[]"
+          "float32[]"
+          "float64[]"
+          "uint128_t[]"
+          'I' or "complex integer"
+          'a' or "character array"
+          'A' or "address"
+          "hex float"
+          'i' or "instruction"
+          'v' or "void"
+          'u' or "unicode8"
+
+        </details>
+
+  - `g` : Words (four bytes). This is the initial default.
+    - 每一段的大小 4个字节, 等同于 `--size 8`
+    - 对应参数 `--size <byte-size>`
+      - b 1个字节
+      - h 2个字节
+      - w 4个字节
+      - g 8个字节
+  
+> iOS为小端存储模式, 数据的高字节存储在高地址中，数据的低字节存储在低地址  
+> 对比`x`与`x/4xg`结果,`x/4xg`是按照正常的书写格式输出, 低位在右, 高位在左, 阅读和使用更加方便
 
 ## thread
 
@@ -168,3 +244,13 @@
   也可以使用`bt`查看线程信息
 
 - `thread backtrace all`可以使用`bt all`
+
+## 外链
+
+- [Debugging with GDB](https://sourceware.org/gdb/onlinedocs/gdb/index.html#SEC_Contents)
+  - [10.5 Output Formats](https://sourceware.org/gdb/onlinedocs/gdb/Output-Formats.html#Output-Formats)
+  - [10.6 Examining Memory](https://sourceware.org/gdb/onlinedocs/gdb/Memory.html)
+- [Getting Started with LLDB](https://developer.apple.com/library/archive/documentation/IDEs/Conceptual/gdb_to_lldb_transition_guide/document/lldb-basics.html#//apple_ref/doc/uid/TP40012917-CH2-SW1)
+  - [GDB and LLDB Command Examples](https://developer.apple.com/library/archive/documentation/IDEs/Conceptual/gdb_to_lldb_transition_guide/document/lldb-command-examples.html)
+  - [Using LLDB as a Standalone Debugger](https://developer.apple.com/library/archive/documentation/IDEs/Conceptual/gdb_to_lldb_transition_guide/document/lldb-terminal-workflow-tutorial.html#//apple_ref/doc/uid/TP40012917-CH4-SW2)
+- [大伟的博客 - LLDB命令速查手册](https://easeapi.com/blog/blog/156-lldb.html)
