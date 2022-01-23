@@ -44,3 +44,17 @@ Xcode 通过设置可以生成Link Map File帮助我们查看二进制符号顺�
 - 二进制排列顺序
   1. 按照文件顺序： 也就是在`Build phases -> Compile Sources`中文件的顺序，自上至下优先级排列
   2. 文件中函数的书写顺序，自上至下
+
+- 二进制重排
+
+  二进制重排的原理就是利用前端编译器插桩，获取我们优先被加载到内存的方法符号表，生成.order文件，在`Build Setting -> Linking -> Order File`中配置路径, 然后再通过优先排列，从而减少Page fault次数，降低缺页中断的等待时长，从而提升启动速度
+
+  OC(Clang)与Swift(Swiftc)前端编译器的关系，所以开启位置不同
+
+  - OC 开启Trace
+    `Build Setting - Other C Flag `中添加`-fsanitize-coverage=func,trace-pc-guard`
+
+    > 默认Trace会捕获所有的跳转指令，包含一些循环语句，`=func`我们只关心函数、方法
+  
+  - Swift 开启Trace
+    `Build Setting - Other Swift Flag `中添加`-sanitize-coverage=func`和`-sanitize=undefined`
