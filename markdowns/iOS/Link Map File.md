@@ -58,3 +58,5 @@ Xcode 通过设置可以生成Link Map File帮助我们查看二进制符号顺�
   
   - Swift 开启Trace
     `Build Setting - Other Swift Flag `中添加`-sanitize-coverage=func`和`-sanitize=undefined`
+
+- [LLVM - SanitizerCoverage - Tracing PCs with guards](https://clang.llvm.org/docs/SanitizerCoverage.html#tracing-pcs)
