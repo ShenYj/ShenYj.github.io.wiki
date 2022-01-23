@@ -224,6 +224,9 @@
 
         </details>
 
+      > 比如小写十六进制阅读不舒服，想要换成大写，就可以写成`memory read --size 8 --format X --count 4 obj`  
+      > 但是要注意 lldb的命令参数和gdb的参数并不通用
+
   - `g` : Words (four bytes). This is the initial default.
     - 每一段的大小 4个字节, 等同于 `--size 8`
     - 对应参数 `--size <byte-size>`
