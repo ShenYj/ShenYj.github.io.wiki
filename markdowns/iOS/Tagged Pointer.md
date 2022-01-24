@@ -2,6 +2,7 @@
 
 - [简介](#简介)
 - [探索](#探索)
+  - [Tagged Pointer 类型检查](##Tagged_Pointer_类型检查)
 - [学习资料](#学习资料)
 
 ## 简介
@@ -94,6 +95,23 @@ NSLog(@"0x%lx", _objc_decodeTaggedPointer(str));
 - `1010` 最高位有值，代表其是Tagged Pointer类型
 - `1010` 去掉最高位的剩余三位 -> `010` 则代表其真实类型
 - `010` 对应的值是 2  -> `OBJC_TAG_NSString          = 2`
+
+### Tagged Pointer 类型检查
+
+```c++
+static inline bool 
+_objc_isTaggedPointer(const void * _Nullable ptr)
+{
+    // #   define _OBJC_TAG_MASK (1UL<<63)
+    return ((uintptr_t)ptr & _OBJC_TAG_MASK) == _OBJC_TAG_MASK;
+}
+```
+
+代码分析
+
+- `_OBJC_TAG_MASK`：1左移63位 -> 保留最高位的值
+- `(uintptr_t)ptr & _OBJC_TAG_MASK)` -> 取高位
+- `((uintptr_t)ptr & _OBJC_TAG_MASK) == _OBJC_TAG_MASK` -> 判断高位是否有值
 
 > 当前源码版本`objc4-781`
 
