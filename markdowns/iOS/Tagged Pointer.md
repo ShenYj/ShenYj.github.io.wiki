@@ -2,7 +2,7 @@
 
 - [简介](#简介)
 - [探索](#探索)
-  - [Tagged Pointer 类型检查](##Tagged_Pointer_类型检查)
+  - [Tagged Pointer 类型检查](##Tagged-Pointer-类型检查)
 - [学习资料](#学习资料)
 
 ## 简介
