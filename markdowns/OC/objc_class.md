@@ -17,8 +17,8 @@ objc_class的内存分布：
 - `superclass`：objc_class类型的一个结构体指针，占8字节
 - `cache`：方法缓存、获取占16字节
 - `bits`：可以指向class_rw_t和class_ro_t，可以通过首地址平移32字节获取(isa + superclass + cache => 8 + 8 + 16)
-- `class_rw_t`：运行时生成，包含class_ro_t。插入分类的方法、协议、属性，不能添加成员变量
-- `class_rw_t -> class_ro_t`：是编译期生成的，它存储了当前类在编译期就已经确定的属性、方法以及协议，它里面是没有分类中定义的方法和协议
+  - `class_rw_t`：运行时生成，包含class_ro_t。插入分类的方法、协议、属性，不能添加成员变量
+  - `class_rw_t -> class_ro_t`：是编译期生成的，它存储了当前类在编译期就已经确定的属性、方法以及协议，它里面是没有分类中定义的方法和协议
 
 ### Class
 
