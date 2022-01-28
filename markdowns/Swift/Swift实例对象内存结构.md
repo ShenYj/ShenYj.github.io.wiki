@@ -3,7 +3,7 @@
 
 - [HeapObject](#HeapObject)
 - [示例](#示例)
-- [对比 Object-C](对比-Object-C)
+- [对比 Object-C](#对比Object-C)
 
 ## HeapObject
 
