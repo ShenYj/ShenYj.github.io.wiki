@@ -198,6 +198,8 @@
     * [CocoaPods-subspec](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods-subspec)
     * [CocoaPods-Package](https://github.com/ShenYj/ShenYj.github.io/wiki/cocoapods-packager)
   * [Carthage](https://github.com/ShenYj/ShenYj.github.io/wiki/Carthage)
+  * Swift Package Manager
+    * [为类库添加Swift Package Manager支持](https://github.com/ShenYj/ShenYj.github.io/wiki/为类库添加Swift-Package-Manager支持)
 
 * [工具箱](https://github.com/ShenYj/ShenYj.github.io/wiki/工具箱)
 * [ios-minicap](https://github.com/ShenYj/ShenYj.github.io/wiki/ios-minicap)
