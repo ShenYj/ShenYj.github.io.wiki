@@ -112,6 +112,7 @@
   * [类的继承和初始化](https://github.com/ShenYj/ShenYj.github.io/wiki/类的继承和初始化)
   * [关键字: final](https://github.com/ShenYj/ShenYj.github.io/wiki/阻止子类重写-final)
   * [关键字: mutating](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字-mutating-的作用)
+  * [关键字: lazy](https://github.com/ShenYj/ShenYj.github.io/wiki/lazy)
   * [修饰类方法的关键字: static](https://github.com/ShenYj/ShenYj.github.io/wiki/修饰类方法的关键字)
   * [关键字: final、dynamic、objc和_dynamicReplacement](https://github.com/ShenYj/ShenYj.github.io/wiki/final、dynamic、objc和_dynamicReplacement)
   * [关键字：@dynamicMemberLookup和@dynamicCallable](https://github.com/ShenYj/ShenYj.github.io/wiki/动态成员查找与动态方法调用)
