@@ -67,9 +67,9 @@ LLVM IR生成:IR生成(在lib/IRGen中实现)将SIL降低为LLVM IR 代码，此
   $s14ViewControllerAAC6buttonSo8UIButtonCvg ---> ViewController.ViewController.button.getter : __C.UIButton
   ```
 
-- 生成SIL文件的同时直接换源字符串`swiftc -emit-sil Test.swift | xcrun swift-demangl >> Test.sil`
+- 生成SIL文件的同时直接换源字符串`swiftc -emit-sil Test.swift | xcrun swift-demangle >> Test.sil`
 
-通常我们`iOS`的项目都会包含`UIKit`等系统库，类似于`clang`那样使用`-isysroot`来指定`SDK`路径
+通常我们 `iOS` 的项目都会包含`UIKit`等系统库，类似于`clang`那样使用`-isysroot`来指定`SDK`路径
 在`swiftc`中我想同样可以，于是就查了参数列表，`-Fsystem`的描述似乎很像  
 `-Fsystem <value>        Add directory to system framework search path`  
 但结果让我失望
@@ -83,6 +83,10 @@ import UIKit
 最后通过`-sdk`成功了
 
 `swiftc -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator15.2.sdk -target x86_64-apple-ios15.2-simulator -emit-sil ViewController.swift`
+
+更加易读的方式(加上`xcrun swift-demangle`):
+
+`swiftc -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator15.2.sdk -target x86_64-apple-ios15.2-simulator -emit-sil ViewController.swift | xcrun swift-demangle >> vc.sil`
 
 ## 外链
 
