@@ -116,6 +116,7 @@
   * [修饰类方法的关键字: static](https://github.com/ShenYj/ShenYj.github.io/wiki/修饰类方法的关键字)
   * [关键字: final、dynamic、objc和_dynamicReplacement](https://github.com/ShenYj/ShenYj.github.io/wiki/final、dynamic、objc和_dynamicReplacement)
   * [关键字：@dynamicMemberLookup和@dynamicCallable](https://github.com/ShenYj/ShenYj.github.io/wiki/动态成员查找与动态方法调用)
+  * [关键字: propertyWrapper](https://github.com/ShenYj/ShenYj.github.io/wiki/propertyWrapper)
   * [自定义运算符](https://github.com/ShenYj/ShenYj.github.io/wiki/自定义运算符)
   * [下标: subscript](https://github.com/ShenYj/ShenYj.github.io/wiki/下标-subscript)
   * [扩展: extension](https://github.com/ShenYj/ShenYj.github.io/wiki/扩展-extension)
