@@ -194,6 +194,6 @@ func testPointer(_ p : UnsafePointer<Int>) {
 
 > - `withMemoryRebound`: 临时更改内存绑定类型
 > - `bindMemory(to: Capacity:)`: 更改内存绑定的累心个，如果之前没有绑定，那么就是首次绑定；如果绑定过了，会被重新绑定为该类型
-> - `assumingMemoryBound`: 假定内存绑定，这里是告诉编译器（相当于忽略检查） 
+> - `assumingMemoryBound`: 假定内存绑定，这里是告诉编译器（相当于忽略检查）
 
 - [Unmanaged - NShipster](https://nshipster.cn/unmanaged/)
