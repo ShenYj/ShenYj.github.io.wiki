@@ -121,7 +121,6 @@ index:3 - value:3
 >
 > - 区分下 `UnsafeRawPointer`的第一段示例代码中的 `offset`，原生指针不明确类型，因此指定了每次`offset`是多少， 在这段示例中，已经明确了 `Person`这个结构体类型， 因此只需要传递当前类型指针下的`offset`即可，这一点和传统C 指针的方式一样
 >
->
 
 ## Unmanaged
 
@@ -192,5 +191,9 @@ func testPointer(_ p : UnsafePointer<Int>) {
 }
 
 ```
+
+> - `withMemoryRebound`: 临时更改内存绑定类型
+> - `bindMemory(to: Capacity:)`: 更改内存绑定的累心个，如果之前没有绑定，那么就是首次绑定；如果绑定过了，会被重新绑定为该类型
+> - `assumingMemoryBound`: 假定内存绑定，这里是告诉编译器（相当于忽略检查） 
 
 - [Unmanaged - NShipster](https://nshipster.cn/unmanaged/)
