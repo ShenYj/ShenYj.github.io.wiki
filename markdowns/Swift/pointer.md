@@ -48,6 +48,10 @@ index:2 - value:2
 index:3 - value:3
 ```
 
+> - `advanced`代表当前 p 前进的步长，对于 `RawPointer` 来说，我们需要移动的是当前存储值得内存大小即，`MemoryLayout.stride`
+> - `storeBytes`: 这里就是存储我们当前的数据，这里需要制定我们当前数据的类型
+> - `load(fromBytesOffe：)` 是相对于我们当前 p 的首地址的偏移
+
 ### UnsafePointer
 
 - 基于给定参数的指针
@@ -73,8 +77,6 @@ index:3 - value:3
     print(age)  // 20
     ```
 
-- 实例化一个给定类型的指针
-
     ```swift
     var age = 10
 
@@ -85,6 +87,8 @@ index:3 - value:3
 
     print(ptr.pointee)
     ```
+
+- 实例化一个给定类型的指针
 
     ```swift
     struct Person {
@@ -113,7 +117,11 @@ index:3 - value:3
     p.deallocate()
     ```
 
-> 区分下 `UnsafeRawPointer`的第一段示例代码中的 `offset`，原生指针不明确类型，因此指定了每次`offset`是多少， 在这段示例中，已经明确了 `Person`这个结构体类型， 因此只需要传递当前类型指针下的`offset`即可，这一点和传统C 指针的方式一样
+> - `withUnsafePointer`的返回值是 `unSafePointer`，意味着我们不能直接修改值, 如果我们想要直接修改当前`Pointer.pointee`的值，那么使用`withUnsafeMutablePointer`; 都是Swift提供的简写的API，这里注意当前尾随闭包的写法
+>
+> - 区分下 `UnsafeRawPointer`的第一段示例代码中的 `offset`，原生指针不明确类型，因此指定了每次`offset`是多少， 在这段示例中，已经明确了 `Person`这个结构体类型， 因此只需要传递当前类型指针下的`offset`即可，这一点和传统C 指针的方式一样
+>
+>
 
 ## Unmanaged
 
