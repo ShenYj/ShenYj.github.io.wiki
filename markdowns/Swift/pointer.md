@@ -7,6 +7,7 @@
 - [使用](#使用)
   - [UnsafeRawPointer](#UnsafeRawPointer)
   - [UnsafePointer](#UnsafePointer)
+- [Unmanaged](#Unmanaged)
 
 ## Swift中的指针分类
 
@@ -49,64 +50,139 @@ index:3 - value:3
 
 ### UnsafePointer
 
+- 基于给定参数的指针
+
+    ```swift
+    var age = 10
+
+    let p: UnsafePointer<Int> = withUnsafePointer(to: &age) { $0 }
+    print(p.pointee)    // 10
+    ```
+
+    ```swift
+    var age = 10
+
+    let p: Int = withUnsafePointer(to: &age) { $0.pointee + 12 }
+    print(p)    // 22
+    ```
+
+    ```swift
+    var age = 10
+
+    withUnsafeMutablePointer(to: &age) { $0.pointee = 20 }
+    print(age)  // 20
+    ```
+
+- 实例化一个给定类型的指针
+
+    ```swift
+    var age = 10
+
+    let ptr = UnsafeMutablePointer<Int>.allocate(capacity: 1)
+    ptr.initialize(to: age)
+    ptr.deinitialize(count: 1)
+    ptr.deallocate()
+
+    print(ptr.pointee)
+    ```
+
+    ```swift
+    struct Person {
+        var age = 10
+        var height = 1.85
+    }
+
+
+    let p = UnsafeMutablePointer<Person>.allocate(capacity: 2)
+
+    p.initialize(to: Person())
+    p.advanced(by: 1) // 等同于 p.successor()
+        .initialize(to: Person(age: 20, height: 1.75))
+
+
+    print("++++++++")
+    print(p[0])                     // Person(age: 10, height: 1.85)
+    print(p[1])                     // Person(age: 20, height: 2.78134232336082e-309)
+
+    print("--------")
+    print(p.pointee)                // Person(age: 10, height: 1.85)
+    print((p + 1).pointee)          // Person(age: 20, height: 1.75)
+    print(p.successor().pointee)    // Person(age: 20, height: 1.75)
+
+    p.deinitialize(count: 2)
+    p.deallocate()
+    ```
+
+> 区分下 `UnsafeRawPointer`的第一段示例代码中的 `offset`，原生指针不明确类型，因此指定了每次`offset`是多少， 在这段示例中，已经明确了 `Person`这个结构体类型， 因此只需要传递当前类型指针下的`offset`即可，这一点和传统C 指针的方式一样
+
+## Unmanaged
+
+上面手动管理内存的指针使用方式比较繁琐
 
 ```swift
-var age = 10
+import Foundation
 
-let p: UnsafePointer<Int> = withUnsafePointer(to: &age) { $0 }
-print(p.pointee)    // 10
-```
+struct HeapObject {
+    var kind: UnsafeRawPointer
+    var strongref: UInt32
+    var unwonedRef: UInt32
+}
 
-```swift
-var age = 10
+// 根据每个字段大小模拟的swift 结构
+struct swift_class {
+    var King: UnsafeRawPointer
+    var superClass: UnsafeRawPointer
+    var cachedata1: UnsafeRawPointer
+    var cachedata2: UnsafeRawPointer
+    var data: UnsafeRawPointer
+    var flags: UInt32
+    var instanceAddressOffset: UInt32
+    var instanceSize: UInt32
+    var instanceAlignMask: UInt16
+    var reserved: UInt16
+    
+    var classSize: UInt32
+    var classAddressOffset: UInt32
+    var description: UnsafeRawPointer
+}
 
-let p: Int = withUnsafePointer(to: &age) { $0.pointee + 12 }
-print(p)    // 22
-```
-
-```swift
-var age = 10
-
-withUnsafeMutablePointer(to: &age) { $0.pointee = 20 }
-print(age)  // 20
-```
-
-```swift
-var age = 10
-
-let ptr = UnsafeMutablePointer<Int>.allocate(capacity: 1)
-ptr.initialize(to: age)
-ptr.deinitialize(count: 1)
-ptr.deallocate()
-
-print(ptr.pointee)
-```
-
-```swift
-struct Person {
+class Person {
     var age = 10
     var height = 1.85
 }
 
+var person = Person()
+// 托管指针, 帮助我们完成内存管理, 类似于OC与CF的 __bridge
+let pointer = Unmanaged.passUnretained(person as AnyObject).toOpaque()
+// 将内存绑定到指定的类型
+let heapPointer: UnsafeMutablePointer<HeapObject> = pointer.bindMemory(to: HeapObject.self, capacity: 1)
+// 绑定后就能直接访问 `HeapObject` 的成员变量了, 比如: heapPointer.pointee.kind、heapPointer.pointee.strongref
+print(heapPointer.pointee)  // HeapObject(kind: 0x0000000103ecb190, strongref: 3, unwonedRef: 0)
 
-let p = UnsafeMutablePointer<Person>.allocate(capacity: 2)
+// 将属性 kind 的内存在绑定给 swift_class 类型
+let metaDataPointer = heapPointer.pointee.kind.bindMemory(to: swift_class.self, capacity: 1)
 
-p.initialize(to: Person())
-p.advanced(by: 1) // 等同于 p.successor()
-    .initialize(to: Person(age: 20, height: 1.75))
+print(metaDataPointer.pointee) 
+// swift_class(King: 0x00000001006e02a0, superClass: 0x00007fff86baff70, cachedata1: 0x0000600001721680, cachedata2: 0x0001802800000007, data: 0x0000600003924f02, flags: 2, instanceAddressOffset: 0, instanceSize: 32, instanceAlignMask: 7, reserved: 0, classSize: 168, classAddressOffset: 16, description: 0x00000001006e0578)
 
-
-print("++++++++")
-print(p[0])                     // Person(age: 10, height: 1.85)
-print(p[1])                     // Person(age: 20, height: 2.78134232336082e-309)
-
-print("--------")
-print(p.pointee)                // Person(age: 10, height: 1.85)
-print((p + 1).pointee)          // Person(age: 20, height: 1.75)
-print(p.successor().pointee)    // Person(age: 20, height: 1.75)
-
-p.deinitialize(count: 2)
-p.deallocate()
 ```
 
-> 区分下 `UnsafeRawPointer`的第一段示例代码中的 `offset`，原生指针不明确类型，因此指定了每次`offset`是多少， 在这段示例中，已经明确了 `Person`这个结构体类型， 因此只需要传递当前类型指针下的`offset`即可，这一点和传统C 指针的方式一样
+如果有指向已绑定到指定类型的内存的原始指针，请使用此方法  
+`func assumingMemoryBound<T>(to: T.Type) -> UnsafePointer<T>`
+
+从该指针开始的内存必须绑定到类型T。如果内存尚未绑定到T，则通过返回的指针访问内存是未定义的。要将内存绑定到T，请使用`bindMemory（to:capacity:）`而不是此方法。
+
+```swift
+
+var tuple = (10, 20)
+withUnsafePointer(to: &tuple) { (tuplePointer: UnsafePointer<(Int, Int)>) in
+    testPointer(UnsafeRawPointer(tuplePointer).assumingMemoryBound(to: Int.self))
+}
+
+func testPointer(_ p : UnsafePointer<Int>) {
+    print(p.pointee)    // 10
+}
+
+```
+
+- [Unmanaged - NShipster](https://nshipster.cn/unmanaged/)
