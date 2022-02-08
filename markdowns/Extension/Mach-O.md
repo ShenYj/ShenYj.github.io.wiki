@@ -8,6 +8,9 @@
 
 - `mach-o` = 文件配置(`Mach header`) + 二进制代码 (bss段、data段、text段)
 
+  > 段之前始终是4096字节或4 KB的倍数，其中 4096字节是最小大小  
+  > 现在段是 16 KB的倍数，在macOS_x86_64上是16 KB，在 iOS 上是32KB
+
 - [Mac OS X ABI Mach-O File Format Reference](https://web.archive.org/web/20090901205800/http://developer.apple.com/mac/library/documentation/DeveloperTools/Conceptual/MachORuntime/Reference/reference.html)
 
 ## [可执行文件调用过程](https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/MachOTopics/1-Articles/executing_files.html#//apple_ref/doc/uid/TP40001829-97047-TPXREF111)
@@ -46,3 +49,4 @@ Mach-O结构主要包含Header、segment、section
 | 动态库符号表 | Dynamic Symbol Table |      -        |
 | 字符串表  |   String Table    |           _        |
 
+![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/Mach-O%20Header.png?raw=true)
