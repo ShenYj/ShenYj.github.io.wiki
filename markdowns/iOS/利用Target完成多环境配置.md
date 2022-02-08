@@ -47,6 +47,7 @@
     >
     > 如果是`Swfit`项目, 在`Other Swift Flags`来新增环境变量  
     > 注意前面需要增加`-D`后面是自定义的参数, 中间可以有空格, 也可以没有空格
+    > - 在 Xcode 8后苹果换用了 `SWIFT_ACTIVE_COMPILATION_CONDITIONS`的`Active Compilation Conditions`去定义变量，并且不需要在设置`-D`
 
 ***
 
