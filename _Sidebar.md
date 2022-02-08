@@ -233,6 +233,7 @@
     * [swiftc](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftc)
   * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
   * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
+  * [符号与符号表](https://github.com/ShenYj/ShenYj.github.io/wiki/符号与符号表)
   * [内存存储细节](https://github.com/ShenYj/ShenYj.github.io/wiki/内存的存储细节)
 
 ## Social
