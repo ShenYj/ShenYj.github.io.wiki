@@ -21,7 +21,7 @@
   * [.xcworkspace集成CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/Podfile指定Workspace)
   * [Xcode与终端交互](https://github.com/ShenYj/ShenYj.github.io/wiki/Xcode与终端交互)
   * [Link Map File](https://github.com/ShenYj/ShenYj.github.io/wiki/Link_Map_File)
-  * [剥离符号表strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
+  * [剥离符号strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
   * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)
   * [终端lldb环境运行可执行文件](https://github.com/ShenYj/ShenYj.github.io/wiki/lldb运行可执行文件)
 
