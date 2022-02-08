@@ -197,3 +197,4 @@ func testPointer(_ p : UnsafePointer<Int>) {
 > - `assumingMemoryBound`: 假定内存绑定，这里是告诉编译器（相当于忽略检查）
 
 - [Unmanaged - NShipster](https://nshipster.cn/unmanaged/)
+- [Swift中的各种指针和使用 - 逻辑iOS技术号](https://mp.weixin.qq.com/s/oTJwUXXNYgNbdvcGId6vig)
