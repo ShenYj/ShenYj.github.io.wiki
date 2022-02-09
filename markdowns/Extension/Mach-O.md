@@ -45,8 +45,16 @@ Mach-O结构主要包含Header、segment、section
 | 动态库加载信息 |  Dynamic Loader Info  |   -        |
 | 入口函数 |  Function Starts   |           -        |
 |  符号表  |  Symbol Table      |           -        |
-|  符号表  |  Symbol Table      |           -        |
 | 动态库符号表 | Dynamic Symbol Table |      -        |
 | 字符串表  |   String Table    |           _        |
 
-![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/Mach-O%20Header.png?raw=true)
+![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/Mach-O%20Header.png?raw=true)
+
+通过两个 `load commands`:
+
+- `LC_SYMTAB`: 当前 `Mach-O`中的符号表信息
+- `LC_DYSYMTAB`: 描述动态链接器使用其他的 `Symbol Table`信息
+
+用来描述 `Symbol Table`的大小和位置，以及其他元数据
+
+[符号与符号表](https://github.com/ShenYj/ShenYj.github.io/wiki/符号与符号表)

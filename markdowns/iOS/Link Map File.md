@@ -6,6 +6,8 @@ Xcode 通过设置可以生成Link Map File帮助我们查看二进制符号顺�
 
 `Build Setting -> Path to Link Map File -> Write Link Map File ` 设置为YES
 
+> 使用 `clang`对应参数为 `-Xlinker -map -Xlinker ${PATH}`
+
 生成 Link Map File 文件路径：
 
   ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/link_map_file.png?raw=true)

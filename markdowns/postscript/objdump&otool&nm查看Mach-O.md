@@ -193,6 +193,8 @@
     -Xlinker -unexported_symbol -Xlinker __OBJC_METACLASS_RO_$_ViewController
     ```
 
+    > Xcode 通过设置可以生成 [Link Map File](https://github.com/ShenYj/ShenYj.github.io/wiki/Link_Map_File) 帮助我们查看二进制符号及顺序
+
     ```zsh
     objdump --macho --exports-trie ${MACH_PATH}
     ```

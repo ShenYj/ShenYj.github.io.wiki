@@ -59,7 +59,7 @@ LLVM IR生成:IR生成(在lib/IRGen中实现)将SIL降低为LLVM IR 代码，此
 ### 常用命令
 
 - 编译生成SIL `swiftc -emit-sil Test.swift` （终端执行后输出SIL信息，并不会产生本地文件）
-- 还原字符串：`xcrun -swift-demangle XXX` （SIL中很多类名、方法都会做了处理，通过此命令还原到真实的值）  
+- 还原字符串：`xcrun swift-demangle XXX` （SIL中很多类名、方法都会做了处理，通过此命令还原到真实的值）  
    e.g.  
 
   ```zsh
