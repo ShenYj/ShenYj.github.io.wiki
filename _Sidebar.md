@@ -19,9 +19,6 @@
   * [已有.xcodeproj集成.xcworkspace](https://github.com/ShenYj/ShenYj.github.io/wiki/已有.xcodeproj集成.xcworkspace)
   * [.xcworkspace集成CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/Podfile指定Workspace)
   * [Xcode与终端交互](https://github.com/ShenYj/ShenYj.github.io/wiki/Xcode与终端交互)
-  * [Link Map File](https://github.com/ShenYj/ShenYj.github.io/wiki/Link_Map_File)
-  * [剥离符号strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
-  * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)
   * [终端lldb环境运行可执行文件](https://github.com/ShenYj/ShenYj.github.io/wiki/lldb运行可执行文件)
 
   </details>
@@ -43,7 +40,13 @@
 
   <!-- 静态库、动态库相关 -->
   <details><summary>静态库、动态库</summary>
-
+  
+  * 符号
+    * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
+    * [符号与符号表](https://github.com/ShenYj/ShenYj.github.io/wiki/符号与符号表)
+    * [Link Map File](https://github.com/ShenYj/ShenYj.github.io/wiki/Link_Map_File)
+    * [剥离符号strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
+    * [objdump&otool&nm](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)
   * [静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/静态库)
     * 生成`.a`静态库
       * [ar生成.a静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ar生成.a静态库)
@@ -232,8 +235,6 @@
       * [Clang插件开发](https://github.com/ShenYj/ShenYj.github.io/wiki/Clang插件开发)
     * [swiftc](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftc)
   * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
-  * [Mach-O](https://github.com/ShenYj/ShenYj.github.io/wiki/Mach-O)
-  * [符号与符号表](https://github.com/ShenYj/ShenYj.github.io/wiki/符号与符号表)
   * [内存存储细节](https://github.com/ShenYj/ShenYj.github.io/wiki/内存的存储细节)
 
 ## Social
