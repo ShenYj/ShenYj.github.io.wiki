@@ -182,7 +182,7 @@
     test.o -o test
     ```
 
-    > 在连接过程中默认参数`noall_load`, 避免`Other Linker Flags`将代码剥离掉, 所以设置为`all_load`, 来观察`dead_strip`的作用效果
+    > 在链接过程中默认参数`noall_load`, 避免`Other Linker Flags`将代码剥离掉, 所以设置为`all_load`, 来观察`dead_strip`的作用效果
 
 3. 查看`__TEXT`
 
