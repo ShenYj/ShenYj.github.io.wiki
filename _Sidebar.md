@@ -65,7 +65,7 @@
       * [strip&ld](https://github.com/ShenYj/ShenYj.github.io/wiki/strip&ld)
       * [Other Linker Flags (OTHER_LDFLAGS)](https://github.com/ShenYj/ShenYj.github.io/wiki/Other-Linker-Flags)
       * [deadcode strip](https://github.com/ShenYj/ShenYj.github.io/wiki/deadcode-strip)
-      * [Link-Time Optimization](https://www.llvm.org/docs/LinkTimeOptimization.html)
+      * [Link-Time Optimization](https://github.com/ShenYj/ShenYj.github.io/wiki/Link-Time-Optimization)
       * [module](https://github.com/ShenYj/ShenYj.github.io/wiki/module)
       * [Auto-Link](https://github.com/ShenYj/ShenYj.github.io/wiki/Auto-Link)
   * [动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库)

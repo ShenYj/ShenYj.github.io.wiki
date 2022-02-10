@@ -53,14 +53,6 @@ OTHER_LDFLAGS = -Xlinker -S
 
 明显输出信息减少, 通过链接器控制了目标文件中的符号信息(`-S`:调试信息不放入目标文件)
 
-## LTO
-
-在 `dead strip` 之后还可能存在不使用的符号，LTO在 `dead strip` 继续优化剥离此类符号
-
-Xcode 设置路径
-
-> ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/xcode%20LTO%20setting.png?raw=true)
-
 ***
 
 ## 符号可见处理时机排序
