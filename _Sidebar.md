@@ -69,6 +69,8 @@
       * [Link-Time Optimization](https://www.llvm.org/docs/LinkTimeOptimization.html)
   * [动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库)
     * TBD
+  * 架构、指令集
+    * [架构合成与分离](https://github.com/ShenYj/ShenYj.github.io/wiki/架构合成与分离)
 
   </details>
 
