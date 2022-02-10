@@ -251,3 +251,10 @@ e.g.
 ```
 
 终端在执行完链接后就会显示该符号被哪个函数，哪个 `.o`所使用
+
+```zsh
+_global_function from test.o
+  _main from test.o
+    _main from test.o
+
+```
