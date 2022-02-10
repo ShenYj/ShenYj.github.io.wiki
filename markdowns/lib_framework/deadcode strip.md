@@ -1,8 +1,9 @@
 # deadcode strip
 
 - [简介](#简介)
-- [dead_strip的作用](#dead_strip的作用)
+- [探索](#探索)
 - [OC中的dead_strip](#OC中的dead_strip)
+- [why_live](#why_live)
 
 ## 简介
 
@@ -20,7 +21,7 @@
 
 ***
 
-## dead_strip的作用
+## 探索
 
 `dead_strip`与其他链接参数对比
 
@@ -223,3 +224,30 @@
     ```
 
   > 在`OC`中即便没有使用, 静态库中的符号也不会被剥离掉, 因为`OC`是动态语言
+
+  > 虽然 `dead strip` 不会干掉 `oc`中的未使用符号，但是 `Other Linker Flags` 默认可是 `noall_load`, 有可能被 `noall_load`给优化掉，这也是我们使用 `framework` 静态库时为何需要配置`-ObjC`
+
+## why_live
+
+查看符号为何没有被 `dead strip`
+
+在链接的时候添加 `why_live`参数
+
+格式： `-Xlinker -why_live -Xliner 符号`
+
+e.g.
+
+```zsh
+# 将.o生成执行文件
+    clang -target x86_64-apple-macos11.1 \
+    -fobjc-arc \
+    -isysroot $SYSROOT \
+    -Xlinker -dead_strip \
+    -Xlinker -all_load \
+    -Xlinker -why_live -Xliner _global_function \
+    -L./OCStaticLib \
+    -lOCTest \
+    test.o -o test
+```
+
+终端在执行完链接后就会显示该符号被哪个函数，哪个 `.o`所使用
