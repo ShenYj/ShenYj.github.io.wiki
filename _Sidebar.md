@@ -67,6 +67,7 @@
       * [Other Linker Flags (OTHER_LDFLAGS)](https://github.com/ShenYj/ShenYj.github.io/wiki/Other-Linker-Flags)
       * [Link-Time Optimization](https://www.llvm.org/docs/LinkTimeOptimization.html)
       * [module](https://github.com/ShenYj/ShenYj.github.io/wiki/module)
+      * [Auto-Link](https://github.com/ShenYj/ShenYj.github.io/wiki/Auto-Link)
   * [动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库)
     * TBD
   * 架构、指令集
