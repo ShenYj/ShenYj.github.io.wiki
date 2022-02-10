@@ -1,5 +1,11 @@
 # deadcode strip
 
+- [简介](#简介)
+- [dead_strip的作用](#dead_strip的作用)
+- [OC中的dead_strip](#OC中的dead_strip)
+
+## 简介
+
 - 死代码剥离, `clang`在链接过程中`deadcode strip`默认就是生效的
 
 - `dead_strip`
@@ -14,7 +20,9 @@
 
 ***
 
-## `dead_strip`与其他链接参数对比
+## dead_strip的作用
+
+`dead_strip`与其他链接参数对比
 
 - 准备`test.m`文件
 
@@ -132,6 +140,7 @@
     100003f77:	c3	retq
     ```
 
+> 查看 Mach-O参考: [三、查看Mach-O文件的机器指令(__TEXT)](https://github.com/ShenYj/ShenYj.github.io/wiki/objdump&otool&nm查看Mach-O)  
 > 在没有使用`global_function()`全局函数情况下, 增加了`-dead_strip`参数后, 被优化掉了
 
 - 满足两个条件
@@ -141,7 +150,7 @@
 
 ***
 
-## `OC`中的`-dead_strip`
+## OC中的dead_strip
 
 1. 准备代码
 
