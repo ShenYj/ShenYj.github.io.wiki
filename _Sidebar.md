@@ -73,7 +73,7 @@
       * [clang链接成动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/clang链接成动态库)
       * [ld链接器将静态库链接成动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ld链接器将静态库链接成动态库)
     * 生成`.framework`动态库
-      * [包装一个framework动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/包装一个framework动态库)
+      * [将dylib包装成framework动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/将dylib包装成framework动态库)
     * 动态库的探索
       * [动态库原理](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库原理)
   * 架构、指令集
