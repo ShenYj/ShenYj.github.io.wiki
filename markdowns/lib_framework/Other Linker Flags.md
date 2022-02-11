@@ -213,7 +213,7 @@
     - `-noall_load`: This is the default.  This option is obsolete.
 
     > 这4种参数只作用于静态库, `ld`(链接器)在链接静态库时做的代码剥离  
-    > `-noall_load`是默认参数
+    > `-noall_load`是默认参数,  这两点还可以通过 [动态库原理-因-noall_load引起的链接失败](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库原理)来验证
 
 > 如果我们希望将未使用的静态库链接到可执行文件中, 可以通过`-all_load`参数告诉编译器不要做优化
 
