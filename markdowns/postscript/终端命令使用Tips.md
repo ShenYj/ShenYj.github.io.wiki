@@ -51,3 +51,28 @@
 | Ctrl + b     | 相当于 ←
 | Ctrl + f     | 相当于 →
 | !!           | 重复上一条命令，并不会执行，只是会显示出上一条命令
+
+## grep
+
+在进行关键字匹配时，可以根据需要增加`-A`、`-B`参数来提高效率
+
+例如 `otool -l test | grep 'ID'`这段命令
+
+```zsh
+❯ otool -l test | grep 'ID' -A 5 -B 5
+Load command 8
+          cmd LC_LOAD_DYLINKER
+      cmdsize 32
+         name /usr/lib/dyld (offset 12)
+Load command 9
+     cmd LC_UUID
+ cmdsize 24
+    uuid 4C4A98DB-0DC0-36CA-9946-1ED05CB4961B
+Load command 10
+      cmd LC_BUILD_VERSION
+  cmdsize 32
+
+```
+
+- `-A`: 向下查找指定行数
+- `-B`: 向上查找指定行数
