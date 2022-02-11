@@ -69,7 +69,9 @@
       * [module](https://github.com/ShenYj/ShenYj.github.io/wiki/module)
       * [Auto-Link](https://github.com/ShenYj/ShenYj.github.io/wiki/Auto-Link)
   * [动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库)
-    * TBD
+    * 生成`.dylib`动态库
+      * [clang链接成动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/clang链接成动态库)
+      * [ld链接器将静态库链接成动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/ld链接器将静态库链接成动态库)
   * 架构、指令集
     * [架构合成与分离](https://github.com/ShenYj/ShenYj.github.io/wiki/架构合成与分离)
 
