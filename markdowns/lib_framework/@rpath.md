@@ -17,6 +17,8 @@
 
 ## install_name_tool设置rpath
 
+- [install_name_tool](https://github.com/ShenYj/ShenYj.github.io/wiki/install_name_tool)
+
 ```zsh
 install_name_tool -id @rpath/动态库从属资源的路径 动态库文件路径
 ```
