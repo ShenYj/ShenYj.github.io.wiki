@@ -1,4 +1,10 @@
-# 创建一个framework动态库
+# 包装一个framework动态库
+
+先参考下标准 `framework` 的目录结构， 这里以 `RxSwift` 为例
+
+  ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Extension/标准framework目录结构.png?raw=true)
+
+为了更接近于真实效果，接下来模仿这种目录结构手动生成一个 `framework`的动态库
 
 - [代码](#代码)
 - [脚本](#脚本)
