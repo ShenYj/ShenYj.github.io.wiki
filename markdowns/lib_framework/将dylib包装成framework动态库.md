@@ -92,7 +92,7 @@
 
     ```zsh
     .
-    └── TextExample.framework
+    └── TestExample.framework
         ├── Headers
         │   └── TestExample.h
         ├── TestExample
