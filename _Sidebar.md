@@ -76,6 +76,11 @@
       * [将dylib包装成framework动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/将dylib包装成framework动态库)
     * 动态库的探索
       * [动态库原理](https://github.com/ShenYj/ShenYj.github.io/wiki/动态库原理)
+      * [链接一个framework动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/链接framework动态库)
+      * 配置动态库路径
+        * [@rpath](https://github.com/ShenYj/ShenYj.github.io/wiki/@rpath)
+        * [@executable_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@executable_path)
+        * [@loader_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@loader_path)
   * 架构、指令集
     * [架构合成与分离](https://github.com/ShenYj/ShenYj.github.io/wiki/架构合成与分离)
 

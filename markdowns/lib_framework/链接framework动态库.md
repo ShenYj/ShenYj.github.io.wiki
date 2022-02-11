@@ -10,6 +10,7 @@
   - [Library not loaded](#Library-not-loaded)
     - [失败分析](#失败分析)
   - [install_name_tool](#install_name_tool)
+  - [@rpath](#@rpath)
 
 ## 代码
 
@@ -217,9 +218,9 @@
 
 对比一下 `name` 的信息
 
-|        | TestExample (自己的包装的动态库) | RxSwift (真实项目中生成的) 
-|:-------|:------------------------------|:----------------------------|
-| name   | TestExample (offset 24)       | @rpath/RxSwift.framework/RxSwift (offset 24)
+|        | TestExample (自己的包装的动态库) | RxSwift (真实项目中生成的)                      |
+|:-------|:------------------------------|:---------------------------------------------|
+| name   | TestExample (offset 24)       | @rpath/RxSwift.framework/RxSwift (offset 24) |
 
 > 所以，当我们在手动链接生成动态库的时候，这个路径缺失了
 
@@ -288,3 +289,11 @@
   成功运行
 
 整个过程当中，我们只是用了 `install_name_tool` 给动态库自身添加路径，原来链接生成可执行文件的脚本并没有修改，因此可以确定，最终`Mach-O`可执行文件中`LOAD_COMMAND`中的动态库路径就是动态库在链接的时候给到 `Mach-O` 的
+
+### @rpath
+
+虽然我们链接动态库并成功运行了可执行文件，但是动态库的 `path` 指定的是一个绝对路径，也就代表着如果项目路径发生变化，就会再次找不到
+
+- 可以通过 [@rpath - install_name_tool设置rpath](https://github.com/ShenYj/ShenYj.github.io/wiki/@rpath) 为其设置一个相对路径
+
+- 除了通过 `install_name_tool` 这个工具，我们完全可以在链接的时候就为动态库指定路径 [链接动态库时指定路径](https://github.com/ShenYj/ShenYj.github.io/wiki/链接动态库时指定路径)
