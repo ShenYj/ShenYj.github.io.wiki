@@ -229,7 +229,7 @@
 
 修改了动态库的`name`后，使用之前`build`的脚本重新链接生成可执行文件 `test`
 
-- 再来查看`LC_LOAD_DYLIB`的 `Load Command`
+- 再来查看 `test`可执行文件的 `Load Command`
 
     ```zsh
     ❯ otool -l test | grep 'DYLIB' -A 5
@@ -286,3 +286,5 @@
     ```
 
   成功运行
+
+整个过程当中，我们只是用了 `install_name_tool` 给动态库自身添加路径，原来链接生成可执行文件的脚本并没有修改，因此可以确定，最终`Mach-O`可执行文件中`LOAD_COMMAND`中的动态库路径就是动态库在链接的时候给到 `Mach-O` 的
