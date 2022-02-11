@@ -2,7 +2,7 @@
 
 - [简介](#简介)
 - [install_name_tool设置rpath](#install_name_tool设置rpath)
-- [ld链接时制定rpath](#ld链接时制定rpath)
+- [链接时设置rpath](#链接时设置rpath)
 - [资料](#资料)
 
 ## 简介
@@ -126,8 +126,10 @@ install_name_tool -id @rpath/动态库从属资源的路径 动态库文件路�
 - [@executable_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@executable_path)
 - [@loader_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@loader_path)
 
-## ld链接时制定rpath
+## 链接时设置rpath
 
+- [链接动态库时指定路径](https://github.com/ShenYj/ShenYj.github.io/wiki/链接动态库时指定路径)
+- [@loader_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@loader_path)
 
 ## 资料
 
