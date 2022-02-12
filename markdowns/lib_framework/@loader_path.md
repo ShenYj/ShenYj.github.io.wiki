@@ -182,12 +182,18 @@
     otool -l TestExample | grep 'ID' -A 5
     ```
 
-    > - `-Xlinker -rpath -Xlinker @loader_path/Frameworks`这一行是为了保证在 `buildTestExample` 链接 `TestExampleLog` 时能够找到正确的路径
-    >   - 若此时使用 `@executable_path` 又要拼接中间这个动态库的路径  
-          可执行程序与`TestExampleLog` 之间隔着一个 `TestExample`动态库, 拼接起来不方便  
-          当然使用 `@executable_path/Frameworks/TestExample.framework/Frameworks` 也是没有问题的
-    >   - 通过 `@loader_path` 就能很好的解决这个问题， 谁来链接 `TestExampleLog`，路径就代表谁
-    >     - 在这个示例中 `TestExample` 链接了 `TestExampleLog`, 那么 `@loader_path` 就能代表 `TestExample` 所在的路径， 即 `.../Frameworks/TestExample.framework`
+    > 1. ` -Xlinker -install_name -Xlinker @rpath/TestExample.framework/TestExample`
+    >     - 给当前 `TestExample` 动态库配置 `rpath`
+    > 2. `-Xlinker -rpath -Xlinker @loader_path/Frameworks`
+    >     - 这一行是为了保证在 `buildTestExample`链接`TestExampleLog`时能够找到正确的路径, 为`TestExampleLog`补全前面的路径部分
+    >     - 若此时使用 `@executable_path` 又要拼接中间这个动态库的路径  
+            可执行程序与`TestExampleLog` 之间隔着一个 `TestExample`动态库, 拼接起来不方便  
+            当然使用 `@executable_path/Frameworks/TestExample.framework/Frameworks` 也是没有问题的
+    >     - 通过 `@loader_path` 就能很好的解决这个问题， 谁来链接 `TestExampleLog`，路径就代表谁
+    >       - 在这个示例中 `TestExample` 链接了 `TestExampleLog`, 那么 `@loader_path` 就能代表 `TestExample` 所在的路径， 即 `.../Frameworks/TestExample.framework`
+    > 3. `-Xlinker -reexport_framework -Xlinker TestExampleLog` 这里保证了可执行程序中能够直接调用 `TestExampleLog` 的方法
+    >    - 在`TestExample`动态库中生成了 `LC_REEXPORT_DYLIB`，记录了路径 `@rpath/TestExampleLog.framework/TestExampleLog (offset 24`, 保证能够在可执行文件中直接调用到  `TestExampleLog` api
+    >      - 可执行文件 -->  `LC_REEXPORT_DYLIB` --> `TestExampleLog` 的符号
 
     <details><summary> buildTestExample.sh 编译结果 </summary>
 
