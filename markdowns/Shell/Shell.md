@@ -6,6 +6,9 @@
   - [如何执行Shell程序](#如何执行Shell程序)
   - [Shell程序的退出状态](#Shell程序的退出状态)
 - [Shell脚本的参数](#Shell脚本的参数)
+- [Shell获取路径](#Shell获取路径)
+  - [pwd](#pwd)
+  - [dirname-basename](#dirname-basename)
 
 ## Shell 脚本的基本元素
 
@@ -74,3 +77,33 @@ echo "$@"
 Mac $ ./setup.sh a "b,c"
 a b,c
 ```
+
+## Shell获取路径
+
+### pwd
+
+`pwd` 代表的是`Print Working Directory`（打印当前目录）。如它的名字那样，`pwd`会打印出当前工作目录，或简单的来说就是当前用户所位于的目录。它会打印出以根目录 (/)为起点的完整目录名（绝对目录）。这条命令是一条shell内建命令，并且在大多数shell中都可以使用，如bash、Bourne shell，ksh、zsh等等
+
+[菜鸟教程：全面学习 pwd 命令](https://linux.cn/article-4356-1.html)
+
+### dirname-basename
+
+- `dirname` 可以获取一个文件所在的路径
+
+  > 输出已经去除了尾部的”/”字符部分的名称；如果名称中不包含”/”，则显示”.”(表示当前目录)。
+
+  有时候，我们需要知道当前执行的输出shell脚本的所在绝对路径，可以用`dirname`实现
+
+  ```zsh
+  dirname "$PWD"
+  /Users/shenyj/Documents/Code/MyProject/DashLine
+  ```
+
+- `basename`
+
+  它与dirname相反，是取得文件名称部分
+
+  ```zsh
+  ❯ basename "$PWD"
+  scripts
+  ```
