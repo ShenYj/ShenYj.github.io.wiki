@@ -88,7 +88,7 @@ OTHER_LDFLAGS = $(inherited) -Xlinker -weak_framework -Xlinker "DashLine"
 
 > 通过 `.xcconfig` 的设置使用总结：
 
-  - `三要素必备，未设置run path`: 编译通过，运行报错 `Library not loaded`
-  - `三要素必备，未设置run path`, 弱引用: 编译通过，运行通过
-    > 并不绝对，需要看实际情况，比如打开注释的实例化这一行，运行就会直接崩溃
-  - `三要素 + run path`: 正常的使用场景，等同于我们设置 `embed in`
+- `三要素必备，未设置run path`: 编译通过，运行报错 `Library not loaded`
+- `三要素必备，未设置run path`, 弱引用: 编译通过，运行通过
+  > 并不绝对，需要看实际情况，比如打开注释的实例化这一行，运行就会直接崩溃
+- `三要素 + run path`: 正常的使用场景，等同于我们设置 `embed in`
