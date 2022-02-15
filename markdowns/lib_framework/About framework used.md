@@ -46,7 +46,8 @@
     }
     ```
 
-    > `dashLine` 是可选项，如果是必选项，初始化这句代码 `dashLine = DashLine()` 在缺失某些参数的情况下就会直接崩溃
+    > `dashLine` 是可选项，如果是必选项，初始化这句代码 `dashLine = DashLine()` 在缺失某些参数的情况下就会直接崩溃  
+    > [示例项目下载链接](https://github.com/ShenYj/ShenYj.github.io/tree/master/markDownAssets/iOS/lib)
 
 通过探索 [静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/静态库) 得知使用类库的三要素:
 
