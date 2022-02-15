@@ -82,6 +82,7 @@
         * [@rpath](https://github.com/ShenYj/ShenYj.github.io/wiki/@rpath)
         * [@executable_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@executable_path)
         * [@loader_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@loader_path)
+      * [使用动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/About-framework-used)
   * 架构、指令集
     * [架构合成与分离](https://github.com/ShenYj/ShenYj.github.io/wiki/架构合成与分离)
 
