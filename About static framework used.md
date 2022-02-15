@@ -1,7 +1,5 @@
 # About static framework used
 
-
-
 准备一个空项目、两个`framework` 静态库和 `.xcconfig` 文件
 
 - 目录结构
@@ -129,3 +127,5 @@
     ```
 
 这样也能解决符号冲突的问题
+
+示例项目 [下载链接](https://github.com/ShenYj/ShenYj.github.io/tree/master/markDownAssets/iOS/lib)
