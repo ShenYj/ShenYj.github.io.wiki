@@ -3,6 +3,7 @@
 - [简介](#简介)
   - [与传统framework对比](#与传统framework对比)
 - [生成xcframework](#生成xcframework)
+- [使用xcframework](#使用xcframework)
 - [资料](#资料)
 
 ## 简介
@@ -106,8 +107,13 @@
   - `-debug-symbols`: 必须使用绝对路径
   - `-allow-internal-distribution`: 最初准备脚本调试期间一直失败，查看帮助看到这么个参数，加上就成功创建了
   - `dSYMs`: 提供给 SDK 使用者用于调试，方便恢复整个调用栈
+  - `.bcsymbolmap`: `bitcode`文件，默认`debug`下不会开启`bitcode`，所以模拟器下不会产生
 
   > 示例脚本和项目工程在下方资料链接中查看
+
+## 使用xcframework
+
+将生成的`xcframework` 集成入项目中直接使用即可，架构、符号都不需要再次干预，Xcode在编译的时候会自动根据架构选择处理
 
 ## 资料
 
