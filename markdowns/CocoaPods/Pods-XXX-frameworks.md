@@ -257,4 +257,54 @@
 
 在项目 `build phase` - `[CP] Embed Pods Frameworks` 配置了这个脚本
 
-> 通过脚本: 在编译完成后，将指定的库拷贝到 `Frameworks` 目录下, 在通过 `CocoaPods` 默认生成的 `xcconfig`中配置的 `Run Path`，就能拼接处完整的动态库路径，这样App 启动时 `dyld` 就能找到并加载动态库
+同时基于 Xcode 的 `New System Build`, 在运行脚本时增加的输入(`input file list`)输出(`output file list`)列表
+
+- `input file list`: `${PODS_ROOT}/Target Support Files/Pods-RxTimerWithBackgroundRecovery/Pods-RxTimerWithBackgroundRecovery-frameworks-${CONFIGURATION}-input-files.xcfilelist`
+
+    ```zsh
+    ${PODS_ROOT}/Target Support Files/Pods-SPMDemo/Pods-SPMDemo-frameworks.sh
+    ${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework
+    ${BUILT_PRODUCTS_DIR}/Differentiator/Differentiator.framework
+    ${BUILT_PRODUCTS_DIR}/FloatingPanel/FloatingPanel.framework
+    ${BUILT_PRODUCTS_DIR}/Moya/Moya.framework
+    ${BUILT_PRODUCTS_DIR}/Moya-ObjectMapper/Moya_ObjectMapper.framework
+    ${BUILT_PRODUCTS_DIR}/NSObject+Rx/NSObject_Rx.framework
+    ${BUILT_PRODUCTS_DIR}/ObjectMapper/ObjectMapper.framework
+    ${BUILT_PRODUCTS_DIR}/RxAnimated/RxAnimated.framework
+    ${BUILT_PRODUCTS_DIR}/RxCocoa/RxCocoa.framework
+    ${BUILT_PRODUCTS_DIR}/RxDataSources/RxDataSources.framework
+    ${BUILT_PRODUCTS_DIR}/RxGesture/RxGesture.framework
+    ${BUILT_PRODUCTS_DIR}/RxOptional/RxOptional.framework
+    ${BUILT_PRODUCTS_DIR}/RxRelay/RxRelay.framework
+    ${BUILT_PRODUCTS_DIR}/RxSwift/RxSwift.framework
+    ${BUILT_PRODUCTS_DIR}/RxTheme/RxTheme.framework
+    ${BUILT_PRODUCTS_DIR}/RxViewController/RxViewController.framework
+    ```
+
+- `output file list`: `${PODS_ROOT}/Target Support Files/Pods-RxTimerWithBackgroundRecovery/Pods-RxTimerWithBackgroundRecovery-frameworks-${CONFIGURATION}-output-files.xcfilelist`
+
+    ```zsh
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Alamofire.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Differentiator.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/FloatingPanel.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Moya.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Moya_ObjectMapper.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NSObject_Rx.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ObjectMapper.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxAnimated.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxCocoa.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxDataSources.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxGesture.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxOptional.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxRelay.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxSwift.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxTheme.framework
+    ${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxViewController.framework
+    ```
+
+    > - 关于 `BUILT_PRODUCTS_DIR`、`TARGET_BUILD_DIR`、`FRAMEWORKS_FOLDER_PATH` 这三个环境变量都能在 `Xcode help`中了解到  
+    > - `PODS_ROOT` 是在`xcconfig`中拼接的一个路径: `PODS_ROOT = ${SRCROOT}/Pods`  
+    > 总之这里就是拼接路径  
+    > `input` 和 `output` 文件可以是单个文件形式，如果文件过多可以放到格式为 `xcfilelist` 的文件列表里
+
+> 通过执行脚本: 在编译完成后，将生成的的动态库拷贝到 `Frameworks` 目录下, 在通过 `CocoaPods` 默认生成的 `xcconfig`中配置的 `Run Path`，就能拼接处完整的动态库路径，这样App 启动时 `dyld` 就能找到并加载动态库
