@@ -80,3 +80,41 @@
 - 默认情况下大小写敏感，如果不希望大小写铭感，可以使用`-i`
 
   e.g. `otool -l test | grep 'ID' -i`
+
+## 异常处理
+
+在学习开源库时经常会遇到很多脚本，总能看到开头处带有 `set -euo pipefail` 等类似命令，这是一种异常处理，以 `CocoaPods`默认生成的脚本为例
+
+  ```zsh
+  set -e 
+  set -u 
+  set -o pipefail
+  ```
+
+- `set -u`:  
+  执行脚本的时候，如果遇到不存在的变量，Bash 默认忽略它, `set -u` 就用来改变这种行为。脚本在头部加上它，遇到不存在的变量就会报错，并停止执行
+- `set -e`:  
+  如果脚本里面有运行失败的命令（返回值非0），Bash 默认会继续执行后面的命令, `set -e` 它使得脚本只要发生错误，就终止执行
+  是一种异常处理最简单的处理方式
+- `set -o pipefail`:  
+  `set -e`有一个例外情况，就是不适用于管道命令。
+  所谓管道命令，就是多个子命令通过管道运算符（|）组合成为一个大的命令。Bash 会把最后一个子命令的返回值，作为整个命令的返回值。也就是说，只要最后一个子命令不失败，管道命令总是会执行成功，因此它后面命令依然会执行，`set -e`就失效了
+  `set -o pipefail`用来解决这种情况，只要一个子命令失败，整个管道命令就失败，脚本就会终止执行
+
+### 参考资料
+
+- [set -u/set -o nounset、set -e、 set -o pipefail](http://www.ruanyifeng.com/blog/2017/11/bash-set.html)
+
+- 在`Circle`官方文档中有详细说明  
+
+    [-o pipefail](https://circleci.com/docs/2.0/configuration-reference/)  
+
+    ```text
+    If make test fails, the -o pipefail option will cause the whole step to fail. Without -o pipefail, the step will always run successfully because the result of the whole pipeline is determined by the last command (tee test-output.log), which will always return a zero status.
+
+    Note that even if make test fails the rest of pipeline will be executed.
+
+    If you want to avoid this behaviour, you can specify set +o pipefail in the command or override the whole shell (see example above).
+
+    In general, we recommend using the default options (-eo pipefail) because they show errors in intermediate commands and simplify debugging job failures. For convenience, the UI displays the used shell and all active options for each run step.
+    ```
