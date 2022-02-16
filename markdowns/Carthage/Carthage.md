@@ -84,21 +84,8 @@
 ## 顺藤摸瓜
 
 - 在尝试修复这个`PR`期间， 还见识到了一些从未用过的脚本命令:
-
-  - [set -u/set -o nounset、set -e、 set -o pipefail](http://www.ruanyifeng.com/blog/2017/11/bash-set.html)
-    - 在`Circle`官方文档中有详细说明  
-    [-o pipefail](https://circleci.com/docs/2.0/configuration-reference/)  
-
-      ```text
-      If make test fails, the -o pipefail option will cause the whole step to fail. Without -o pipefail, the step will always run successfully because the result of the whole pipeline is determined by the last command (tee test-output.log), which will always return a zero status.
-
-      Note that even if make test fails the rest of pipeline will be executed.
-
-      If you want to avoid this behaviour, you can specify set +o pipefail in the command or override the whole shell (see example above).
-
-      In general, we recommend using the default options (-eo pipefail) because they show errors in intermediate commands and simplify debugging job failures. For convenience, the UI displays the used shell and all active options for each run step.
-      ```
-
+  
+  - [set -u/set -o nounset、set -e、 set -o pipefail](https://github.com/ShenYj/ShenYj.github.io/wiki/终端命令使用Tips)
   - [trap](https://www.cnblogs.com/maxgongzuo/p/6372898.html)
 
 - 接触了`travis`、`Circle CI 1.0/2.0`和`GitHub WorkFlow`这三种`CI`方案
