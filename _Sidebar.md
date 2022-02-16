@@ -217,6 +217,7 @@
   * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
     * [CocoaPods](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods)
     * [podfile和podfile.lock文件](https://github.com/ShenYj/ShenYj.github.io/wiki/podfile和podfile.lock文件)
+    * [Pods-XXX-frameworks.sh](https://github.com/ShenYj/ShenYj.github.io/wiki/Pods-XXX-frameworks)
     * [CocoaPods版本隔离](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods版本隔离)
     * [CocoaPods依赖库版本控制](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods依赖库版本控制)
     * [CocoaPods模板类库开发](https://github.com/ShenYj/ShenYj.github.io/wiki/CocoaPods模板类库开发)
