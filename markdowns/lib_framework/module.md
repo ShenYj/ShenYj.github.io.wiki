@@ -126,7 +126,7 @@ clang -fmodules -fmodule-map-file=module.modulemap -fmodules-cache-path=../prebu
     - `header`: 指定一个文件
   - `export *`: 重新导出
   - `module * { export * }`: 创建了一个子 `module` -> `Module *`，再重新导出 -> `{ export * }`
-    - 如果需要显示指明子`module`名称，使用关键字 `explicit`
+    - 如果需要显示指明子`module`名称，使用关键字 `explicit`，通配就是头文件叫啥，子模块就叫啥
       - e.g.: `explicit module XXXXXX`
     - 使用了子`module`，在配合`@import`的时候就可以通过 `module.submodule`来导入使用了
 
