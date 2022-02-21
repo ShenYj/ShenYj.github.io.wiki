@@ -4,6 +4,7 @@
 - [探索](#探索)
   - [分析AFN的.modulemap文件](#分析AFN的.modulemap文件)
 - [导入方式](#导入方式)
+- [.private.modulemap](#.private.modulemap)
 
 ## 简介
 
@@ -14,6 +15,8 @@
 通常 `module` 是通过编译单个源文件生成的目标文件。例如，当前 `test.m`被编译成目标文件 `test.o`时，目标文件就代表了一个 `module`, 但是有一个问题， `module` 在调用的时候会产生开销，比如我们在使用一个静态库的时候。
 
 以 `Object-C` 为例，默认情况下，在 `.m` 中会进行 `import` 头文件，也就代表着头文件要参与编译，一次次的编译注定会影响到编译的时长
+
+> 默认 `Frameowrk` 开发不会给自动创建 `.modulemap` 文件，再试在编译后会自动生成，我可以可以在编写 `framework` 的时候就直接自己创建，并在 `build setting - Module Map File` 中配置路径
 
 ## 探索
 
@@ -32,6 +35,8 @@
 > `prebuild` 是一个空文件夹，存放生成物
 
 ### 代码
+
+[获取演示文件](https://github.com/ShenYj/ShenYj.github.io/tree/master/markDownAssets/iOS/lib)
 
 - `A.h`
 
@@ -141,3 +146,27 @@ clang -fmodules -fmodule-map-file=module.modulemap -fmodules-cache-path=../prebu
   配合 `Module` 使用， 在引入的时候还可以显式的指定引用模块中的某个子模块， 比如 `@import UIKit.UIWindow`
 
 > `Module` 功能默认开启，在开启 `Module` 功能后，三种写法都是可以的
+
+## .private.modulemap
+
+在作为 `framework` 开发时，如果存在 `Swift`和`OC`混编，`framework` 中无法使用桥接文件, 就可以利用 `Module`来实现
+
+`framework` 中使用了 `Module`， 那么默认所有 `Module` 都是暴露的， 单纯的将头文件放在`private`中也是无效的，会导致同属一个framework target下的 Swift 文件也无法使用 OC文件，如果需要控制其模块的可见性，需要通过 `private.modulemap`
+
+- e.g.
+
+  ```zsh
+  framework module A_Private {
+      header "A.h"
+      export *
+  }
+  ```
+
+  - 私有`module`的命名有规定， 必须要以`_Private`结尾，并且 `P` 是大写
+
+类似于 `.modulemap` 那样  
+创建一个 `xxx.private.modulemap` 的文件，在 `build setting - Private Module Map File` 中配置路径不希望被暴露出去的 `Module`
+
+> `.private.modulemap` 也并不是真正意义上的私有，而是在使用 `Module` 时进行区分，无法直接根据 `A.Module`访问到私有部分，但是仍然可以通过 `XXX_Private.xxx`来访问到
+
+> 如果想要在 Swift framework中彻底对外隐藏掉 oc 文件, 还可以考虑将 oc的方法封装一层 protocol，暴露给swift使用，作为framework 对外暴露 Swift api和这一层 protocol
