@@ -3,6 +3,7 @@
 - [简介](#简介)
 - [探索](#探索)
   - [分析AFN的.modulemap文件](#分析AFN的.modulemap文件)
+- [导入方式](#导入方式)
 
 ## 简介
 
@@ -138,3 +139,5 @@ clang -fmodules -fmodule-map-file=module.modulemap -fmodules-cache-path=../prebu
   在 `#include` 的基础上做了重复引用处理
 - `@import`  
   配合 `Module` 使用， 在引入的时候还可以显式的指定引用模块中的某个子模块， 比如 `@import UIKit.UIWindow`
+
+> `Module` 功能默认开启，在开启 `Module` 功能后，三种写法都是可以的
