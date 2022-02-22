@@ -83,6 +83,8 @@
         * [@executable_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@executable_path)
         * [@loader_path](https://github.com/ShenYj/ShenYj.github.io/wiki/@loader_path)
       * [使用动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/About-framework-used)
+  * Swift
+    * [swiftmodule](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftmodule)
   * 总结
     * [使用类库的关键](https://github.com/ShenYj/ShenYj.github.io/wiki/使用类库的关键)
     * [类库的本质](https://github.com/ShenYj/ShenYj.github.io/wiki/类库的本质)
@@ -173,6 +175,7 @@
   * [Swift 方法调度](https://github.com/ShenYj/ShenYj.github.io/wiki/方法调度)
   * [Swift Mirror](https://github.com/ShenYj/ShenYj.github.io/wiki/Mirror)
   * [Swift 关键字: @_silgen_name](https://github.com/ShenYj/ShenYj.github.io/wiki/@_silgen_name)
+  * [swiftmodule](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftmodule)
 
   </details>
 
