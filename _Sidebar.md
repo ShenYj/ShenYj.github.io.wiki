@@ -85,6 +85,9 @@
       * [使用动态库](https://github.com/ShenYj/ShenYj.github.io/wiki/About-framework-used)
   * Swift
     * [swiftmodule](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftmodule)
+    * [Swift静态库合并](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift静态库合并)
+    * [Swift静态库中包含OC](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift静态库中包含OC)
+    * [OC工程中使用Swift静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/OC工程中使用Swift静态库)
   * 总结
     * [使用类库的关键](https://github.com/ShenYj/ShenYj.github.io/wiki/使用类库的关键)
     * [类库的本质](https://github.com/ShenYj/ShenYj.github.io/wiki/类库的本质)
