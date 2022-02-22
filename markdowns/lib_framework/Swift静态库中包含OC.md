@@ -2,6 +2,13 @@
 
 在作为 `framework` 开发时，如果存在 `Swift`和`OC`混编，由于 `framework` 中无法使用桥接文件, 就可以利用 `Module`来实现
 
+> 在 framework 项目下使用 bridge 会编译报错
+
+  ```zsh
+  error: using bridging headers with framework targets is unsupported
+  Command CompileSwiftSources failed with a nonzero exit code
+  ```
+
 `framework` 中使用了 `Module`， 那么默认所有 `Module` 都是暴露的
 
 > 单纯的将头文件放在`private`中也是无效的，会导致同属一个framework target下的 Swift 文件也无法使用 OC文件

@@ -42,3 +42,12 @@
 
 1. 创建桥接文件:`iOS`-->`Source`-->`Header File`
 2. 配置路径:点击项目-->`Build Settings`-->`Swift Compiler` - `Code Generation下的Object-C Bridging Header`后补全路径
+
+`framework` 中无法使用桥接文件, 就可以利用 `Module`来实现
+
+> 在 framework 项目下使用 bridge 会编译报错
+
+  ```zsh
+  error: using bridging headers with framework targets is unsupported
+  Command CompileSwiftSources failed with a nonzero exit code
+  ```
