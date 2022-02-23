@@ -114,6 +114,7 @@
   <!-- Object-C -->
   <details><summary>Object-C</summary>
   
+  * [NS_REFINED_FOR_SWIFT](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_REFINED_FOR_SWIFT)
   * [NS_CLOSED_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_CLOSED_ENUM)
   * [NS_TYPED_ENUM、NS_STRING_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_STRING_ENUM)
   * [NS_TYPED_EXTENSIBLE_ENUM、NS_EXTENSIBLE_STRING_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_EXTENSIBLE_STRING_ENUM)
