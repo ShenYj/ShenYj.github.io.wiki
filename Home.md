@@ -106,12 +106,13 @@
   * [重命名方法名](https://github.com/ShenYj/ShenYj.github.io/wiki/重命名方法名)
   * [Swift静态库中包含OC](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift静态库中包含OC)
   * [OC工程中使用Swift静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/OC工程中使用Swift静态库)
-
+  * [字符串枚举](https://github.com/ShenYj/ShenYj.github.io/wiki/字符串枚举)
   </details>
 
   <!-- Object-C -->
   <details><summary>Object-C</summary>
   
+  * [NS_STRING_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_STRING_ENUM)
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
   * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
   * [应用程序的加载](https://github.com/ShenYj/ShenYj.github.io/wiki/应用程序的加载)
