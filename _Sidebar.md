@@ -106,7 +106,7 @@
   * [Swift静态库中包含OC](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift静态库中包含OC)
   * [OC工程中使用Swift静态库](https://github.com/ShenYj/ShenYj.github.io/wiki/OC工程中使用Swift静态库)
   * [字符串常量](https://github.com/ShenYj/ShenYj.github.io/wiki/字符串常量)
-  * [枚举](https://github.com/ShenYj/ShenYj.github.io/wiki/字符串枚举)
+  * [枚举](https://github.com/ShenYj/ShenYj.github.io/wiki/枚举)
 
   </details>
 
