@@ -276,6 +276,7 @@
 ## TroubleShooting
 
 * [Xcode 11 + OClint 0.13 代码分析失败](https://github.com/ShenYj/ShenYj.github.io/wiki/OCLint-13.0-在Xcode-11下报错)
+* [Xcode 13不显示Products目录](https://github.com/ShenYj/ShenYj.github.io/wiki/Xcode-13不显示Products目录)
 * [Tips: 过期API 定位](https://github.com/ShenYj/ShenYj.github.io/wiki/过期API定位)
 * [ObjectMapper + RealmSwift](https://github.com/ShenYj/ShenYj.github.io/wiki/ObjectMapper-RealmSwift)
 * [GitHub图片不显示](https://github.com/ShenYj/ShenYj.github.io/wiki/GitHub图片不显示)
