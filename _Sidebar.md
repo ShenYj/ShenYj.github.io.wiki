@@ -113,7 +113,7 @@
   <details><summary>Object-C</summary>
 
   * [NS_TYPED_ENUM、NS_STRING_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_STRING_ENUM)
-  * [NS_TYPED_EXTENSIBLE_ENUM、NS_EXTENSIBLE_STRING_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_TYPED_EXTENSIBLE_ENUM)
+  * [NS_TYPED_EXTENSIBLE_ENUM、NS_EXTENSIBLE_STRING_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_EXTENSIBLE_STRING_ENUM)
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
   * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
   * [应用程序的加载](https://github.com/ShenYj/ShenYj.github.io/wiki/应用程序的加载)
