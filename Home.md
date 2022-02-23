@@ -184,6 +184,7 @@
   * [Swift 5.x 关键字: final、dynamic、objc和_dynamicReplacement](https://github.com/ShenYj/ShenYj.github.io/wiki/final、dynamic、objc和_dynamicReplacement)
   * [Swift 5.x 关键字：@dynamicMemberLookup和@dynamicCallable](https://github.com/ShenYj/ShenYj.github.io/wiki/动态成员查找与动态方法调用)
   * [Swift 5.x 关键字: 元类型、Type、Self](https://github.com/ShenYj/ShenYj.github.io/wiki/元类型、AnyClass、Self)
+  * [Swift 5.x 关键字: frozen](https://github.com/ShenYj/ShenYj.github.io/wiki/frozen)
   * [Swift 5.x 关键字: convention](https://github.com/ShenYj/ShenYj.github.io/wiki/convention)
   * [Swift 5.x 关键字: lazy](https://github.com/ShenYj/ShenYj.github.io/wiki/lazy)
   * [Swift 5.4 关键字: propertyWrapper](https://github.com/ShenYj/ShenYj.github.io/wiki/propertyWrapper)
