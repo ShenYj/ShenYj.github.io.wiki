@@ -7,7 +7,7 @@
 
 ## 简介
 
-- 死代码剥离, `clang`在链接过程中`deadcode strip`默认就是生效的
+- 死代码剥离, `clang` 在链接过程中`deadcode strip`默认就是生效的
 
 - `dead_strip`
 
@@ -17,7 +17,24 @@
     Remove functions and data that are unreachable by the entry point or exported symbols.
     ```
 
+    动态库中使用 `-mark_dead_strippable_dylib` 参数
+
+    ```zsh
+    -mark_dead_strippable_dylib
+
+    Specifies that the dylib being built can be dead strip by any
+    client.  That is, the dylib has no initialization side effects.  So
+    if a client links against the dylib, but never uses any symbol from
+    it, the linker can optimize away the use of the dylib.
+
+    ```
+
+    如果并没有使用到该动态库的符号信息，那么链接器将会自动优化该动态库。不会因为路径问题崩溃。
+    同时，也可以在 App 中使用 `-dead_strip_dylibs` 获得相同的功能
+
 - 区分于`Other Linker Flags (OTHER_LDFLAGS)`, `Other Linker Flags (OTHER_LDFLAGS)`是仅限于静态库的
+
+简单来讲，就是移除入口函数或者没有被导出符号使用到的函数或者代码。
 
 ***
 
