@@ -14,6 +14,9 @@
     - [在drawRect方法之外实现绘制](#在drawRect方法之外实现绘制)
     - [视图截屏](#视图截屏)
   - [事件响应](#事件响应)
+- [增效视图](#增效视图)
+  - [XIB](#XIB)
+  - [代码](#代码)
 
 ## 基本视图
 
@@ -219,3 +222,50 @@ func drawViewShape() {
 ### 事件响应
 
 `NSView` 继承自 `NSResponser`，可以响应鼠标、键盘等事件消息，消息可以沿着响应链一直追溯到事件方法的响应者为止。
+
+## 增效视图
+
+增效视图 (Visual Effect View， 对应类 `NSVisualEffectView`) 可以给视图增加透明化和毛玻璃视觉效果，通过下面两种方式设计实现增效视图
+
+### XIB
+
+从控件工具箱中可以找到 `Visual Effect View` 控件，其属性面板中的属性包含
+
+- `Blending Mode`: 混合渲染模式，分为 `Behind Window` 和 `In Window` 两种
+  - `Behind Window`: 与当前窗口下面的内容产生混合渲染效果
+  - `In Window`: 至于当前窗口中的内容产生混合渲染  
+    - 在这种情况下，增效视图所在的父视图必须使用层，即父视图的 `wantsLayer` 属性为 `true`
+- `Material`: 不同材质产生不同的视觉效果，有titlebar 、 selection 、menu 、 popover 、sidebar 、 light 、 dark 、 mediumLight 和 ultraDark 多种材质选择
+- `State`: 窗口的不同状态对应的风格，分为 `Active` 和 `Inactive`， 默认为 `Active`
+- `Mask Image`: 如果设置了 `Mask Image` ，则只在图像所在区域产生效果。
+
+### 代码
+
+代码设置属性与xib一致
+
+  - e.g.
+
+    ```swift
+    import Cocoa
+
+    class ViewController: NSViewController {
+        
+        lazy var effectVIew: NSVisualEffectView = {
+            let effectView = NSVisualEffectView()
+            effectView.wantsLayer = true
+            effectView.material = .light
+            effectView.state = .active
+            effectView.blendingMode = .withinWindow
+            return effectView
+        }()
+
+        override func viewDidAppear() {
+            super.viewDidAppear()
+            
+            view.wantsLayer = true
+            view.layer?.backgroundColor = NSColor.red.cgColor
+            effectVIew.frame = view.bounds
+            view.addSubview(effectVIew, positioned: .below, relativeTo: view.subviews.first)
+        }
+    }
+    ```
