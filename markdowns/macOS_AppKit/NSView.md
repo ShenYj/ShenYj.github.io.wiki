@@ -17,6 +17,10 @@
 - [增效视图](#增效视图)
   - [XIB](#XIB)
   - [代码](#代码)
+- [滚动视图](#滚动视图)
+  - [用代码创建滚动条视图](#用代码创建滚动条视图)
+  - [滚动到指定的位置](#滚动到指定的位置)
+  - [滚动条的显示控制](#滚动条的显示控制)
 
 ## 基本视图
 
@@ -55,9 +59,9 @@ macOS 系统中的视图坐标系统原点(0, 0)在视角坐标系的左下角
     ```swift
     func registerNotification() {
         NotificationCenter.default.addObserver(self,
-                                                selector: #selector(recieveFrameChangeNotification(_:)),
-                                                name: NSView.frameDidChangeNotification,
-                                                object: scrollView)
+                                        selector: #selector(recieveFrameChangeNotification(_:)),
+                                        name: NSView.frameDidChangeNotification,
+                                        object: scrollView)
         
     }
     @objc
@@ -269,3 +273,109 @@ func drawViewShape() {
         }
     }
     ```
+
+## 滚动视图
+
+在 macOS 中滚动视图主要包括3个视图互相写作的部分
+- 裁剪视图(Clip View，对应类是 `NSClipView`)
+- 滚动视图(Scroller，对应类是 `NSScroller`)
+- 需要滚动的文档视图(Document View，对应类 `DocumentView`)
+
+### 用代码创建滚动条视图
+
+  - e.g.
+
+    ```swift
+    func setScrollView() {
+        
+        let frame = CGRect(x: 0, y: 0, width: 200, height: 200)
+        let scrollView = NSScrollView(frame: frame)
+        scrollView.contentView.backgroundColor = NSColor.green
+        
+        guard let image = NSImage(named: NSImage.Name.init("rfwDB3L")) else { return }
+        let imageViewFrame = CGRect(x: 0, y: 0, width: (image.size.width), height: (image.size.height))
+        print("imageViewFrame: \(imageViewFrame)")
+        let imageView = NSImageView(frame: imageViewFrame)
+        
+        imageView.image = image
+        
+        /// 我说之前怎么 .show 带不出来呢, 是has开头
+        scrollView.hasVerticalScroller = true
+        scrollView.hasHorizontalRuler = true
+        scrollView.documentView = imageView
+        
+        view.addSubview(scrollView)
+    }
+    ```
+
+### 滚动到指定的位置
+
+`NSClipView` 提供了下面两个方法来实现视图滚动到指定的位置或一个矩形区域。
+
+```Object-C
+- (void)scrollPoint:(NSPoint)aPoint;
+- (BOOL)scrollRectToVisible:(NSRect)aRect;
+```
+
+`NSView` 的 `enclosingScrollView` 属性可以获得视图的滚动条， 如果视图没有滚动条则 `enclosingScrollView` 为 nil
+
+  - e.g.
+
+    ```swift
+    func scroll() {
+        let contentView: NSClipView = scrollView.contentView
+        var newScrollOrigin: NSPoint
+        if view.isFlipped {
+            newScrollOrigin = NSPoint(x: 0, y: 0)
+        }
+        else {
+            newScrollOrigin = NSPoint(x: 0, y: 200)
+        }
+        contentView.scroll(to: newScrollOrigin)
+    }
+    ```
+
+### 滚动条的显示控制
+
+滚动条的 `hasVerticalscroller` 和 `hasHorizontalRuler` 分别用来控制是否显示纵向和横向的滚动条。如果设置他们为 `false`，只是不显示出来，并不是禁止滚动的行为。但是大多数情况下上述两个方法并不能真正实现滚动条的完全不显示，要做到完全不显示滚动条，需要重写滚动条类的 `tile` 方法，通过设置水平和垂直方向滚动条的 `size` 中的 `width` 和 `height` 为0 来实现。
+
+  - e.g.
+
+    ```swift
+    class NoScrollerScrollView: NSScrollView {
+        
+        override func tile() {
+            super.tile()
+            
+            var hFrame = horizontalScroller?.frame
+            hFrame?.size.height = 0
+            if let hFrame = hFrame { horizontalScroller?.frame = hFrame }
+            
+            var vFrame = verticalScroller?.frame
+            vFrame?.size.width = 0
+            if let vFrame = vFrame { verticalScroller?.frame = vFrame }
+        }
+    }
+    ```
+
+如果要禁止一个方向的滚动，需要子类化 `NSScrollView`， 重载它的 `scrollWheel` 方法， 比如判断 `y` 轴方向的偏移量满足一定条件返回即可
+
+```swift
+import AppKit
+
+class DisableVerticalScrollView: NSScrollView {
+    
+    override func scrollWheel(with event: NSEvent) {
+        let f = abs(event.deltaY)
+        if event.deltaX == 0.0 && f >= 0.01 {
+            return
+        }
+        else if event.deltaX == 0.0 && f == 0.0 {
+            return
+        }
+        else {
+            super.scrollWheel(with: event)
+        }
+    }
+}
+```
