@@ -220,7 +220,8 @@
   <details><summary>macOS - AppKit</summary>
 
   * [窗口: NSWindow](https://github.com/ShenYj/ShenYj.github.io/wiki/NSWindow)
-  * [AppKit Coordinates](https://github.com/ShenYj/ShenYj.github.io/wiki/AppKit_Coordinates)
+  * [视图: NSView](https://github.com/ShenYj/ShenYj.github.io/wiki/NSView)
+    * [AppKit Coordinates](https://github.com/ShenYj/ShenYj.github.io/wiki/AppKit_Coordinates)
 
   </details>
 

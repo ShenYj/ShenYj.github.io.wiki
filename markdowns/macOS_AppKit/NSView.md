@@ -1,0 +1,221 @@
+# 视图: NSView
+
+- [基本视图](#基本视图)
+  - [坐标系统](#坐标系统)
+  - [frame和bounds](#frame和bounds)
+    - [变化通知](变化通知)
+  - [坐标转换](#坐标转换)
+  - [视图管理](#视图管理)
+  - [视图查找](#视图查找)
+  - [autoSize](#autoSize)
+  - [layer](#layer)
+  - [视图绘制](#视图绘制)
+    - [在drawRect方法中实现绘制](#在drawRect方法中实现绘制)
+    - [在drawRect方法之外实现绘制](#在drawRect方法之外实现绘制)
+    - [视图截屏](#视图截屏)
+  - [事件响应](#事件响应)
+
+## 基本视图
+
+视图 (View， 对应类 NSView) 是 AppKit 中控件的基础， 提供一下几个主要功能
+
+- 作为容器防止各种控件
+- 提供子类化的视图控件，方便快速开发
+- 作为文本视图接收键盘输入
+
+### 坐标系统
+
+macOS 系统中的视图坐标系统原点(0, 0)在视角坐标系的左下角
+
+> 如果想要让坐标系原点从左上角开始， 可以通过覆盖视图的  `isFlipped` 方法返回 `true`, 参考:  [AppKit Coordinates](https://github.com/ShenYj/ShenYj.github.io/wiki/AppKit_Coordinates)
+
+### frame和bounds
+
+与 `iOS` 基本保持一致，某些值类型要注意下类型:
+
+- `CGSize ->  NSSize`
+- `CGPoint -> NSPoint`
+
+#### 变化通知
+
+`NSView.frameDidChangeNotification` 和 `NSView.boundsDidChange` 分别代表视图 `frame` 和 `bounds` 变化时的消息通知。
+
+> 要接收通知，除了需要注册上述两个通知事件，还需要设置视图下面的两个属性为 `true`
+
+```oc
+@property BOOL postsFrameChangedNotifications;
+@property BOOL postsBoundsChangedNotifications;
+```
+
+  - e.g.
+
+    ```swift
+    func registerNotification() {
+        NotificationCenter.default.addObserver(self,
+                                                selector: #selector(recieveFrameChangeNotification(_:)),
+                                                name: NSView.frameDidChangeNotification,
+                                                object: scrollView)
+        
+    }
+    @objc
+    func recieveFrameChangeNotification(_ notification: Notification) {
+        
+    }
+    ```
+
+### 坐标转换
+
+类似于 `iOS` 手指点击一样， 在 `macOS` 同样有这通过鼠标点击获得某个点的坐标然后进行转换的需求
+
+### 视图管理
+
+视图作为容器可以添加子视图，子视图中又可以继续添加下一级视图，形成多层级嵌套关系
+
+- 通过以下属性分别代表视图的窗口、视图的父视图和视图的所有子视图
+  
+  ```swift
+  public var window: NSWindow? { get }
+  public var superview: NSView? { get }
+  public var subviews: [NSView]
+  ```
+
+> 需要注意的是视图的 `window` 属性，需要在视图显示完成后才能正常获得，因此一般是在视图所在的 ViewController 对象的 `viewDidAppear` 方法而不是 `viewDidLoaded` 方法中获得
+
+### 视图查找
+
+与 UIView 一样，每个视图都绑定一个唯一的 `tag` 属性。 视图通过 `viewWithTag` 方法去查找子视图
+
+  ```swift
+  public func viewWithTag(aTag: Int) -> NSView?
+  public var tag: Int { get }
+  ```
+
+> `NSView` 的 `tag` 属性是只读的， `NSControl` 子类实现了可读写的 `tag` 属性
+
+> 在经历过 iOS 开发出示 macOS 时的第一感觉就是常规 iOS 下哪些可读写属性都是只读的
+
+### autoSize
+
+与 `iOS` 平台无区别
+
+### layer
+
+视图本身没有提供背景、边框和圆角等属性，可以利用 `layer` 属性来控制这些效果。
+
+> 使用 `layer` 属性前必须先设置 `wantsLayer` 为 `true`
+
+  ```swift
+  self.wantsLayer = true
+  self.layer?.backgroundColor = NSColor.red.cgColor
+  self.layer?.borderWidth = 2
+  self.layer?.cornerRadius = 10
+  ```
+
+第一次想给视图设置颜色的时候也是把我搞的头大了，或许这也是在推出 iOS 后改进了，习惯了 iOS 开发，对这种表示不方便
+
+### 视图绘制
+
+NSView的视图绘制也是调用 `drawRect` 方法实现的。对于 `AppKit` 中的各种界面控件，系统默认实现了不同控件的界面绘制和事件响应控制，如果要自定义控件的外观样式，可以在 `drawRect` 方法中实现界面绘制。
+
+#### 在drawRect方法中实现绘制
+
+从性能方面考虑，系统对界面绘采用了延时绘制机制进行的。调用 `setNeedsDisplay:` 方法使当前视图或 Rect 定义的区域变为 `invalidate` 状态，并不是立即绘制，系统会在下一个绘制周期重绘。调用 `display` 、 `displayRect` 方法会强制视图立即重绘
+
+- 下面的代码使用 `Quartz 2D` 的绘图函数实现了在视图上绘制圆角矩形:
+
+    ```swift
+    override func draw(_ dirtyRect: NSRect) {
+        super.draw(dirtyRect)
+        
+        NSColor.blue.setFill()
+        let frame = self.bounds
+        let path = NSBezierPath()
+        path.appendRoundedRect(frame, xRadius: 20, yRadius: 20)
+        path.fill()
+    }
+    ```
+
+#### 在drawRect方法之外实现绘制
+
+在 `drawRect` 之外绘制视图时，需要使用 `lockFocus` 方法锁定视图，完成绘制后再执行 `unlockFocus` 解锁。
+
+如果在执行 `lockFocus` 时已经有其他流程执行了 `lockFocus`，则会将当前操作保存到队列中，等待其他流程执行 `unlockFocus` 来恢复后来的 `lockFocus` 中的绘制操作。
+
+> `drawRect` 方法与 `lockFocus` 锁定方式不能同时使用
+
+- 不过这种方式现在已经被标记为过期
+
+    ```swift
+    @available(macOS, introduced: 10.0, deprecated: 10.14, message: "To draw, subclass NSView and implement -drawRect:; AppKit's automatic deferred display mechanism will call -drawRect: as necessary to display the view.")
+    open func lockFocus()
+    ```
+
+实测也没有看到效果
+
+```swift
+func drawViewShape() {
+    lockFocus()
+    let text: NSString = "RoundedRect"
+    let font = NSFont(name: "Palatino-Roman", size: 12)
+    let attrs = [NSAttributedString.Key.font: font!,
+                    NSAttributedString.Key.foregroundColor: NSColor.blue,
+                    NSAttributedString.Key.backgroundColor: NSColor.red
+    ]
+    let location = NSPoint(x: 50, y: 50)
+    text.draw(at: location, withAttributes: attrs)
+    unlockFocus()
+    }
+```
+
+#### 视图截屏
+
+使用 `lockFocus` 方法锁定后获得 PDF 数据转换成 NSData 写入文件。
+
+> 由于 `lockFocus` 方法已经过期，因此在没有锁定/解锁的情况下，实测还是可以截屏的
+
+  - 示例代码
+
+    ```swift
+    func saveSelfAsImage() {
+        // lockFocus()
+        let image = NSImage(data: dataWithPDF(inside: bounds))
+        // unlockFocus()
+        let imageData = image!.tiffRepresentation
+        let fileManager = FileManager.default
+        let path = "/Users/shenyj/Downloads/myCapture.png"
+        fileManager.createFile(atPath: path, contents: imageData, attributes: nil)
+        
+        // 保存结束后 Finder 中自动定位到文件路径
+        let fileURL = URL(fileURLWithPath: path)
+        NSWorkspace.shared.activateFileViewerSelecting([fileURL])
+    }
+    ```
+
+> macOS 中保存图片，需要注意下沙盒权限的配置, 参考资料: [Sandbox extension creation failed](https://stackoverflow.com/questions/53529690/sandbox-extension-creation-failed-client-lacks-entitlements-for-path)
+
+  - 如果视图比较大，是带滚动条的大视图，则按照下面的方法处理，可以保证获得整个滚动页面的截图
+
+    ```swift
+    func saveScrollViewAsImage() {
+        let pdfData = dataWithPDF(inside: bounds)
+        let imageRep = NSPDFImageRep(data: pdfData)!
+        let count = imageRep.pageCount
+        for i in 0...count {
+            imageRep.currentPage = i
+            let tempImage = NSImage()
+            tempImage.addRepresentation(imageRep)
+            let rep = NSBitmapImageRep(data: tempImage.tiffRepresentation!)
+            let imageData = rep?.representation(using: .png, properties: [:])
+            let path = "/Users/shenyj/Downloads/scrollViewCapture.png"
+            FileManager.default.createFile(atPath: path, contents: imageData, attributes: nil)
+            
+            // 保存结束后 Finder 中自动定位到文件路径
+            let fileURL = URL(fileURLWithPath: path)
+            NSWorkspace.shared.activateFileViewerSelecting([fileURL])
+        }
+    }
+    ```
+
+### 事件响应
+
+`NSView` 继承自 `NSResponser`，可以响应鼠标、键盘等事件消息，消息可以沿着响应链一直追溯到事件方法的响应者为止。
