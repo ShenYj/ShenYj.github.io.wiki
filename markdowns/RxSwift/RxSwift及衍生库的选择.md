@@ -149,7 +149,7 @@
   `RxSwift Community` 中还有其他衍生库，不过上面罗列的信息已经足够支撑你完成一个基于 RxSwift 的 MVVM 项目，甚至某些你可能还用不上;  
   也存在一些已经停止维护、甚至是废弃的库，比如 `RxMediaPicker`和 `RxAVFoundation` 现在就处于没有维护的状态，PR没有及时的处理，在使用这两个库的时候，我是本地修改了源码作为 Extension 来使用的。
 
-- [衍生库](非 `RxSwift Community` 提供)
+- 衍生库 (非 `RxSwift Community` 提供)
 
   - [RxViewController](https://github.com/devxoul/RxViewController)  
     对 `UIViewController` 和 `NSViewController` 的生命周期进行了扩展，方便我们在 Rx下使用
