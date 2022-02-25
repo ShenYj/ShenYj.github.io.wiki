@@ -53,6 +53,7 @@
     1. 不是很推荐直接去用 `Codeable`，除非业务场景足够简单，但实际项目伴随后期迭代，接口的标准很难把控
     2. 我一直使用 `ObjectMapper` 的方案, `SwiftJSON` 来解决一些小的应用场景， `HandyJSON` 这个库从日常 issues 来看并不推荐，每逢beta必尴尬，不过他的实现原理还是很牛逼的
     3. `ObjectMapper` 在使用 RxSwift早期版本时，是有一个不错的 RxSwift 扩展的，但是停止维护了，目前是本地修改了源码的方式来适配到最新的 `RxSwift 6` 作为 Rx的 Extension 来维护的
+        > 另外也有一些 fork 的版本，比如 `SwiftHub` 目前在用的 [p-rob/Moya-ObjectMapper](https://github.com/p-rob/Moya-ObjectMapper)
 
   - 网络状态的监听
 
@@ -96,6 +97,8 @@
     > 但目前为止，我还没有找到一个 `自定义Section Header` 与 `Rx` 很好的结合方式
 
     - 关于 `RxDataSources` 的使用，[SwiftHub](https://github.com/khoren93/SwiftHub) 设置界面的实现是个不错的示范
+
+      > 另外关于列表的刷新控件，结合我的实际经验，`SwiftHub`中使用了 `KafkaRefresh`，个人感觉并不好用，纯 Swift的库 `ESPullRefresh` 不够优秀，还存在 bug，所以最强刷新框架仍是 `MJRefresh`
 
   - [RxGesture](https://github.com/RxSwiftCommunity/RxGesture)  
     对手势的扩展
