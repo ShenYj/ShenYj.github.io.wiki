@@ -208,6 +208,8 @@
   * [RxSwift学习阶段性总结：2021.12.15](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift)
   * [uc-获取验证码](https://github.com/ShenYj/ShenYj.github.io/wiki/获取短信倒计时)
   * [Observable源码探索](https://github.com/ShenYj/ShenYj.github.io/wiki/Observable)
+  * [纯函数](https://github.com/ShenYj/ShenYj.github.io/wiki/纯函数)
+  * [副作用](https://github.com/ShenYj/ShenYj.github.io/wiki/副作用)
 
   </details>
 
