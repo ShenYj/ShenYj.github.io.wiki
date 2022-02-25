@@ -106,4 +106,7 @@
 - 项目
 
   - [SwiftHub](https://github.com/khoren93/SwiftHub)
-  
+
+最后，如果你是一名 RxSwift 新手，强烈建议你看一下我的 [RxSwift及衍生库的选择](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift及衍生库的选择) 这篇笔记，或许能在前期为你节省一些时间
+
+在开发时打开这两份资料 (上面系统性资料中有提到): [资料 1](https://beeth0ven.github.io/RxSwift-Chinese-Documentation/)、[资料 2](http://rxswift.tbd.ink) ，作为字典进行查阅，通过不断的练习、使用，将会熟练运用
