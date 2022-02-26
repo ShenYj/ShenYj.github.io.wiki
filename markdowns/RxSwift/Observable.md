@@ -529,7 +529,7 @@
 
             > `AnonymousObservableSink` 是一个遵循 `ObserverType` 协议的类，而第一个构造函数的参数是一个逃逸闭包
 
-        `AnonymousObservableSink` 设计上是一个 `final private class`，并不打算对外开放，对齐进行了一层包装
+        `AnonymousObservableSink` 设计上是一个 `final private class`，并不打算对外开放，对其进行了一层包装
 
     - 执行 `parent._subscribeHandler(AnyObserver(self))` 这行代码等同于调用了 `创建可观测序列时定义的闭包`  
       就回到了可观测序列的创建的闭包中， `AnyObserver(self)` 对应的就是闭包中的 `observer`
