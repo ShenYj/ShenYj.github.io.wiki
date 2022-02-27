@@ -131,6 +131,7 @@
 
   - [RxLocalizer](https://github.com/RxSwiftCommunity/RxLocalizer)  
     为本地化提供的一个扩展
+    > 目前 Swift 项目我们最低兼容到 11.0, 但需要注意，此库最低要求 12.0 起步
 
   - [RxUIAlert](https://github.com/RxSwiftCommunity/RxAlert) 和 [RxAlertViewable](https://github.com/RxSwiftCommunity/RxAlertViewable)  
     - RxAlertViewable 是为使用 RxSwift 开发 MVVM 应用程序而创建的。它支持使用信号 Observable 显示来自视图模型类的简单的 Alert
