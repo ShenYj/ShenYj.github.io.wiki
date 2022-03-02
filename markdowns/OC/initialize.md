@@ -16,6 +16,12 @@ runtime 使用了发送消息 `objc_msgSend` 的方式对 `initialize` 方法进
   - 再调用原类的`initialize`
     - 如果原类有分类，并且分类重写`initialize`，则会调用分类中的`initialize`(按着编译的反顺序，越后编译越先被执行, 源码的处理方式是插入到方法列表的前部)
     - 当子类没有`initialize`，会调用父类的 `initialize`，父类可能被调用多次
+    - > e.g. 父类Person，实现 `initialize`，两个子类 Student、Teacher，分别继承自Person，未实现 `initialize`  
+        当初始化Student、Teacher后就会发现 Person的 `initialize` 被调用了三次
+      >   
+      > 1. 首先会优先检查当前类(这里指子类)是否初始化，没有初始化在对当前类发送 `initialize` 消息前，递归检查父类(处理过程与load有些相似，不过 `load` 是方法地址直接调用)，此时 Person 肯定也没有初始化，因此会执行两次 msgSend，分别是 Person 和 子类（假设为Student）  
+      > 2. 另外一个子类也会做同样的检查，但是此刻Person已经被标记为初始化，因此只有一次msgSend -> 当前子类(假设为Teacher)
+      > 3. 由于`initialize` 走的是消息发送机制，通过isa找到元类对象发现自己没实现`initialize`，会顺着superclass向上查找，找到父类Person，所以三次msgSend都触发了父类 `initialize` 被调用
 
 - `initialize` 方法调用流程
 
