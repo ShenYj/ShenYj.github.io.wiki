@@ -118,6 +118,7 @@
   * [NS_TYPED_ENUM、NS_STRING_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_STRING_ENUM)
   * [NS_TYPED_EXTENSIBLE_ENUM、NS_EXTENSIBLE_STRING_ENUM](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_EXTENSIBLE_STRING_ENUM)
   * [关键字nonnull和nullable](https://github.com/ShenYj/ShenYj.github.io/wiki/关键字nonnull和nullable)
+  * [class、objc_getClass和object_getclass方法区别](https://github.com/ShenYj/ShenYj.github.io/wiki/class-objc_getClass-object_getclass)
   * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
   * [应用程序的加载](https://github.com/ShenYj/ShenYj.github.io/wiki/应用程序的加载)
   * [non-lazy classes & lazy classes](https://github.com/ShenYj/ShenYj.github.io/wiki/non-lazy_classes)
