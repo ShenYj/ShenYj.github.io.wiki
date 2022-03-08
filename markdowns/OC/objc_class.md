@@ -50,34 +50,37 @@ struct objc_class : objc_object {
 
 ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/关于Cache_t原理分析图.jpg?raw=true)
 
-cache_t的主要成员
+- cache_t 定义
 
-- `_buckets`： `struct bucket_t *`类型的一个结构体指针
-- `_mask`：`mask_t`类型， 在64位下为4字节
-- `_flags`： `uint16_t`类型， 2字节
-- `_occupied`： `uint16_t`类型， 2字节
+    ```c++
+    struct cache_t {
 
-```c++
-struct cache_t {
+        #if CACHE_MASK_STORAGE == CACHE_MASK_STORAGE_OUTLINED
+        explicit_atomic<struct bucket_t *> _buckets;    // 8字节
+        explicit_atomic<mask_t> _mask;                  // 4字节
+        #elif CACHE_MASK_STORAGE == CACHE_MASK_STORAGE_HIGH_16
+        explicit_atomic<uintptr_t> _maskAndBuckets;
+        mask_t _mask_unused;
 
-    #if CACHE_MASK_STORAGE == CACHE_MASK_STORAGE_OUTLINED
-    explicit_atomic<struct bucket_t *> _buckets;    // 8字节
-    explicit_atomic<mask_t> _mask;                  // 4字节
-    #elif CACHE_MASK_STORAGE == CACHE_MASK_STORAGE_HIGH_16
-    explicit_atomic<uintptr_t> _maskAndBuckets;
-    mask_t _mask_unused;
+        explicit_atomic<uintptr_t> _maskAndBuckets;
+        mask_t _mask_unused;
 
-    explicit_atomic<uintptr_t> _maskAndBuckets;
-    mask_t _mask_unused;
+        #if __LP64__
+        uint16_t _flags;    // 2字节
+        #endif
+        uint16_t _occupied; // 2字节
 
-    #if __LP64__
-    uint16_t _flags;    // 2字节
-    #endif
-    uint16_t _occupied; // 2字节
+        考虑篇幅等原因，其他静态成员变量、方法省略...
+    }
+    ```
 
-    考虑篇幅等原因，其他静态成员变量、方法省略...
-}
-```
+  cache_t的主要成员
+  - `_buckets`： `struct bucket_t *`类型的一个结构体指针
+  - `_mask`：`mask_t`类型， 在64位下为4字节
+  - `_flags`： `uint16_t`类型， 2字节
+  - `_occupied`： `uint16_t`类型， 2字节
+
+`cache_t` 通过散列表来缓存曾经调用过的方法，可以提高方法的查找速度 (这里指的就是 msg_send 的快速查找)
 
 ### class_data_bits
 
