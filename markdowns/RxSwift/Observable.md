@@ -251,7 +251,7 @@
 可观测序列的订阅
 
 - 点击 `subscribe` 这个订阅函数， 会跳转到 `ObservableType+Extensions.swift` 文件  
-  在探索系列创建时曾阅读过 `ObservableType` 协议的源码，里面只是声明 `subscribe` 函数，真正的实现就在这里
+  在探索系列创建时曾阅读过 `ObservableType` 协议的源码，里面声明了一个 `subscribe` 函数，但在最终订阅的时候，实际执行的是 `ObservableType` 的另一个 `extension` 函数， 这里支持四个阶段的回调闭包，分别是 `onNext`、`onError`、`onCompleted`、`onDisposed`
 
     ```swift
     extension ObservableType {
