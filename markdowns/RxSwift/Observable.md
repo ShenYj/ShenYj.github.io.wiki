@@ -102,42 +102,44 @@
 
   - `Observable`
 
-    - 完整源码定义
+    <details><summary> Observable 完整源码定义 </summary>
 
-        ```swift
-        public class Observable<Element> : ObservableType {
-            /// Type of elements in sequence.
-            public typealias E = Element
-            
-            init() {
-        #if TRACE_RESOURCES
-                _ = Resources.incrementTotal()
-        #endif
-            }
-            
-            public func subscribe<O: ObserverType>(_ observer: O) -> Disposable where O.E == E {
-                rxAbstractMethod()
-            }
-            
-            public func asObservable() -> Observable<E> {
-                return self
-            }
-            
-            deinit {
-        #if TRACE_RESOURCES
-                _ = Resources.decrementTotal()
-        #endif
-            }
-
-            // this is kind of ugly I know :(
-            // Swift compiler reports "Not supported yet" when trying to override protocol extensions, so ¯\_(ツ)_/¯
-
-            /// Optimizations for map operator
-            internal func composeMap<R>(_ transform: @escaping (Element) throws -> R) -> Observable<R> {
-                return _map(source: self, transform: transform)
-            }
+    ```swift
+    public class Observable<Element> : ObservableType {
+        /// Type of elements in sequence.
+        public typealias E = Element
+        
+        init() {
+    #if TRACE_RESOURCES
+            _ = Resources.incrementTotal()
+    #endif
         }
-        ```
+        
+        public func subscribe<O: ObserverType>(_ observer: O) -> Disposable where O.E == E {
+            rxAbstractMethod()
+        }
+        
+        public func asObservable() -> Observable<E> {
+            return self
+        }
+        
+        deinit {
+    #if TRACE_RESOURCES
+            _ = Resources.decrementTotal()
+    #endif
+        }
+
+        // this is kind of ugly I know :(
+        // Swift compiler reports "Not supported yet" when trying to override protocol extensions, so ¯\_(ツ)_/¯
+
+        /// Optimizations for map operator
+        internal func composeMap<R>(_ transform: @escaping (Element) throws -> R) -> Observable<R> {
+            return _map(source: self, transform: transform)
+        }
+    }
+    ```
+
+    </details>
 
     `Observable` 作为基类遵循了 `ObservableType` 协议，从而拥有了 `subscribe` 函数  
     - 但是这个函数的具体实现应当交由子类处理，所以给了个默认实现，如果你子类没自己实现，就让你崩溃
@@ -158,39 +160,41 @@
     1. 具体实现了 `subscribe` 函数
     2. 提供了 `run` 虚方法
 
-    - 源码
+    <details><summary> Producer 源码 </summary>
 
-        ```swift
-        class Producer<Element> : Observable<Element> {
-            override init() {
-                super.init()
+    ```swift
+    class Producer<Element> : Observable<Element> {
+        override init() {
+            super.init()
+        }
+
+        override func subscribe<O : ObserverType>(_ observer: O) -> Disposable where O.E == Element {
+            if !CurrentThreadScheduler.isScheduleRequired {
+                // The returned disposable needs to release all references once it was disposed.
+                let disposer = SinkDisposer()
+                let sinkAndSubscription = self.run(observer, cancel: disposer)
+                disposer.setSinkAndSubscription(sink: sinkAndSubscription.sink, subscription: sinkAndSubscription.subscription)
+
+                return disposer
             }
-
-            override func subscribe<O : ObserverType>(_ observer: O) -> Disposable where O.E == Element {
-                if !CurrentThreadScheduler.isScheduleRequired {
-                    // The returned disposable needs to release all references once it was disposed.
+            else {
+                return CurrentThreadScheduler.instance.schedule(()) { _ in
                     let disposer = SinkDisposer()
                     let sinkAndSubscription = self.run(observer, cancel: disposer)
                     disposer.setSinkAndSubscription(sink: sinkAndSubscription.sink, subscription: sinkAndSubscription.subscription)
 
                     return disposer
                 }
-                else {
-                    return CurrentThreadScheduler.instance.schedule(()) { _ in
-                        let disposer = SinkDisposer()
-                        let sinkAndSubscription = self.run(observer, cancel: disposer)
-                        disposer.setSinkAndSubscription(sink: sinkAndSubscription.sink, subscription: sinkAndSubscription.subscription)
-
-                        return disposer
-                    }
-                }
-            }
-
-            func run<O : ObserverType>(_ observer: O, cancel: Cancelable) -> (sink: Disposable, subscription: Disposable) where O.E == Element {
-                rxAbstractMethod()
             }
         }
-        ```
+
+        func run<O : ObserverType>(_ observer: O, cancel: Cancelable) -> (sink: Disposable, subscription: Disposable) where O.E == Element {
+            rxAbstractMethod()
+        }
+    }
+    ```
+
+    </details>
 
     > 上学的时候学 `C#`，在 iOS 中不管是 `OC` 还是 `Swift`，感觉都有点轻概念的意思，在 `C#` 中有抽象方法和虚方法的概念  
     > 可以简单的了解一下区别: `虚方法有方法体，抽象方法没有方法体`  
@@ -253,6 +257,8 @@
 - 点击 `subscribe` 这个订阅函数， 会跳转到 `ObservableType+Extensions.swift` 文件  
   在探索系列创建时曾阅读过 `ObservableType` 协议的源码，里面声明了一个 `subscribe` 函数，但在最终订阅的时候，实际执行的是 `ObservableType` 的另一个 `extension` 函数， 这里支持四个阶段的回调闭包，分别是 `onNext`、`onError`、`onCompleted`、`onDisposed`
 
+    <details><summary> ObservableType+Extensions.swift 中 subscribe 函数具体实现源码 </summary>
+
     ```swift
     extension ObservableType {
         public func subscribe(onNext: ((E) -> Void)? = nil, 
@@ -305,6 +311,8 @@
         }
     }
     ```
+
+    </details>
 
   - 其中关键的部分 `AnonymousObserver`， 一个匿名观察者，继承自 `ObserverBase`
   
@@ -378,6 +386,8 @@
 
     - `ObserverType`
 
+        <details><summary> ObserverType 源码 </summary>
+
         ```swift
         /// Supports push-style iteration over an observable sequence.
         public protocol ObserverType {
@@ -412,7 +422,9 @@
             }
         }
         ```
-  
+
+        </details>
+
     通过源码得知，`ObserverBase` 基本上就一个 `onCore` 虚方法和一个 `_isStopped` 私有属性，其余是遵循协议而来
 
     对比序列的创建，思路一致，继承链还少了一层，在 `AnonymousObserver` 创建的时候还是定义了一个大的闭包 `(Event<Element>) -> Void`，被 `_eventHandler` 这个属性保存了起来
@@ -449,6 +461,8 @@
     ```
 
     - 这里引申出 `AnonymousObservableSink`，继承自 `Sink`
+
+        <details><summary> AnonymousObservableSink 源码 </summary>
 
         ```swift
         final private class AnonymousObservableSink<O: ObserverType>: Sink<O>, ObserverType {
@@ -490,6 +504,8 @@
             }
         }
         ```
+
+        </details>
 
     - 实例化 `AnonymousObservableSink` 的同时，内部保存了 `subscribe` 函数中创建的 `AnonymousObserver` 对象
     - 紧接着会调用 `AnonymousObservableSink` 的 `run` 函数，并将自己 `AnonymousObservable` 传递过去
