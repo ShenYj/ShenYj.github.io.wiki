@@ -9,7 +9,7 @@
     let ob = Observable<Any>.create { (observer) -> Disposable in
         // 3. 发送信号
         observer.onNext("a message")
-        // 3.1 发送完一条消息后就不需要它了，所以调用了 `onCompleted`，再次之后这个可观测序列将会被销毁
+        // 3.1 发送完一条消息后就不需要它了，所以调用了 `onCompleted`，在此之后这个可观测序列将会被销毁
         observer.onCompleted()
         return Disposables.create()
     }
