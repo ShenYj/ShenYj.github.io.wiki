@@ -37,3 +37,23 @@ self.class与super.class？
 
 - `[self class]`方法调用的本质是 发送消息，调用`class`的消息流程，拿到元类的类型，在这里是因为类已经加载到内存，所以在读取时是一个字符串类型，这个字符串类型是在`map_images`的`readClass`时已经加入表中
 - `[super class]`打印的结果与`[self class]`相同，原因是当前的`super`是一个关键字，在这里只调用`objc_msgSendSuper2`，其实他的消息接收者和`[self class]`是一模一样的
+
+> 在转成 `C++` 代码时显示的是 `objc_msgSendSuper` 函数，而实际运行时是 `objc_msgSendSuper2`, 首个参数的类型为 `objc_super2`，再传递消息时，会通过第二个参数(即当前类) 的`superclass`去查找方法
+
+```C++
+struct objc_super2 {
+    id receiver;
+    Class current_class;
+};
+```
+
+```assembly
+ENTRY _objc_msgSendSuper2
+UNWIND _objc_msgSendSuper2, NoFrame
+
+ldp	p0, p16, [x0]		// p0 = real receiver, p16 = class
+ldr	p16, [x16, #SUPERCLASS]	// p16 = class->superclass
+CacheLookup NORMAL, _objc_msgSendSuper2
+
+END_ENTRY _objc_msgSendSuper2
+```
