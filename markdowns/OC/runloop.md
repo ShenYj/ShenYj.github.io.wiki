@@ -177,3 +177,4 @@
 
     4. 取消 NSThread 的强引用: `self.thread = nil`，停止 `runloop` 后即便 `Thread` 还存在没有被销毁，也不再能继续执行任务，再次添加任务就会 crash，所以在停止 `RunLoop` 后及时将 thread 置为 nil， 向线程中添加任务前进行判断
     5. 为了保证 `RunLoop` 被正常的停止, 并且 `thread`和 self（比如当前控制器）正常的销毁，停止  `RunLoop` 函数在执行时 `performSelector:onThread:withObject:waitUntilDone:` 最后的参数一定要传 `YES`, 等待 `stop` 执行完毕再向下执行， 不要让 `self` 销毁过早产生 crash 的同时，在 run 的判断条件中一定要检查 `self != nil`
+    > 如果使用 `CFRunLoop` 来启动 `RunLoop` 会使控制逻辑更加的简单 `CFRunLoopRunInMode(kCFRunLoopDefaultMode, 1.0e10, false)` (最后一个参数 `fasel` 可以保证执行完一次任务后不退出 `RunLoop` ，这样就不需要 `注意点3` 中那层 `while循环`和`条件判断` )
