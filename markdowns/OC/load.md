@@ -22,8 +22,6 @@
 >  
 > 原理：是将分类中的方法加入到了之前对象方法列表数组的前面了，所有找方法的时候会先找到分类中的方法
 
-分类中的方法不会覆盖原类中的方法，只是把方法放在了原类方法之前，通过objc_msgSend方法调用方法都是找到第一个就调用的
-
 ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/load方法.png?raw=true)
 
 ## 源码
