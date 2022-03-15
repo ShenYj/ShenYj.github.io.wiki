@@ -204,6 +204,7 @@
   * [Swift 关键字: @_silgen_name](https://github.com/ShenYj/ShenYj.github.io/wiki/@_silgen_name)
   * [swiftmodule](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftmodule)
   * [Swift 5.6 新特性: Type placeholders](https://github.com/ShenYj/ShenYj.github.io/wiki/Type-placeholders)
+  * [Swift 5.6 新特性: #unavailable](https://github.com/ShenYj/ShenYj.github.io/wiki/unavailable)
 
   </details>
 
