@@ -113,6 +113,7 @@
   <!-- Object-C相关 -->
   <details><summary>Object-C</summary>
 
+  * [锁](https://github.com/ShenYj/ShenYj.github.io/wiki/lock)
   * [RunLoop](https://github.com/ShenYj/ShenYj.github.io/wiki/runloop)
   * [block](https://github.com/ShenYj/ShenYj.github.io/wiki/block)
   * [NS_REFINED_FOR_SWIFT](https://github.com/ShenYj/ShenYj.github.io/wiki/NS_REFINED_FOR_SWIFT)
