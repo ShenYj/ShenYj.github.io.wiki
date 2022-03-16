@@ -113,6 +113,7 @@
   <!-- Object-C相关 -->
   <details><summary>Object-C</summary>
 
+  * [autoreleasepool](https://github.com/ShenYj/ShenYj.github.io/wiki/autoreleasepool)
   * [忽略编译器(clang)警告](https://github.com/ShenYj/ShenYj.github.io/wiki/忽略编译器警告)
   * [定时器](https://github.com/ShenYj/ShenYj.github.io/wiki/timer)
   * [锁](https://github.com/ShenYj/ShenYj.github.io/wiki/lock)
