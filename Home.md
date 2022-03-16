@@ -7,6 +7,7 @@
   <details><summary>Common</summary>
 
   * [Tagged Pointer](https://github.com/ShenYj/ShenYj.github.io/wiki/Tagged_Pointer)
+  * [Reference Count](https://github.com/ShenYj/ShenYj.github.io/wiki/Reference-Count)
   * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
   * [iOS 启动时间测量](https://github.com/ShenYj/ShenYj.github.io/wiki/启动时间测量)
   * [DarkMode模式切换自动Log](https://github.com/ShenYj/ShenYj.github.io/wiki/TraitCollectionChange)
