@@ -21,8 +21,12 @@
         uint32_t _winthread;
         CFMutableSetRef _commonModes;
         CFMutableSetRef _commonModeItems;
-        CFRunLoopModeRef _currentMode;
-        CFMutableSetRef _modes;
+        
+        // 重点 ----->
+        CFRunLoopModeRef _currentMode;  // `struct __CFRunLoopMode *` 类型指针
+        CFMutableSetRef _modes;         // 一个 `Mode` 集合
+        // <----- 重点
+
         struct _block_item *_blocks_head;
         struct _block_item *_blocks_tail;
         CFAbsoluteTime _runTime;
@@ -38,10 +42,13 @@
         CFStringRef _name;
         Boolean _stopped;
         char _padding[3];
+
+        // 四种 `Mode` 集合
         CFMutableSetRef _sources0;
         CFMutableSetRef _sources1;
         CFMutableArrayRef _observers;
         CFMutableArrayRef _timers;
+
         CFMutableDictionaryRef _portToV1SourceMap;
         __CFPortSet _portSet;
         CFIndex _observerMask;
@@ -64,6 +71,8 @@
     };
     ```
 
+
+
 [runloop  源码下载地址](https://opensource.apple.com/tarballs/CF/)
 
 ## RunLoopMode
@@ -71,6 +80,7 @@
 - `CFRunLoopModeRef` 代表着 `RunLoop` 的运行模式
 - 一个 `RunLoop` 包含若干个 `Mode`，每个 `Mode` 又包含若干个 `_sources0`、`_sources1`、`_observer`、`_timer`
   - 不同组的 `_sources0`、`_sources1`、`_observer`、`_timer` 能分隔开来，互不影响
+  - 每一个  `_sources0`、`_sources1`、`_observer`、`_timer` 都是一个集合，可以添加多个 `source`
 - `RunLoop` 启动时只能选择其中一种 `Mode`，作为 `curentMode`
 - 如果要切换 `Mode` 只能退出当前 `Loop`，再重选择一个 `Mode` 进入 (切换 `Mode` 不会造成 App 退出)
 - 如果 `Mode` 里没有任何 `_sources0`、`_sources1`、`_observer`、`_timer`， `RunLoop` 会立马退出
