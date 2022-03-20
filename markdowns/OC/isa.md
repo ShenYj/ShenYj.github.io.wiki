@@ -110,7 +110,7 @@ union isa_t {
 没有弱引用的对象可以更快释放。
 - `deallocating`:标志对象是否正在释放内存
 - `has_sidetable_rc`:当对象引用技术大于 10 时，则需要借用该变量存储进位,引用计数器是否过大无法存储在isa中，若果是，这里就为1，引用计数就会被存储在一个叫SideTable的类的属性中
-- `extra_rc`:当表示该对象的引用计数值，实际上是引用计数值减 1， 例如，如果对象的引用计数为 10，那么 extra_rc 为 9。如果引用计数大于 10， 则需要使用到下面的 has_sidetable_rc
+- `extra_rc`:当表示该对象的引用计数值，实际上是引用计数值减 1， 例如，如果对象的引用计数为 10，那么 extra_rc 为 9。如果引用计数大于 10， 则需要使用到下面的 has_sidetable_rc (翻阅最新 `818.2` 源码发现此处查看计数值的处理做了调整，不存在了 `1+` ，参考笔记 [Reference Count](https://github.com/ShenYj/ShenYj.github.io/wiki/Reference-Count))
 
 > ![isa64情况](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/isa64情况.jpeg?raw=true)
 
