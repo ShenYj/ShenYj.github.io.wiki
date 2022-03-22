@@ -82,3 +82,4 @@ Mach Header 简介：
 通用二进制的“通用”不止针对可以直接运行的可执行程序，系统中的动态库dylib、静态库.a文件以及框架等都可以是通用二进制文件，对它们也可以同样使用lipo命令来进行管理。
 
 [符号与符号表](https://github.com/ShenYj/ShenYj.github.io/wiki/符号与符号表)
+[iOS Memory Deep Dive](https://mp.weixin.qq.com/s/WQ7rrTJm-cn3Cb6e_zZ4cA)
