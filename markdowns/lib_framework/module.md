@@ -18,6 +18,8 @@
 
 > 默认 `Frameowrk` 开发不会给自动创建 `.modulemap` 文件，再试在编译后会自动生成，我可以可以在编写 `framework` 的时候就直接自己创建，并在 `build setting - Module Map File` 中配置路径
 
+- [Using Modules - Clang 15.0.0](https://clang.llvm.org/docs/Modules.html#export-declaration)
+
 ## 探索
 
 ### 目录结构
