@@ -202,6 +202,7 @@
   * [Swift(5.3.2)源码编译](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-源码编译)
   * [SQLite.Swift类库演练](https://github.com/ShenYj/SQLite.Swift-Example)
   * [Swift 5.5 关键字: async/await](https://github.com/ShenYj/ShenYj.github.io/wiki/async-await)
+  * [Swift 5.5 新特性: Continuations](https://github.com/ShenYj/ShenYj.github.io/wiki/Continuations)
   * [Swift 方法调度](https://github.com/ShenYj/ShenYj.github.io/wiki/方法调度)
   * [Swift Mirror](https://github.com/ShenYj/ShenYj.github.io/wiki/Mirror)
   * [Swift 关键字: @_silgen_name](https://github.com/ShenYj/ShenYj.github.io/wiki/@_silgen_name)
