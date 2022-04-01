@@ -303,6 +303,7 @@
   * [内存存储细节](https://github.com/ShenYj/ShenYj.github.io/wiki/内存的存储细节)
   * [终端命令使用Tips](https://github.com/ShenYj/ShenYj.github.io/wiki/终端命令使用Tips)
   * [显示技术](https://github.com/ShenYj/ShenYj.github.io/wiki/DisplayTechnology)
+  * [离屏渲染](https://github.com/ShenYj/ShenYj.github.io/wiki/Off-Screen-Rendering)
 
 ## Social
 
