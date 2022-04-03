@@ -210,6 +210,7 @@
   * [swiftmodule](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftmodule)
   * [Swift 5.6 新特性: Type placeholders](https://github.com/ShenYj/ShenYj.github.io/wiki/Type-placeholders)
   * [Swift 5.6 新特性: #unavailable](https://github.com/ShenYj/ShenYj.github.io/wiki/unavailable)
+  * [Swift 5.6 新特性: CodingKeyRepresentable](https://github.com/ShenYj/ShenYj.github.io/wiki/CodingKeyRepresentable)
 
   </details>
 
@@ -252,6 +253,14 @@
 ## Go
 
   <details><summary> Go 基础 2022 TBD</summary>
+
+  </details>
+
+## Ruby
+
+  <details><summary> Ruby 基础 2022 TBD</summary>
+
+  * [puts](https://github.com/ShenYj/ShenYj.github.io/wiki/puts)
 
   </details>
 
