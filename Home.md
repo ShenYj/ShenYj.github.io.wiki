@@ -260,8 +260,6 @@
 
   <details><summary> Ruby 基础 2022 TBD</summary>
 
-  * [puts](https://github.com/ShenYj/ShenYj.github.io/wiki/puts)
-
   </details>
 
 ## React-Native 开发
