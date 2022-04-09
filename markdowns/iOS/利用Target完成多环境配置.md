@@ -19,6 +19,14 @@
 2. 在`Project`-`General`下, 为不同`Target`设置`App icons and Launch images`
 
     > ![选择icon](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Common/app-icon-source-setting.png?raw=true)
+    >
+    > `Include all app icon assets` 在 Xcode 的对应 buildSettings 的名字是 `ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS`，当 `Include all app icon assets` 要设置为 `YES` 时，Xcode 会忽视 `Alternate App Icon Sets` 设置的内容  
+    >
+    > `Alternate App Icon Sets` 对应的字段是 `ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES`。  
+    >
+    > App 主图标的字段 `Primary App Icon Set Name` 对应是 `ASSETCATALOG_COMPILER_APPICON_NAME`。
+    > 
+    > 1024x1024 的商店图片，作为主图标时可以用jpg。如果用 png 格式，则不能有透明区域，否则上传 ipa 包体时会报错，无法上报, 而备用的图标，则 不能使用 jpg, 所以，备用图标的 1024x1024 一定要用 PNG 格式
 
 - 配合自定义宏, 完成不同的环境配置
 
