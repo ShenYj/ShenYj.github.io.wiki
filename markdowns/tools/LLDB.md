@@ -1,6 +1,23 @@
 
 # LLDB 常用调试指令
 
+![.](https://blog.bombox.org/images/post/xcode-lldb-debug.png)
+
+- [简介](#简介)
+- [常用命令](#常用命令)
+  - [help](#help)
+  - [print](#print)
+  - [expression](#expression)
+  - [memory read](#memory-read)
+  - [thread](#thread)
+  - [frame](#frame)
+  - [breakpoint](#breakpoint)
+  - [watchpoint](#watchpoint)
+  - [image](#image)
+- [外链](#外链)
+
+## 简介
+
   [The LLDB Debugger](http://lldb.llvm.org)
 
   通过 `LLDB` 我们可以对 App 进行动态调试，`LLDB` 内置于 `Xcode`中，在真机运行后，会在手机上部署 `Debug Server`，通过 `LLDB -- debugserver` 建立通信。 新的 iPhone 在没有进行过真机调试前，手机上是不会存在 `debugserver`
@@ -13,7 +30,9 @@
   - iPhone 下路径  
   `Develop/usr/bin`
 
-## help
+## 常用命令
+
+### help
 
   任何命令行工具类的工具都需要这样一个帮助入口, 帮助我们快速熟悉一个新的指令, 使用格式如下:
 
@@ -21,9 +40,13 @@
   help expression
   ```
 
-  查看`expression`的使用介绍
+  ```bash
+  help breakpoint
+  ```
 
-## print
+  LLDB 包含很多工具，区别与我们使用的某些固定工具直接 `xxx -h/--help`
+
+### print
 
   可以使用`print`、`prin`、`pri`或者`p`, 但是不能使用`pr`, 因为`LLDB`不能消除和`process`的歧义
   p/po
@@ -104,9 +127,9 @@
   (char) $8 = 65
   ```
 
-## expression
+### expression
 
-  在运行时修改环境中的某个值, 这非常有用, 配合断点调试, 帮助我们`mock`一些场景
+  在运行时修改环境中的某个值, 这非常有用, 配合断点调试, 帮助我们 `mock` 一些场景
 
   e.g.
 
@@ -116,7 +139,13 @@
 
   通常简写为`e`, 我的习惯是`expr`
 
-## 更新UI
+  > 如果设置了选项，可以通过 `--` 连接表达式， `--` 作为分隔，如果没有选项 `--` 可以省略  
+  > - e.g. 比如常见的 `NSLog` 打印对象信息，等同于 `expression -O -- 对象`, 一般直接使用 `po 对象` 即可
+  > - e.g. `expression -- self.view.backgroundColor = [UIColor redColor]` 这里的 `--` 可以省略
+
+  除了完整的使用 `expression` 命令，还可以用 `call`、`print`、`p` 替代，效果是一样的
+
+#### 更新UI
 
   通过执行以下命令, 可以在控制台快速查看视图层级
 
@@ -134,7 +163,7 @@
 
   补充: 只有程序在继续运行之后才会看到界面的变化. 因为改变的内容必须被发送到渲染服务中,然后显示才会被更新. 渲染服务实际上是一个另外的进程(被称作`backboardd`).这就是说即使我们正在调试的内容所在的进程被打断了, `backboardd`也是继续运行着的. 因此我们在断点情况下通过`LLDB`执行上面的命令,实现了UI的更新操作.
   
-## memory read
+### memory read
 
   查看当前对象的内存情况, 简写`x`
 
@@ -253,15 +282,152 @@
 > iOS为小端存储模式, 数据的高字节存储在高地址中，数据的低字节存储在低地址  
 > 对比`x`与`x/4xg`结果,`x/4xg`是按照正常的书写格式输出, 低位在右, 高位在左, 阅读和使用更加方便
 
-## thread
+### thread
 
-- `hread backtrace`
+- `thread backtrace`
 
   查看线程和堆栈框架描述的信息
 
   也可以使用`bt`查看线程信息
 
+  在结果中可以看到很多 `frame`， 代表一帧，一般一帧就代表一个函数调用
+
 - `thread backtrace all`可以使用`bt all`
+
+- `thread return`
+
+  让函数直接返回某个值，不会执行断点后面的代码
+
+- `thread continue、 continue、 c`
+
+  程序继续运行
+
+- `thread step-over、next、n`
+
+  单步运行，把子函数当做整体一步执行
+
+- `thread step-in、step、s`
+
+  单步运行，遇到子函数会进入子函数
+
+- `thread step-out、finish`
+
+  直接执行完当前函数的所有代码，返回到上一个函数
+
+- `thread step-inst-over、nexti、ni`
+
+  汇编指令，执行一句汇编指令
+
+- `thread step-inst、stepi、si`
+
+  汇编指令
+
+- `si、ni` 和 `s、n` 类似
+  - `s、n` 是源码级别
+  - `si、ni` 是汇编指令级别
+
+### frame
+
+- `frame variable`
+
+  打印当前栈帧的变量, 不指定变量就是打印全部
+
+### breakpoint
+
+  代码断点
+
+- `breakpoint set`
+
+  设置断点
+
+  - `breakpoint set -a` + 函数地址
+  - `breakpoint set -n` + 函数名
+  
+  e.g.
+
+  - `breakpoint set -n test`
+  - `breakpoint set -n touchedBegan:withEvent:`
+  - `breakpoint set -n "-[ViewController touchesBegan:withEvent:]"`
+
+- `breakpoint list`
+
+  列出所有的断点（每个断点都有自己的编号）
+
+- `breakpoint disable` + 断点编号
+
+  禁用断点
+
+- `breakpoint enable` + 断点编号
+
+  启用断点
+
+- `breakpoint delete` + 断点编号
+
+  删除断点
+
+- `breakpoint command add` + 断点编号
+
+  给断点预先设置需要执行的命令，到触发断点时，就会按顺序执行
+
+- `breakpoint command list` + 断点编号
+
+  查看某个断点设置的命令
+
+- `breakpoint command delete` + 断点编号
+
+  删除某个断点设置的命令
+
+### watchpoint
+
+  内存断点，在内存数据发生改变的时候触发
+
+- `watchpoint set variable` + 变量
+
+  e.g. `watchpoint set variable self->_age`
+
+  这里需要注意是直接设置的成员变量，而不是 `self.age`，当值改变时就会断到属性声明处
+
+- `watchpoint set expression` + 地址
+
+  e.g. `watchpoint set expression &(self->_age)`
+
+除此之外，与 `breakpoint` 一样，下面的指令具有相似的功能
+
+- `watchpoint list`
+- `watchpoint disable` + 断点编号
+- `watchpoint enable` + 断点编号
+- `watchpoint delete` + 断点编号
+- `watchpoint command add` + 断点编号
+- `watchpoint command list` + 断点编号
+- `watchpoint command delete` + 断点编号
+
+### image
+
+- `image lookup`
+
+  模块查找
+
+  - `image lookup -t` + 类型
+
+    查找某个类型的信息
+
+    e.g. `image lookup -t NSInteger`， 就会显示占用大小，所在头文件等信息
+
+  - `image lookup -a` + 地址
+
+    根据内存地址查找在模块中的位置，可以在崩溃时用来快速定位
+
+  - `image lookup -n` + 符号或者函数名
+
+    查找某个符号或者函数的位置
+  
+- `image list`
+
+  列出所加载的模块信息
+
+  - `image list -o -f`  
+
+    打印出模块的偏移地址、全路径
 
 ## 外链
 
