@@ -3,6 +3,16 @@
 
   [The LLDB Debugger](http://lldb.llvm.org)
 
+  通过 `LLDB` 我们可以对 App 进行动态调试，`LLDB` 内置于 `Xcode`中，在真机运行后，会在手机上部署 `Debug Server`，通过 `LLDB -- debugserver` 建立通信。 新的 iPhone 在没有进行过真机调试前，手机上是不会存在 `debugserver`
+
+- `debugserver` 路径
+
+  - Mac Xcode 下存在路径 
+  `/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.2/DeveloperDiskImage.dmg/usr/bin/debugserver`
+
+  - iPhone 下路径  
+  `Develop/usr/bin`
+
 ## help
 
   任何命令行工具类的工具都需要这样一个帮助入口, 帮助我们快速熟悉一个新的指令, 使用格式如下:
