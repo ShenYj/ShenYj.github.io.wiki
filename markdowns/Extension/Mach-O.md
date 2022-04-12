@@ -71,6 +71,110 @@
 
 > 除了通过 `otool` 在终端内查看外，还可以借助 `MachOView` 工具查看
 
+> 还可以使用 `size -l -m -x` 来查看 `Mach-O` 的内存分布
+
+  ```zsh
+  Segment __PAGEZERO: 0x100000000 (zero fill)  (vmaddr 0x0 fileoff 0)
+  Segment __TEXT: 0x48000 (vmaddr 0x100000000 fileoff 0)
+      Section __text: 0x38670 (addr 0x100004c60 offset 19552)
+      Section __stubs: 0x7fe (addr 0x10003d2d0 offset 250576)
+      Section __swift5_typeref: 0x1217 (addr 0x10003dace offset 252622)
+      Section __cstring: 0x272a (addr 0x10003ecf0 offset 257264)
+      Section __const: 0x2480 (addr 0x100041420 offset 267296)
+      Section __swift5_reflstr: 0x57a (addr 0x1000438a0 offset 276640)
+      Section __swift5_fieldmd: 0x798 (addr 0x100043e1c offset 278044)
+      Section __swift5_types: 0x114 (addr 0x1000445b4 offset 279988)
+      Section __objc_methname: 0x1e07 (addr 0x1000446c8 offset 280264)
+      Section __swift5_capture: 0x580 (addr 0x1000464d0 offset 287952)
+      Section __swift5_proto: 0x124 (addr 0x100046a50 offset 289360)
+      Section __swift5_assocty: 0x1d0 (addr 0x100046b74 offset 289652)
+      Section __swift5_builtin: 0x1cc (addr 0x100046d44 offset 290116)
+      Section __swift5_protos: 0x20 (addr 0x100046f10 offset 290576)
+      Section __swift5_entry: 0x4 (addr 0x100046f30 offset 290608)
+      Section __entitlements: 0x114 (addr 0x100046f34 offset 290612)
+      Section __unwind_info: 0xd08 (addr 0x100047048 offset 290888)
+      Section __eh_frame: 0x2b0 (addr 0x100047d50 offset 294224)
+      total 0x4338c
+  Segment __DATA_CONST: 0x4000 (vmaddr 0x100048000 fileoff 294912)
+      Section __got: 0x1120 (addr 0x100048000 offset 294912)
+      Section __const: 0x1610 (addr 0x100049120 offset 299296)
+      Section __objc_classlist: 0xb0 (addr 0x10004a730 offset 304944)
+      Section __objc_catlist: 0x28 (addr 0x10004a7e0 offset 305120)
+      Section __objc_protolist: 0x50 (addr 0x10004a808 offset 305160)
+      Section __objc_imageinfo: 0x8 (addr 0x10004a858 offset 305240)
+      total 0x2860
+  Segment __DATA: 0x8000 (vmaddr 0x10004c000 fileoff 311296)
+      Section __objc_const: 0x1670 (addr 0x10004c000 offset 311296)
+      Section __objc_selrefs: 0x5a0 (addr 0x10004d670 offset 317040)
+      Section __objc_protorefs: 0x50 (addr 0x10004dc10 offset 318480)
+      Section __objc_classrefs: 0x148 (addr 0x10004dc60 offset 318560)
+      Section __objc_data: 0x2610 (addr 0x10004dda8 offset 318888)
+      Section __data: 0xd30 (addr 0x1000503b8 offset 328632)
+      Section __bss: 0x19c0 (addr 0x1000510f0 zerofill)
+      Section __common: 0x1c0 (addr 0x100052ab0 zerofill)
+      total 0x6c68
+  Segment __LINKEDIT: 0xa0000 (vmaddr 0x100054000 fileoff 344064)
+  total 0x1000f4000
+  ```
+
+  上面的是一个 Swift 为主的项目，也包含少量 OC 代码
+
+  ```zsh
+  Segment __PAGEZERO: 0x100000000 (zero fill)  (vmaddr 0x0 fileoff 0)
+  Segment __TEXT: 0x4d0000 (vmaddr 0x100000000 fileoff 0)
+      Section __text: 0x440430 (addr 0x1000036d0 offset 14032)
+      Section __stubs: 0x984 (addr 0x100443b00 offset 4471552)
+      Section __stub_helper: 0xfd8 (addr 0x100444484 offset 4473988)
+      Section __gcc_except_tab: 0x78fc (addr 0x10044545c offset 4478044)
+      Section __objc_methname: 0x43dd2 (addr 0x10044cd58 offset 4509016)
+      Section __cstring: 0x2100b (addr 0x100490b30 offset 4786992)
+      Section __ustring: 0xa870 (addr 0x1004b1b3c offset 4922172)
+      Section __objc_classname: 0x452c (addr 0x1004bc3ac offset 4965292)
+      Section __objc_methtype: 0x827c (addr 0x1004c08d8 offset 4983000)
+      Section __const: 0x1350 (addr 0x1004c8b60 offset 5016416)
+      Section __entitlements: 0x1b7 (addr 0x1004c9eb0 offset 5021360)
+      Section __unwind_info: 0x39fc (addr 0x1004ca068 offset 5021800)
+      Section __eh_frame: 0x2598 (addr 0x1004cda68 offset 5036648)
+      total 0x4cc918
+  Segment __DATA: 0x190000 (vmaddr 0x1004d0000 fileoff 5046272)
+      Section __nl_symbol_ptr: 0x8 (addr 0x1004d0000 offset 5046272)
+      Section __got: 0x478 (addr 0x1004d0008 offset 5046280)
+      Section __la_symbol_ptr: 0xcb0 (addr 0x1004d0480 offset 5047424)
+      Section __mod_init_func: 0x18 (addr 0x1004d1130 offset 5050672)
+      Section __const: 0x7808 (addr 0x1004d1150 offset 5050704)
+      Section __cfstring: 0x242a0 (addr 0x1004d8958 offset 5081432)
+      Section __objc_classlist: 0x1440 (addr 0x1004fcbf8 offset 5229560)
+      Section __objc_nlclslist: 0x18 (addr 0x1004fe038 offset 5234744)
+      Section __objc_catlist: 0xb0 (addr 0x1004fe050 offset 5234768)
+      Section __objc_nlcatlist: 0x18 (addr 0x1004fe100 offset 5234944)
+      Section __objc_protolist: 0x500 (addr 0x1004fe118 offset 5234968)
+      Section __objc_imageinfo: 0x8 (addr 0x1004fe618 offset 5236248)
+      Section __objc_const: 0xbad68 (addr 0x1004fe620 offset 5236256)
+      Section __objc_selrefs: 0xd228 (addr 0x1005b9388 offset 6001544)
+      Section __objc_protorefs: 0x18 (addr 0x1005c65b0 offset 6055344)
+      Section __objc_classrefs: 0x1750 (addr 0x1005c65c8 offset 6055368)
+      Section __objc_superrefs: 0xe30 (addr 0x1005c7d18 offset 6061336)
+      Section __objc_ivar: 0x5ce8 (addr 0x1005c8b48 offset 6064968)
+      Section __objc_data: 0x11278 (addr 0x1005ce830 offset 6088752)
+      Section __llvm_prf_cnts: 0x1b258 (addr 0x1005e0000 offset 6160384)
+      Section __llvm_prf_data: 0x458d0 (addr 0x1005fc000 offset 6275072)
+      Section __llvm_prf_names: 0x15407 (addr 0x1006418d0 offset 6559952)
+      Section __data: 0x4530 (addr 0x100656ce0 offset 6647008)
+      Section __llvm_prf_vnds: 0x0 (addr 0x10065b210 offset 6664720)
+      Section __bss: 0x2c38 (addr 0x10065b210 zerofill)
+      Section __common: 0x88 (addr 0x10065de48 zerofill)
+      total 0x18cbbf
+  Segment __LLVM_COV: 0x90000 (vmaddr 0x100660000 fileoff 6668288)
+      Section __llvm_covfun: 0x7f327 (addr 0x100660000 offset 6668288)
+      Section __llvm_covmap: 0xe0e4 (addr 0x1006df328 offset 7189288)
+      total 0x8d40b
+  Segment __LINKEDIT: 0x39c000 (vmaddr 0x1006f0000 fileoff 7258112)
+  total 0x100a8c000
+  ```
+
+  这是一个纯 OC 的项目
+
+
 - [Mac OS X ABI Mach-O File Format Reference](https://web.archive.org/web/20090901205800/http://developer.apple.com/mac/library/documentation/DeveloperTools/Conceptual/MachORuntime/Reference/reference.html)
 - [非官方总结](https://github.com/ShenYj/osx-abi-macho-file-format-reference/blob/master/README.md)
 
