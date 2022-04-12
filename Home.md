@@ -6,6 +6,7 @@
   <!-- Common -->
   <details><summary>Common</summary>
 
+  * [ASLR](https://github.com/ShenYj/ShenYj.github.io/wiki/ASLR)
   * [Tagged Pointer](https://github.com/ShenYj/ShenYj.github.io/wiki/Tagged_Pointer)
   * [Reference Count](https://github.com/ShenYj/ShenYj.github.io/wiki/Reference-Count)
   * [iOS 10.0+ 远程推送](https://github.com/ShenYj/ShenYj.github.io/wiki/iOS-10-remote-notification)
@@ -129,7 +130,6 @@
   * [class、objc_getClass和object_getclass方法区别](https://github.com/ShenYj/ShenYj.github.io/wiki/class-objc_getClass-object_getclass)
   * [isKindOfClass和isMemberOfClass](https://github.com/ShenYj/ShenYj.github.io/wiki/isKindOfClass和isMemberOfClass)
   * [应用程序的加载](https://github.com/ShenYj/ShenYj.github.io/wiki/应用程序的加载)
-  * [ASLR](https://github.com/ShenYj/ShenYj.github.io/wiki/ASLR)
   * [non-lazy classes & lazy classes](https://github.com/ShenYj/ShenYj.github.io/wiki/non-lazy_classes)
   * [load方法](https://github.com/ShenYj/ShenYj.github.io/wiki/load)
   * [initialize方法](https://github.com/ShenYj/ShenYj.github.io/wiki/initialize)
