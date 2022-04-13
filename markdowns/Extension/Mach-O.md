@@ -248,3 +248,4 @@ Mach Header 简介：
 
 [符号与符号表](https://github.com/ShenYj/ShenYj.github.io/wiki/符号与符号表)
 [iOS Memory Deep Dive](https://mp.weixin.qq.com/s/WQ7rrTJm-cn3Cb6e_zZ4cA)
+[Mach-O Programming Topics](https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/MachOTopics/0-Introduction/introduction.html#//apple_ref/doc/uid/TP40001827-SW1)
