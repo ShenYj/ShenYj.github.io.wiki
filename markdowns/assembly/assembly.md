@@ -39,5 +39,6 @@ iOS 汇编主要分为
 - 指令
   - [mov](https://github.com/ShenYj/ShenYj.github.io/wiki/mov)
   - [add](https://github.com/ShenYj/ShenYj.github.io/wiki/add)
+  - [sub](https://github.com/ShenYj/ShenYj.github.io/wiki/sub)
 - 堆栈
 - 中断
