@@ -12,7 +12,7 @@
 
 - e.g.
 
-    ```assemably
+    ```assembly
     mov x0, #0x8            // 将立即数 0x8 传送到寄存器 x0
     MOV R1，R0              // 将寄存器R0的值传送到寄存器R1
     MOV PC，R14             // 将寄存器R14的值传送到 PC，常用于子程序返回

@@ -8,7 +8,7 @@
 
 - e.g.
 
-    ```assemably
+    ```assembly
     ADD     R0，R1，R2              ； R0 = R1 + R2
     ADD     R0，R1，#256            ； R0 = R1 + 256
     ADD     R0，R2，R3，LSL#1       ； R0 = R2 + (R3 << 1)

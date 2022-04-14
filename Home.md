@@ -250,9 +250,11 @@
 
   <details><summary> iOS Assembly(ARM64) </summary>
 
+  * [简介](https://github.com/ShenYj/ShenYj.github.io/wiki/assembly)
   * [寄存器](https://github.com/ShenYj/ShenYj.github.io/wiki/register)
   * 指令
     * [mov](https://github.com/ShenYj/ShenYj.github.io/wiki/mov)
+    * [add](https://github.com/ShenYj/ShenYj.github.io/wiki/add)
   * 堆栈
   * 中断
 
