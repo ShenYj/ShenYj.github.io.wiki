@@ -11,26 +11,33 @@ iOS 汇编主要分为
 
 - 文件后缀 `.s`结尾
 
+- 注释
+
+    在汇编中正常情况下以 分号(`;`) 标识注释，但是默认 Xcode下没有注释的颜色区分，`Xcode` 中也可以使用 `//` 的形式来进行注释
+
 - 基本语法规则
 
     ```assembly
-    .text           // 存在于代码段
+    .text           ; 存在于代码段
     
     // 否则默认对外不可见, 报错: Undefined symbols for architecture arm64: "_test"
-    .global _test   // 全局符号
+    .global _test   ; 全局符号
 
-    _test:          // 函数名
+    _test:          ; 函数名
         mov x0, #0x8
-    ret             // 函数返回
+    ret             ; 函数返回
     ```
 
     示例中的 `#0x8` 是一个立即数，推荐以 `#` 开头并以 `十六进制` 表达
     > 通常把在 立即寻址方式 指令中给出的数称为立即数
+
+    - 汇编中不区分大小写
 
 ## 学习汇编的主要部分
 
 - [寄存器](https://github.com/ShenYj/ShenYj.github.io/wiki/register)
 - 指令
   - [mov](https://github.com/ShenYj/ShenYj.github.io/wiki/mov)
+  - [add](https://github.com/ShenYj/ShenYj.github.io/wiki/add)
 - 堆栈
 - 中断
