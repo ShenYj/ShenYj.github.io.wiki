@@ -17,21 +17,56 @@ iOS 汇编主要分为
 
 - 基本语法规则
 
-    ```assembly
-    .text           ; 存在于代码段
-    
-    // 否则默认对外不可见, 报错: Undefined symbols for architecture arm64: "_test"
-    .global _test   ; 全局符号
+  - 无参函数
 
-    _test:          ; 函数名
-        mov x0, #0x8
-    ret             ; 函数返回
-    ```
+    - .h
+
+        ```assembly
+        void test(void);
+        ```
+
+    - .m
+
+        ```assembly
+        .text           ; 存在于代码段
+        
+        // 否则默认对外不可见, 报错: Undefined symbols for architecture arm64: "_test"
+        .global _test   ; 全局符号
+
+        _test:          ; 函数名
+            mov x0, #0x8
+        ret             ; 函数返回
+        ```
 
     示例中的 `#0x8` 是一个立即数，推荐以 `#` 开头并以 `十六进制` 表达
     > 通常把在 立即寻址方式 指令中给出的数称为立即数
 
     - 汇编中不区分大小写
+
+  - 有参函数
+
+    - .h
+
+        ```assembly
+        void add(int a, int b);
+        ```
+
+    - .m
+
+        ```assembly
+        .text
+        .global _test, _add
+
+
+        _test:
+            mov x0, #0x8
+        ret
+
+        _add:
+            // 将 x1 与 x0 参数相加,存放在 x0中
+            add x0, x0, x1  
+        ret
+        ```
 
 ## 学习汇编的主要部分
 
