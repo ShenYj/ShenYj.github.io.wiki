@@ -253,6 +253,7 @@
 
   * [简介](https://github.com/ShenYj/ShenYj.github.io/wiki/assembly)
   * [寄存器](https://github.com/ShenYj/ShenYj.github.io/wiki/register)
+  * [处理器的寻址方式](https://github.com/ShenYj/ShenYj.github.io/wiki/处理器的寻址方式)
   * 指令
     * [cpsr&指令的条件域](https://github.com/ShenYj/ShenYj.github.io/wiki/指令的条件域)
     * [ret](https://github.com/ShenYj/ShenYj.github.io/wiki/ret)
