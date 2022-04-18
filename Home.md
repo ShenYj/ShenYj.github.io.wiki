@@ -257,6 +257,7 @@
     * [mov](https://github.com/ShenYj/ShenYj.github.io/wiki/mov)
     * [add](https://github.com/ShenYj/ShenYj.github.io/wiki/add)
     * [sub](https://github.com/ShenYj/ShenYj.github.io/wiki/sub)
+    * [cmp](https://github.com/ShenYj/ShenYj.github.io/wiki/cmp)
   * 堆栈
   * 中断
 
