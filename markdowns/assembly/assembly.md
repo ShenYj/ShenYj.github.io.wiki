@@ -87,5 +87,6 @@ iOS 汇编主要分为
   - [add](https://github.com/ShenYj/ShenYj.github.io/wiki/add)
   - [sub](https://github.com/ShenYj/ShenYj.github.io/wiki/sub)
   - [cmp](https://github.com/ShenYj/ShenYj.github.io/wiki/cmp)
+  - [内存操作指令](https://github.com/ShenYj/ShenYj.github.io/wiki/内存操作指令)
 - 堆栈
 - 中断
