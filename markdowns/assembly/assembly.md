@@ -1,11 +1,19 @@
 # assembly
 
+- [简介](#简介)
+- [基础语法](#基础语法)
+- [学习汇编的主要部分](#学习汇编的主要部分)
+
+## 简介
+
 iOS 汇编主要分为
 
 - 真机(arm64) -> arm64汇编
 - 模拟器(x86) -> AT&T汇编
   
 都属于 GNU 汇编
+
+这里学习的目的并非是来编写汇编代码，而是为了更好的学习底层、调试问题，读懂汇编代码
 
 ## 基础语法
 
@@ -72,8 +80,11 @@ iOS 汇编主要分为
 
 - [寄存器](https://github.com/ShenYj/ShenYj.github.io/wiki/register)
 - 指令
+  - [cpsr&指令的条件域](https://github.com/ShenYj/ShenYj.github.io/wiki/指令的条件域)
+  - [ret](https://github.com/ShenYj/ShenYj.github.io/wiki/ret)
   - [mov](https://github.com/ShenYj/ShenYj.github.io/wiki/mov)
   - [add](https://github.com/ShenYj/ShenYj.github.io/wiki/add)
   - [sub](https://github.com/ShenYj/ShenYj.github.io/wiki/sub)
+  - [cmp](https://github.com/ShenYj/ShenYj.github.io/wiki/cmp)
 - 堆栈
 - 中断

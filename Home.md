@@ -254,6 +254,8 @@
   * [简介](https://github.com/ShenYj/ShenYj.github.io/wiki/assembly)
   * [寄存器](https://github.com/ShenYj/ShenYj.github.io/wiki/register)
   * 指令
+    * [cpsr&指令的条件域](https://github.com/ShenYj/ShenYj.github.io/wiki/指令的条件域)
+    * [ret](https://github.com/ShenYj/ShenYj.github.io/wiki/ret)
     * [mov](https://github.com/ShenYj/ShenYj.github.io/wiki/mov)
     * [add](https://github.com/ShenYj/ShenYj.github.io/wiki/add)
     * [sub](https://github.com/ShenYj/ShenYj.github.io/wiki/sub)
