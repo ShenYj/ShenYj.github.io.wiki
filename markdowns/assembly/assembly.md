@@ -80,10 +80,13 @@ iOS 汇编主要分为
 ## 学习汇编的主要部分
 
 - [寄存器](https://github.com/ShenYj/ShenYj.github.io/wiki/register)
+  - [pc、lr](https://github.com/ShenYj/ShenYj.github.io/wiki/pc_lr)
 - [处理器的寻址方式](https://github.com/ShenYj/ShenYj.github.io/wiki/处理器的寻址方式)
 - 指令
   - [cpsr&指令的条件域](https://github.com/ShenYj/ShenYj.github.io/wiki/指令的条件域)
   - [ret](https://github.com/ShenYj/ShenYj.github.io/wiki/ret)
+  - [b](https://github.com/ShenYj/ShenYj.github.io/wiki/b)
+  - [bl](https://github.com/ShenYj/ShenYj.github.io/wiki/bl)
   - [mov](https://github.com/ShenYj/ShenYj.github.io/wiki/mov)
   - [add](https://github.com/ShenYj/ShenYj.github.io/wiki/add)
   - [sub](https://github.com/ShenYj/ShenYj.github.io/wiki/sub)
