@@ -266,6 +266,7 @@
       * [ldr、ldur](https://github.com/ShenYj/ShenYj.github.io/wiki/ldr)
       * [ldp](https://github.com/ShenYj/ShenYj.github.io/wiki/ldp)
       * [str、stur](https://github.com/ShenYj/ShenYj.github.io/wiki/str)
+      * [stp](https://github.com/ShenYj/ShenYj.github.io/wiki/stp)
   * 堆栈
   * 中断
 
