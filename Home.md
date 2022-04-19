@@ -265,6 +265,7 @@
     * [内存操作指令](https://github.com/ShenYj/ShenYj.github.io/wiki/内存操作指令)
       * [ldr、ldur](https://github.com/ShenYj/ShenYj.github.io/wiki/ldr)
       * [ldp](https://github.com/ShenYj/ShenYj.github.io/wiki/ldp)
+      * [str、stur](https://github.com/ShenYj/ShenYj.github.io/wiki/str)
   * 堆栈
   * 中断
 
