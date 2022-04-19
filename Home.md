@@ -263,7 +263,8 @@
     * [sub](https://github.com/ShenYj/ShenYj.github.io/wiki/sub)
     * [cmp](https://github.com/ShenYj/ShenYj.github.io/wiki/cmp)
     * [内存操作指令](https://github.com/ShenYj/ShenYj.github.io/wiki/内存操作指令)
-      * [ldr](https://github.com/ShenYj/ShenYj.github.io/wiki/ldr)
+      * [ldr、ldur](https://github.com/ShenYj/ShenYj.github.io/wiki/ldr)
+      * [ldp](https://github.com/ShenYj/ShenYj.github.io/wiki/ldp)
   * 堆栈
   * 中断
 

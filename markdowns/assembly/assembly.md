@@ -3,6 +3,7 @@
 - [简介](#简介)
 - [基础语法](#基础语法)
 - [学习汇编的主要部分](#学习汇编的主要部分)
+- [参考资料](#参考资料)
 
 ## 简介
 
@@ -88,6 +89,12 @@ iOS 汇编主要分为
   - [sub](https://github.com/ShenYj/ShenYj.github.io/wiki/sub)
   - [cmp](https://github.com/ShenYj/ShenYj.github.io/wiki/cmp)
   - [内存操作指令](https://github.com/ShenYj/ShenYj.github.io/wiki/内存操作指令)
-    - [ldr](https://github.com/ShenYj/ShenYj.github.io/wiki/ldr)
+    - [ldr、ldur](https://github.com/ShenYj/ShenYj.github.io/wiki/ldr)
+    - [ldp](https://github.com/ShenYj/ShenYj.github.io/wiki/ldp)
 - 堆栈
 - 中断
+
+## 参考资料
+
+- [ARM A64 General Instructions](https://developer.arm.com/documentation/dui0801/k/A64-General-Instructions?lang=en)
+- [GNU Assembler](https://ftp.gnu.org/old-gnu/Manuals/gas-2.9.1/html_chapter/as_7.html)
