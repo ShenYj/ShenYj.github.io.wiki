@@ -220,6 +220,7 @@
 
   <details><summary>Swift RxSwift</summary>
   
+  * [函数响应式编程](https://github.com/ShenYj/ShenYj.github.io/wiki/frp)
   * [RxSwift及衍生库的选择](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift及衍生库的选择)
   * [RxSwift学习阶段性总结：2021.12.15](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift)
   * [uc-获取验证码](https://github.com/ShenYj/ShenYj.github.io/wiki/获取短信倒计时)
