@@ -60,7 +60,18 @@ FRP 最早起源于微软，后被 RAC 团队借鉴并 基于 Object-C 开发了
 
 > 在 RxSwift 交流群中有大佬表示 RAC 的操作符、方法命名更贴切，在 RxSwift 6.0 也进行了大量的命名调整
 
-TODO: 笔记: 序列和信号
+不同点：
+
+- Hot、Code Signal实现API不同：RAC设计了两个api分别对应hot、code signal，RxSwift仅有一个
+- 错误处理，RAC相对容易一些
+- UI Bindings，RAC有不少历史包袱，RxSwift则更容易使用
+- Rx系列支持更多语言和平台
+
+在接触 RAC 与 RxSwift 最明显的区别就是， RAC强调信号，还会细分为热信号、冷信号，而 RxSwift 强调可观测序列，其实也有冷热之分.
+
+RAC 对冷信号和热信号的区别是很看重的，而 RxSwift 则不需要考虑是冷信号还是热信号(只能说没RAC那么重要，掌握每种序列的特征还是有必要的)
+
+- 笔记: [序列和信号](https://github.com/ShenYj/ShenYj.github.io/wiki/observable_signal)
 
 ### Combine vs RxSwift
 
@@ -76,6 +87,8 @@ TODO: 笔记: 序列和信号
 这是一篇 RxSwift 作者对 Combine 和 RAC 的对比说明
 [RxSwift: Comparison with other libraries](https://github.com/ReactiveX/RxSwift/blob/main/Documentation/ComparisonWithOtherLibraries.md)
 
+[FRP对比——ReactiveCocoa、RxSwift、Bacon以及背后的Functional](https://dreampiggy.com/2016/11/17/FRP简介—ReactiveCocoa、RxSwift、Bacon以及背后的Functional/)
+
 ## ReactiveX
 
 微软给的定义是，Rx 是一个函数库，让开发者可以利用可观察序列和LINQ风格查询操作符来编写异步和基于事件的程序，使用Rx，开发者可以用Observables表示异步数据流，用LINQ操作符查询异步数据流， 用Schedulers参数化异步数据流的并发处理，Rx可以这样定义：Rx = Observables + LINQ + Schedulers。
@@ -83,4 +96,3 @@ TODO: 笔记: 序列和信号
 ReactiveX.io给的定义是，Rx是一个使用可观察数据流进行异步编程的编程接口，ReactiveX结合了观察者模式、迭代器模式和函数式编程的精华。
 
 ReactiveX 不仅仅是一个编程接口，它是一种编程思想的突破，它影响了许多其它的程序库和框架以及编程语言
-
