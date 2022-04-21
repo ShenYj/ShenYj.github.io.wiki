@@ -1,5 +1,8 @@
 # Swift下的单元测试
 
+- 参考资料
+  - [How to test asynchronous functions using expectation()](https://www.hackingwithswift.com/example-code/testing/how-to-test-asynchronous-functions-using-expectation)
+
 主要是由于苹果官方框架的测试方法及断言不明确，可读性不好，难以分辨，交接项目需要花费的时间很多，所以建议采用三方测试框架
 
 方案一: `Quick + Nimble`  
