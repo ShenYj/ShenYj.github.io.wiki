@@ -8,7 +8,7 @@
 - class
 
     ```c++
-    /// 类方法返回的就是在自己
+    /// 类方法返回的就是自己
     + (Class)class {
         return self;
     }
