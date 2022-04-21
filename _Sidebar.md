@@ -289,9 +289,9 @@
 
   </details>
 
-* React-Native 开发
+* React-Native 
 
-  <details><summary>蓝牙</summary>
+  <details><summary> React-Native </summary>
 
   * [React-Native学习日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native学习日记)
   * [React-Native采坑日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native采坑日记)
