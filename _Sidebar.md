@@ -291,8 +291,12 @@
 
 * React-Native 开发
 
+  <details><summary>蓝牙</summary>
+
   * [React-Native学习日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native学习日记)
   * [React-Native采坑日记](https://github.com/ShenYj/ShenYj.github.io/wiki/React-Native采坑日记)
+  
+  </details>
 
 * 工具篇
   * [包管理器整理](https://github.com/ShenYj/ShenYj.github.io/wiki/包管理器)
