@@ -94,6 +94,7 @@
   - [Testing Your RxSwift Code](https://www.raywenderlich.com/7408-testing-your-rxswift-code) RxSwift作者的文章
   - [RxSwift 的单元测试](https://rayy.top/2020-11-15-rxswift-unittest/) RxSwift 提供有两个互补的单元测试工具: RxTest 和 RxBlocking, 这篇文章主要是介绍这两个工具
   - [架构整洁之道](https://www.jdon.com/artichect/the-clean-architecture.html)
+  - [iOS设计模式详解](https://www.jianshu.com/p/e5c69c7b8c00)
   
 - 系统性资料
 
