@@ -100,7 +100,7 @@
 
   - 逻辑教育Cooci讲师的一套文章[RxSwift](https://www.jianshu.com/p/5533c99bfa8e)
   - RxSwift仓库下链接的翻译的中文文档 [RxSwift: ReactiveX for Swift](https://beeth0ven.github.io/RxSwift-Chinese-Documentation/)
-  - 中文资料 [RxSwift](http://rxswift.tbd.ink/RxSwiftStudy/Operator/Scheduler.html)
+  - 中文资料 [RxSwift](http://rxswift.tbd.ink)
 
 - 书
 
@@ -112,7 +112,7 @@
 
 最后，如果你是一名 RxSwift 新手，强烈建议你看一下我的 [RxSwift及衍生库的选择](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift及衍生库的选择) 这篇笔记，或许能在前期为你节省一些时间
 
-在开发时打开这两份资料 (上面系统性资料中有提到): [资料 1](https://beeth0ven.github.io/RxSwift-Chinese-Documentation/)、[资料 2](http://rxswift.tbd.ink) ，作为字典进行查阅，通过不断的练习、使用，将会熟练运用
+在开发时打开这两份资料 (上面系统性资料中有提到): [RxSwift: ReactiveX for Swift](https://beeth0ven.github.io/RxSwift-Chinese-Documentation/)、[RxSwift的一些操作符的示例](http://rxswift.tbd.ink) ，作为字典进行查阅，通过不断的练习、使用，将会熟练运用
 
 作为新手，`SwiftHub` 对于你来说可能并不友好，有些重，不妨先学习 [CleanArchitectureRxSwift
 ](https://github.com/sergdort/CleanArchitectureRxSwift) 这个项目（通过 RxSwift 实现 Clean Architecture MVVM架构的一个 demo），如果你觉得还是有一定难度，那么也可以看看我的这个示例（以具体场景为例的一次简单实战演练）[模拟短信倒计时的交互场景](https://github.com/ShenYj/Countdown-background-recovery)
