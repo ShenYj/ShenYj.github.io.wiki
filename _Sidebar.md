@@ -22,6 +22,7 @@
   * [Xcode断点的导入导出](https://github.com/ShenYj/ShenYj.github.io/wiki/Xcode断点的导入导出)
   * [终端lldb环境运行可执行文件](https://github.com/ShenYj/ShenYj.github.io/wiki/lldb运行可执行文件)
   * [越狱开发工具集](https://github.com/ShenYj/ShenYj.github.io/wiki/越狱开发工具集)
+  * [Log](https://github.com/ShenYj/ShenYj.github.io/wiki/Log)
 
   </details>
 
