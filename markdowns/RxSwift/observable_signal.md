@@ -54,3 +54,5 @@ RxSwift 的核心是 Observable，不仅限于 Observable，还包含 RxSwift �
 RAC 对冷信号和热信号的区别是很看重的，而 RxSwift 则不需要考虑是冷信号还是热信号(只能说没RAC那么重要，掌握每种序列的特征还是有必要的)
 
 Observable 也是有冷热之分的: [Hot and Cold Observables](https://github.com/ReactiveX/RxSwift/blob/main/Documentation/HotAndColdObservables.md)，是冷还是热，是通过publish和connect操作得到的
+
+[Hot Observable和Cold Observable](https://medium.com/@DianQK/hot-observable和cold-observable-c3ba8d07867b)
