@@ -148,6 +148,7 @@
   <!-- Swift相关 -->
   <details><summary>Swift</summary>
 
+  * [precondition](https://github.com/ShenYj/ShenYj.github.io/wiki/precondition)
   * [权限控制](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-权限)
   * [Array常用Api](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-Array常用-Api)
   * [String初始化、定义](https://github.com/ShenYj/ShenYj.github.io/wiki/Swift-String初始化、定义)
