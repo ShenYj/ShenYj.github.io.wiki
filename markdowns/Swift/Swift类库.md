@@ -164,14 +164,18 @@
 
   * 弹层视图
     * [SwiftMessages](https://github.com/SwiftKickMobile/SwiftMessages) 样式丰富, 功能全面的弹层控件
+    * [Sheeeeeeeeet](https://github.com/danielsaidi/Sheeeeeeeeet) Sheeeeeeeeet is a Swift library for creating menus, custom action sheets, context menus etc，新发现的一个不错的库， 正在考虑替换用 SwiftMessages封装的 Alert/Panel样式类的弹层
     * [NotificationBanner](https://github.com/Daltron/NotificationBanner) The easiest way to display highly customizable in app notification banners in iOS
     * [FloatingPanel](https://github.com/scenee/FloatingPanel) 类似于高德地图那样的拖拽悬挂弹层
+    * [Aiolos](https://github.com/IdeasOnCanvas/Aiolos) A floating panel for your iOS Apps
+    * [Panels](https://github.com/antoniocasero/Panels) 看着还不错的一个库，但是 2年多没更新了
+    * [PanelKit](https://github.com/louisdh/panelkit) 不错的一个库，已经归档停更了
     * [Pulley](https://github.com/52inc/Pulley) 底部抽屉库 类似于高德地图式的底层悬挂弹层
     * [SwiftEntryKit](https://github.com/huri000/SwiftEntryKit) 提供了多种丰富样式的弹层
     * [BulletinBoard](https://github.com/alexaubry/BulletinBoard) 很不错的卡片样式弹层 [官方文档](https://alexaubry.github.io/BulletinBoard/getting-started.html)
     * [SCLAlertView-Swift](https://github.com/vikmeup/SCLAlertView-Swift)
     * [AMPopTip](https://github.com/andreamazz/AMPopTip) 文字提示
-    * [XLActionController](https://github.com/xmartlabs/XLActionController)
+    * [XLActionController](https://github.com/xmartlabs/XLActionController) Fully customizable and extensible action sheet controller written in Swift
     * [PMAlertController](https://github.com/pmusolino/PMAlertController)
     * [PopupDialog](https://github.com/Orderella/PopupDialog)
     * [Whisper](https://github.com/hyperoslo/Whisper) 使用简单、功能实用的消息及应用通知组件
@@ -180,6 +184,7 @@
     * [CFNotify](https://github.com/JT501/CFNotify)
     * [PopupDialog](https://github.com/orderella/PopupDialog)
     * [Sheet](https://github.com/ParkGwangBeom/Sheet)
+    * [YALSideMenu](https://github.com/Yalantis/Side-Menu.iOS) 有点类似于抽屉的侧边菜单，还有个不错的动画效果
 
 * 性能分析
 
