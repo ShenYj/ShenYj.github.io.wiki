@@ -196,6 +196,7 @@
   * [Quick](https://github.com/Quick/Quick)
   * [MockFive](https://github.com/carabina/MockFive)
   * [SwiftMock](https://github.com/mflint/SwiftMock) a mocking framework for Swift, 已经支持到了5.2, 仍在维护中的
+  * [MockingKit](https://github.com/danielsaidi/MockingKit) ockingKit is a Swift-based mocking library that makes it easy to mock protocol implementations for unit tests and not yet implemented functionality. It lets you register function results, invoke and inspect method calls etc
   * [Dobby](https://github.com/trivago/Dobby) mocking and stubbing
 
 * Rx & MVVM
