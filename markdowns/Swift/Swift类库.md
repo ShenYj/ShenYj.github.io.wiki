@@ -66,6 +66,20 @@
     * [DateToolsSwift](https://github.com/MatthewYork/DateTools) 日期格式化处理
     * [Timepiece](https://github.com/naoty/Timepiece) 日期格式化处理
 
+  * 多媒体
+    * 音频
+      * [StreamingKit](https://github.com/tumtumtum/StreamingKit) 适用于 OSX 和 iOS（iPhone、iPad）的快速且可扩展的无间隙 AudioPlayer/AudioStreamer， 3年没更新了
+      * [HaishinKit](https://github.com/shogo4405/HaishinKit.swift) 通过 RTMP、HLS for iOS、macOS、tvOS 的相机和麦克风流媒体库。
+      * [Accelerator Core iOS](https://github.com/opentok/accelerator-core-ios) OpenTok iOS SDK 的语法糖与音频/视频通信，包括屏幕共享
+      * [Airstream](https://github.com/qasim/Airstream) 使用 AirPlay 在 Apple 设备之间流式传输音频的框架。 6年没更新了， 来学习还是不错的
+      * [Jukebox](https://github.com/teodorpatras/Jukebox) 一个支持本地和远程音频文件的播放器， 6年没更新了
+      * [DeckTransition](https://github.com/HarshilShah/DeckTransition) A library to recreate the iOS 10 Apple Music now playing transition
+      * [AudioKit](https://github.com/audiokit/AudioKit) 适用于 iOS、macOS 和 tvOS 的 Swift 音频合成、处理和分析平台
+      * [AudioPlayer](https://github.com/tbaranes/AudioPlayerSwift) 一个用于在 iOS、macOS 和 tvOS 应用程序中播放音频的简单类 还在维护中，目前star较少， 提供的功能也很少
+    * 视频类
+      * [BMPlayer](https://github.com/BrikerMan/BMPlayer) 一款基于AVPlayer的iOS视频播放器，支持横竖屏。支持调整音量、亮度和滑动搜索，支持字幕。
+      * [MobilePlayer](https://github.com/sahin/mobileplayer-ios)
+
 * UI类库
 
   * [RAMAnimatedTabBarController](https://github.com/Ramotion/animated-tab-bar) 支持动画的TabBarController
