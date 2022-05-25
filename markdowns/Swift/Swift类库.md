@@ -144,6 +144,7 @@
       * [HGCircularSlider](https://github.com/HamzaGhazouani/HGCircularSlider)
       * [MultiProgressView](https://github.com/mac-gallagher/MultiProgressView) An animatable view that depicts multiple progresses over time. Modeled after UIProgressView
       * [DockProgress](https://github.com/sindresorhus/DockProgress) `macOS`
+      * [FlexibleSteppedProgressBar](https://github.com/amratab/FlexibleSteppedProgressBar) Flexible Stepped Progress Bar for IOS
 
     * 相簿
       * [ImagePicker](https://github.com/hyperoslo/ImagePicker) 拍照+图片选择 `4.6k`
