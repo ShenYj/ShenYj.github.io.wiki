@@ -138,6 +138,9 @@
     * [Floaty](https://github.com/kciter/Floaty) Floating Action Button for iOS
     * [ImageSlideshow](https://github.com/zvonicek/ImageSlideshow) `1.5k` 图片预览轮播
     * [Swift Markdown](https://github.com/ShenYj/swift-markdown)
+    * [Tags](https://github.com/pikachu987/Tags) 🙌 Quick, Simple Tag Library 👍
+    * [TagListView](https://github.com/ElaWorkshop/TagListView) Simple and highly customizable iOS tag list view, in Swift.
+    * [AlignedCollectionViewFlowLayout](https://github.com/mischa-hildebrand/AlignedCollectionViewFlowLayout)
 
     * 进度条
       * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
