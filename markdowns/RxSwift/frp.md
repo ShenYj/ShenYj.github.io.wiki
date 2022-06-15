@@ -32,8 +32,6 @@ iOS目前的响应式编程方案
 后来从 3.0 开始支持了 Swift (可以通过 bridge 在 Objective-C 下使用)，接着就完全停止了在 Objective-C 上的维护  
 到了 5.0 更是将 RAC 拆分为四个库：ReactiveCocoa、ReactiveSwift、ReactiveObjC、ReactiveObjCBridge，用于区分 Objective-C 和 Swift 开发。
 
-之前我总结过一篇 ReactiveCocoa 入门 的文章，里面简单介绍了下 ReactiveCocoa 的组织框架，这里就不详细介绍了。
-
 ### RxSwift
 
 `RxSwift` 项目晚于 ReactiveCocoa。  
