@@ -26,7 +26,7 @@ iOS目前的响应式编程方案
 - RxSwift
 - Combine
 
-### ReactieCocoa
+### ReactiveCocoa
 
 `ReactiveCocoa` 是一个比较早的开源项目，从 Objective-C 时期开始  
 后来从 3.0 开始支持了 Swift (可以通过 bridge 在 Objective-C 下使用)，接着就完全停止了在 Objective-C 上的维护  
