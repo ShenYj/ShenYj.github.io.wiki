@@ -255,6 +255,7 @@
   * [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) log工具
   * [RainbowSwift](https://github.com/onevcat/Rainbow) log工具
   * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) 应用内购
+  * [FileKit](https://github.com/nvzqz/FileKit) Swift 中简单而富有表现力的文件管理
   * [XCGLogger](https://github.com/DaveWoodCom/XCGLogger) log输出 推荐
   * [ScheduledNotificationsViewController](https://github.com/nicephoton/ScheduledNotificationsViewController) 本地通知调试工具
   * [Log](https://github.com/delba/Log) log输出
