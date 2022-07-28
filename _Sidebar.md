@@ -216,6 +216,7 @@
   * [Swift 5.6 新特性: #unavailable](https://github.com/ShenYj/ShenYj.github.io/wiki/unavailable)
   * [Swift 5.6 新特性: CodingKeyRepresentable](https://github.com/ShenYj/ShenYj.github.io/wiki/CodingKeyRepresentable)
   * [Swift 5.6 新特性: existential any](https://github.com/ShenYj/ShenYj.github.io/wiki/any)
+  * [Swift 5.7 新特性: if-let/guard 语法简化](https://github.com/ShenYj/ShenYj.github.io/wiki/if-let)
 
   </details>
 
