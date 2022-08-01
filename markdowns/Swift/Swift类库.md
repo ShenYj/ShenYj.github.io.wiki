@@ -272,4 +272,7 @@
   * [AcknowList](https://github.com/vtourraine/AcknowList)
   * [Highlightr](https://github.com/raspu/Highlightr) iOS & OSX Syntax Highlighter.
   * [Rainbow](https://github.com/onevcat/Rainbow) Delightful console output for Swift developers.
+  * [Zip](https://github.com/marmelroy/Zip) Swift framework for zipping and unzipping files.
+  * [ZIPFoundation](https://github.com/weichsel/ZIPFoundation) Effortless ZIP Handling in Swift
+  * [ZipArchive](https://github.com/ZipArchive/ZipArchive) SSZipArchive
   
