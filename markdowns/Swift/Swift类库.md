@@ -248,6 +248,7 @@
     * [SwiftHub](https://github.com/khoren93/SwiftHub) RxSwift+MVVM的开源项目
 
 * Other
+  * [FontBlaster](https://github.com/ArtSabintsev/FontBlaster) Programmatically load custom fonts into your iOS, macOS and tvOS app.
   * [DoraemonKit](https://github.com/didi/DoraemonKit) 滴滴的开源工具集，最好用的如 Mock 接口数据
   * [Swift-DocC](https://github.com/apple/swift-docc)
   * [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) log工具 star 12k+
