@@ -18,7 +18,6 @@
     * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) IAP
     * [BluetoothKit](https://github.com/rhummelmose/BluetoothKit) 蓝牙
     * [SwiftOCR](https://github.com/NMAC427/SwiftOCR) 图像识别
-    * [StreamingKit](https://github.com/tumtumtum/StreamingKit) 播放网络音频 (OC库)
     * [SnapKit](https://github.com/SnapKit/SnapKit) 自动布局框架
     * [Cartography](https://github.com/robb/Cartography) 自动布局DSL
     * [TextAttributes](https://github.com/delba/TextAttributes) 封装NSAttributedString的框架，让attributed strings处理更加简单，而且是链式结构，看起来更加直观
@@ -68,7 +67,7 @@
 
   * 多媒体
     * 音频
-      * [StreamingKit](https://github.com/tumtumtum/StreamingKit) 适用于 OSX 和 iOS（iPhone、iPad）的快速且可扩展的无间隙 AudioPlayer/AudioStreamer， 3年没更新了
+      * [StreamingKit](https://github.com/tumtumtum/StreamingKit) 适用于 OSX 和 iOS（iPhone、iPad）的快速且可扩展的无间隙 AudioPlayer/AudioStreamer， 3年没更新了 (OC库)
       * [HaishinKit](https://github.com/shogo4405/HaishinKit.swift) 通过 RTMP、HLS for iOS、macOS、tvOS 的相机和麦克风流媒体库。
       * [Accelerator Core iOS](https://github.com/opentok/accelerator-core-ios) OpenTok iOS SDK 的语法糖与音频/视频通信，包括屏幕共享
       * [Airstream](https://github.com/qasim/Airstream) 使用 AirPlay 在 Apple 设备之间流式传输音频的框架。 6年没更新了， 来学习还是不错的
