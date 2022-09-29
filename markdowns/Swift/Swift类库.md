@@ -33,6 +33,7 @@
     * [SheetyColors](https://github.com/chrs1885/SheetyColors) An action sheet styled color picker for iOS
     * [CameraManager](https://github.com/imaginary-cloud/CameraManager) 摄像头, 拍照
     * [Localize-Swift](https://github.com/marmelroy/Localize-Swift) 本地化
+    * [SwiftyGif](https://github.com/kirualex/SwiftyGif) High performance & easy to use Gif engine
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
