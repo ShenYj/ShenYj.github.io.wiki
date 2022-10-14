@@ -121,6 +121,7 @@
     * [SkyFloatingLabelTextField](https://github.com/Skyscanner/SkyFloatingLabelTextField) 类似于OC的JVFloatLabeledTextField，编辑就会出现浮动的提示label
     * [InputBarAccessoryView](https://github.com/nathantannar4/InputBarAccessoryView)
     * [LTMorphingLabel](https://github.com/lexrus/LTMorphingLabel) 拥有很多种特性的label，文字动画效果
+    * [GlitchLabel](https://github.com/kciter/GlitchLabel)
     * [ActiveLabel.swift](https://github.com/optonaut/ActiveLabel.swift) 支持Hashtags、Mentions、Links响应事件处理
     * [Atributika](https://github.com/psharanda/Atributika) Convert text with HTML tags, links, hashtags, mentions into NSAttributedString. Make them clickable with UILabel drop-in replacement.
     * [BetterSegmentedControl](https://github.com/gmarm/BetterSegmentedControl) 分段控件
