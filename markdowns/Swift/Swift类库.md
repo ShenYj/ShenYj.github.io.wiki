@@ -142,6 +142,7 @@
     * [Tags](https://github.com/pikachu987/Tags) 🙌 Quick, Simple Tag Library 👍
     * [TagListView](https://github.com/ElaWorkshop/TagListView) Simple and highly customizable iOS tag list view, in Swift.
     * [AlignedCollectionViewFlowLayout](https://github.com/mischa-hildebrand/AlignedCollectionViewFlowLayout)
+    * [IBPCollectionViewCompositionalLayout](https://github.com/kishikawakatsumi/IBPCollectionViewCompositionalLayout)
 
     * 进度条
       * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
