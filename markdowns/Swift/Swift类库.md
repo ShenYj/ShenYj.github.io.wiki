@@ -143,6 +143,7 @@
     * [TagListView](https://github.com/ElaWorkshop/TagListView) Simple and highly customizable iOS tag list view, in Swift.
     * [AlignedCollectionViewFlowLayout](https://github.com/mischa-hildebrand/AlignedCollectionViewFlowLayout)
     * [IBPCollectionViewCompositionalLayout](https://github.com/kishikawakatsumi/IBPCollectionViewCompositionalLayout)
+    * [MarqueeLabel](https://github.com/cbpowell/MarqueeLabel) A drop-in replacement for UILabel, which automatically adds a scrolling marquee effect when the label's text does not fit inside the specified frame
 
     * 进度条
       * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
