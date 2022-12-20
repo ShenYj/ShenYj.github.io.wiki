@@ -242,6 +242,7 @@
   * [SwiftUI 牛刀小试](https://github.com/ShenYj/ShenYj.github.io/wiki/SwiftUI-牛刀小试)
   * [SwiftUI 动画](https://github.com/ShenYj/ShenYj.github.io/wiki/SwiftUI动画)
   * [SwiftUI 修改预览样式](https://github.com/ShenYj/ShenYj.github.io/wiki/SwiftUI修改预览样式)
+  * [SwiftUI 自定义AlignmentGuides](https://github.com/ShenYj/ShenYj.github.io/wiki/SwiftUI自定义AlignmentGuides)
 
   </details>
 
