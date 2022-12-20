@@ -97,7 +97,6 @@
   * [MessageKit](https://github.com/MessageKit/MessageKit) A community-driven replacement for JSQMessagesViewController
   * [Charts](https://github.com/danielgindi/Charts)
   * [CollectionViewPagingLayout](https://github.com/amirdew/CollectionViewPagingLayout) 一个相当优秀的CollectionView layout库
-  * [InputBarAccessoryView](https://github.com/nathantannar4/InputBarAccessoryView) 输入框控件，而且还对 Rx 作了 subspec
 
   * 分页视图
     * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
@@ -119,7 +118,7 @@
     * [TextFieldEffects](https://github.com/raulriera/TextFieldEffects) 具有非常多、非常nice的输入框视图
     * [AttributedTextView](https://github.com/evermeer/AttributedTextView)
     * [SkyFloatingLabelTextField](https://github.com/Skyscanner/SkyFloatingLabelTextField) 类似于OC的JVFloatLabeledTextField，编辑就会出现浮动的提示label
-    * [InputBarAccessoryView](https://github.com/nathantannar4/InputBarAccessoryView)
+    * [InputBarAccessoryView](https://github.com/nathantannar4/InputBarAccessoryView) 输入框控件，而且还对 Rx 作了 subspec
     * [LTMorphingLabel](https://github.com/lexrus/LTMorphingLabel) 拥有很多种特性的label，文字动画效果
     * [GlitchLabel](https://github.com/kciter/GlitchLabel)
     * [ActiveLabel.swift](https://github.com/optonaut/ActiveLabel.swift) 支持Hashtags、Mentions、Links响应事件处理
