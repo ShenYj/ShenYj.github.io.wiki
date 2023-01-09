@@ -97,6 +97,7 @@
   * [MessageKit](https://github.com/MessageKit/MessageKit) A community-driven replacement for JSQMessagesViewController
   * [Charts](https://github.com/danielgindi/Charts)
   * [CollectionViewPagingLayout](https://github.com/amirdew/CollectionViewPagingLayout) 一个相当优秀的CollectionView layout库
+  * [HorizonCalendar](https://github.com/airbnb/HorizonCalendar) 高性能的 iOS 日历 UI 组件
 
   * 分页视图
     * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
