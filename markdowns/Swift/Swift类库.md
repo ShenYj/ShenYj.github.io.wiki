@@ -43,6 +43,7 @@
     * [SwiftyUserDefaults](https://github.com/sunshinejr/SwiftyUserDefaults) 对NSUserDefaults的封装
     * [Track](https://github.com/maquannene/Track)
     * [AwesomeCache](https://github.com/aschuch/AwesomeCache) Delightful on-disk cache (written in Swift)
+    * [Cache](https://github.com/hyperoslo/Cache)
 
   * 网络
     * [Alamofire](https://github.com/Alamofire/Alamofire)
