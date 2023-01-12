@@ -45,7 +45,7 @@
   <!-- 音视频 -->
   <details><summary>音视频</summary>
 
-  * [AVAudioSession](https://github.com/ShenYj/ShenYj.github.io/wiki/Media/Session)
+  * [AVAudioSession](https://github.com/ShenYj/ShenYj.github.io/wiki/Session)
 
   </details>
 
