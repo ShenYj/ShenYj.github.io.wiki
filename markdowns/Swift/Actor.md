@@ -85,7 +85,7 @@ Swift includes classes, which provide a mechanism for declaring mutable state th
 
 截至目前 `Swift 5.6` 版本
 
-- `actor` 还不支持继承(早期版本层支持，但衡量成本高于可用性后移除了)
+- `actor` 还不支持继承(早期版本曾支持，但衡量成本高于可用性后移除了)
 - 与 `class` 一样属于引用类型
 - 所有的 `actor` 隐式的遵循了 `Actor` 的协议，其他的类型不能使用这个协议
 
