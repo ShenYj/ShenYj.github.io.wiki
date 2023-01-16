@@ -64,6 +64,7 @@
 
 - [RxSwift + MVVM: how to feed ViewModels](https://medium.com/blablacar/rxswift-mvvm-66827b8b3f10)
 - [ViewModel in RxSwift world](https://medium.com/@SergDort/viewmodel-in-rxswift-world-13d39faa2cf5#.qse37r6jw)
+- [Mastering MVVM on iOS](https://medium.com/@mecid/mastering-mvvm-on-ios-f875d2b99816) - [中文转译](https://isandboy.github.io/2018/01/15/rx-mvvm/)
 
 ## RxSwift版本变化
 
