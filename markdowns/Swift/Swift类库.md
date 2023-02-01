@@ -99,6 +99,7 @@
   * [Charts](https://github.com/danielgindi/Charts)
   * [CollectionViewPagingLayout](https://github.com/amirdew/CollectionViewPagingLayout) 一个相当优秀的CollectionView layout库
   * [HorizonCalendar](https://github.com/airbnb/HorizonCalendar) 高性能的 iOS 日历 UI 组件
+  * [ImageViewer](https://github.com/michaelhenry/ImageViewer.swift) An easy to use Image Viewer that is inspired by Facebook
 
   * 分页视图
     * [JXSegmentedView](https://github.com/pujiaxin33/JXSegmentedView) 分段菜单, 样式丰富, 实现简单
@@ -256,6 +257,7 @@
   * [lottie-ios](https://github.com/airbnb/lottie-ios) lottie动画
   * [FontBlaster](https://github.com/ArtSabintsev/FontBlaster) Programmatically load custom fonts into your iOS, macOS and tvOS app.
   * [DoraemonKit](https://github.com/didi/DoraemonKit) 滴滴的开源工具集，最好用的如 Mock 接口数据
+  * [CocoaDebug](https://github.com/CocoaDebug/CocoaDebug) iOS Debugging Tool
   * [Swift-DocC](https://github.com/apple/swift-docc)
   * [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) log工具 star 12k+
   * [Then](https://github.com/devxoul/Then) initializers 语法糖
