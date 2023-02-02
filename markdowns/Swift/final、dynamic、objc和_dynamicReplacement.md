@@ -58,3 +58,5 @@
     ```
 
     [参考链接](https://github.com/apple/swift/blob/main/test/attr/dynamicReplacement.swift)
+
+    [Swift Native method swizzling](https://www.guardsquare.com/blog/swift-native-method-swizzling)
