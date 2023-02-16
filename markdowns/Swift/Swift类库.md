@@ -287,6 +287,8 @@
   * [Swinject](https://github.com/Swinject/Swinject)
   * [PythonKit](https://github.com/pvieito/PythonKit) 在 Swift 下调用 Python 的库， 据说是从 TensorFlow 迁移出来的，利用 Swift 里 @dynamicCallable和 @dynamicMemberLookup实现动态调用。
   * [IOSSecuritySuite](https://github.com/securing/IOSSecuritySuite)
+  * [Swift-JWT](https://github.com/Kitura/Swift-JWT)
+  * [JSONWebToken.swift](https://github.com/kylef/JSONWebToken.swift) 很久没更新了
 
 * SwiftUI 库
 
