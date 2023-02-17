@@ -151,3 +151,9 @@
 ## `Dobby`、`MockFive`、`SwiftMock`
 
 TBD...
+
+## 补充
+
+一些提高编写代码的技巧
+
+- [依赖注入和依赖注入容器](https://juejin.cn/post/7193220280993447992)
