@@ -289,6 +289,7 @@
   * [IOSSecuritySuite](https://github.com/securing/IOSSecuritySuite)
   * [Swift-JWT](https://github.com/Kitura/Swift-JWT)
   * [JSONWebToken.swift](https://github.com/kylef/JSONWebToken.swift) 很久没更新了
+  * [CocoaMQTT](https://github.com/emqx/CocoaMQTT)
 
 * SwiftUI 库
 
