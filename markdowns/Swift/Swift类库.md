@@ -285,6 +285,8 @@
   * [ZIPFoundation](https://github.com/weichsel/ZIPFoundation) Effortless ZIP Handling in Swift
   * [ZipArchive](https://github.com/ZipArchive/ZipArchive) SSZipArchive
   * [Swinject](https://github.com/Swinject/Swinject)
+  * [Cleanse](https://github.com/square/Cleanse)
+  * [Needle](https://github.com/uber/needle)
   * [PythonKit](https://github.com/pvieito/PythonKit) 在 Swift 下调用 Python 的库， 据说是从 TensorFlow 迁移出来的，利用 Swift 里 @dynamicCallable和 @dynamicMemberLookup实现动态调用。
   * [IOSSecuritySuite](https://github.com/securing/IOSSecuritySuite)
   * [Swift-JWT](https://github.com/Kitura/Swift-JWT)
