@@ -164,6 +164,7 @@
       * [PhotoBrowser](https://github.com/JiongXing/PhotoBrowser) `1.1k`
 
   * 动画
+    * [Hero](https://github.com/HeroTransitions/Hero)
     * [AMScrollingNavbar](https://github.com/andreamazz/AMScrollingNavbar)
     * [Spring](https://github.com/MengTo/Spring) Spring 动画
     * [ACHNBrowserUI](https://github.com/Dimillian/ACHNBrowserUI) 动画类
