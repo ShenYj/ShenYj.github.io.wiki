@@ -21,6 +21,7 @@
     * [SnapKit](https://github.com/SnapKit/SnapKit) 自动布局框架
     * [Cartography](https://github.com/robb/Cartography) 自动布局DSL
     * [TextAttributes](https://github.com/delba/TextAttributes) 封装NSAttributedString的框架，让attributed strings处理更加简单，而且是链式结构，看起来更加直观
+    * [BonMot](https://github.com/Rightpoint/BonMot)
     * [SwiftTheme](https://github.com/wxxsw/SwiftTheme) 换肤
     * [MonkeyKing](https://github.com/nixzhu/MonkeyKing) 社会化分享框架，支持分享text、url、image、audio、file到WeChat、QQ、Alipay、Weibo
     * [Nuke](https://github.com/kean/Nuke) 图片加载类库
