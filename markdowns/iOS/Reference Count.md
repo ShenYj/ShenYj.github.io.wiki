@@ -11,7 +11,7 @@ iOS 中 `Object-C` 与 `Swift` 都是引用计数的方式来管理内存，在�
 ### Object-C
 
 1. `Object-C` 经过优化后的 `isa`，首先会直接存储在 `isa` 的 `extra_rc` 这块 `19` 个二进制位空间中 （存储的值为 `引用计数-1`）
-2. 由于存储控件有限，就有可能会超出，因此在 `isa` 中额外有一个标记位 `has_sidetable_rc`
+2. 由于存储空间有限，就有可能会超出，因此在 `isa` 中额外有一个标记位 `has_sidetable_rc`
 3. 当 `has_sidetable_rc` 为 `1`，时，引用计数就会被存储在一个叫 `SideTable` 的类的属性中
 
     ```c++
@@ -155,7 +155,7 @@ objc_object::sidetable_getExtraRC_nolock()
 
 1. 判断是 `TaggedPointer` 的直接返回
    > 这里也是为什么某些情况下我们打印 `NSString` 类型的引用计数为 `-1` 的原因，因为 `TaggedPointer` 指针足够存储当时的字符串，并不会进行引用计数管理
-2. 取出 `isa.btis` 64位数据，判断是否是优化后指针类型，如果是优化后的指针，取出 `extra_rc`
+2. 取出 `isa.bits` 64位数据，判断是否是优化后指针类型，如果是优化后的指针，取出 `extra_rc`
   2.1 如果 `has_sidetable_rc` 标记为为 `1`，说明有通过 `SideTable` 额外存储，再取一下 `SideTable` 的值，加上 `extra_rc` 中的值，就是最终的引用计数值
   2.2 如果 `has_sidetable_rc` 标记为为 `0`，就直接返回 `extra_rc` 里面的计数值就可以了
 3. 如果是非优化后的指针（早期版本），是通过 `sidetable_retainCount` 函数直接返回计数值
