@@ -316,7 +316,7 @@ objc_object::sidetable_getExtraRC_nolock()
 
     最终来到 `ALWAYS_INLINE bool objc_object::rootRelease(bool performDealloc, objc_object::RRVariant variant)` 函数
 
-    - `rootRelease` 818.2 源码, 代码比较长，有多出变化
+    - `rootRelease` 818.2 源码, 代码比较长，有多处变化
 
         <details><summary> rootRelease (818.2源码) </summary>
 
