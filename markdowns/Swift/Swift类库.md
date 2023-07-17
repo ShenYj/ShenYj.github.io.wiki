@@ -41,6 +41,7 @@
     * [SugarRecord](https://github.com/modo-studio/SugarRecord) 基于CoreData与REALM的好用封装
     * [KeychainSwift](https://github.com/evgenyneu/keychain-swift) Keychain
     * [KeychainAccess](https://github.com/kishikawakatsumi/KeychainAccess) Keychain
+    * [Valet](https://github.com/square/Valet) Keychain
     * [SwiftyUserDefaults](https://github.com/sunshinejr/SwiftyUserDefaults) 对NSUserDefaults的封装
     * [Track](https://github.com/maquannene/Track)
     * [AwesomeCache](https://github.com/aschuch/AwesomeCache) Delightful on-disk cache (written in Swift)
