@@ -290,13 +290,15 @@
 
   </details>
 
-<!-- * C++
+* C++
 
-  <details><summary> C++ 基础 2022 TBD </summary>
-
+  <details><summary> C++ 基础 </summary>
+  
+  * [cout、cin](https://github.com/ShenYj/ShenYj.github.io/wiki/cout-cin)
+  
   </details>
 
-* Go
+<!--  * Go
 
   <details><summary> Go 基础 2022 TBD </summary>
 
