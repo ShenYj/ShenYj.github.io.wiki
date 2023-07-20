@@ -295,6 +295,7 @@
   <details><summary> C++ 基础 </summary>
 
   * [cout、cin](https://github.com/ShenYj/ShenYj.github.io/wiki/cout-cin)
+  * [函数重载](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp-overload)
   
   </details>
 
