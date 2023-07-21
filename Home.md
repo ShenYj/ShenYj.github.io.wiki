@@ -296,6 +296,7 @@
 
   * [cout、cin](https://github.com/ShenYj/ShenYj.github.io/wiki/cout-cin)
   * [函数重载](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp-overload)
+  * [默认参数](https://github.com/ShenYj/ShenYj.github.io/wiki/default-parameters)
   
   </details>
 
