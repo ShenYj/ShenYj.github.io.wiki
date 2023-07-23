@@ -298,6 +298,7 @@
   * [函数重载](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp-overload)
   * [默认参数](https://github.com/ShenYj/ShenYj.github.io/wiki/default-parameters)
   * [extern "C"](https://github.com/ShenYj/ShenYj.github.io/wiki/extern-C)
+  * [pragma once](https://github.com/ShenYj/ShenYj.github.io/wiki/pragma-once)
   
   </details>
 
