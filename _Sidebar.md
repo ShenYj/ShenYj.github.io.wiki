@@ -300,6 +300,7 @@
   * [extern "C"](https://github.com/ShenYj/ShenYj.github.io/wiki/extern-C)
   * [pragma once](https://github.com/ShenYj/ShenYj.github.io/wiki/pragma-once)
   * [inline function](https://github.com/ShenYj/ShenYj.github.io/wiki/inline-function)
+  * [const](https://github.com/ShenYj/ShenYj.github.io/wiki/const)
   
   </details>
 
