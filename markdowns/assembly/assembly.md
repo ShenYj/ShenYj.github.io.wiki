@@ -97,6 +97,11 @@ iOS 汇编主要分为
     - [str、stur](https://github.com/ShenYj/ShenYj.github.io/wiki/str)
     - [stp](https://github.com/ShenYj/ShenYj.github.io/wiki/stp)
     - [wzr、xar](https://github.com/ShenYj/ShenYj.github.io/wiki/wzr_xar)
+- 函数分类
+  - 叶子函数
+    - 内部不再调用其他函数
+  - 非叶子函数
+    - 函数中还会调用其他函数
 - 堆栈
 - 中断
 
