@@ -380,6 +380,7 @@
 
 ## 外部链接
 
+* [UIRequiredDeviceCapabilities](https://developer.apple.com/documentation/bundleresources/information_property_list/uirequireddevicecapabilities)
 * [XNU Source Browser](https://opensource.apple.com/source/xnu/)
 * [GNUstep OpenSource](http://www.gnustep.org/resources/downloads.php)
 * [Apple OpenSource](https://opensource.apple.com/tarballs/)
