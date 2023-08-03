@@ -304,6 +304,7 @@
   * [const](https://github.com/ShenYj/ShenYj.github.io/wiki/const)
   * [Reference](https://github.com/ShenYj/ShenYj.github.io/wiki/Reference)
   * [汇编](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp-assembly)
+  * [类和对象](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_class)
   
   </details>
 
