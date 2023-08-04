@@ -311,6 +311,7 @@
   * [成员变量初始化](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_member_init)
   * [声明与实现分离](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_grammar_separation)
   * [namespace](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_namespace)
+  * [继承](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_inherit)
 
   </details>
 
