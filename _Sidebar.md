@@ -306,6 +306,7 @@
   * [汇编](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp-assembly)
   * [类和对象](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_class)
   * [堆空间内存管理](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_heap_op)
+  * [Constructor](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_constructor)
   
   </details>
 
