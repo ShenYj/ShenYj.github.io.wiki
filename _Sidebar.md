@@ -312,6 +312,7 @@
   * [声明与实现分离](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_grammar_separation)
   * [namespace](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_namespace)
   * [继承](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_inherit)
+  * [访问权限](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_access_rights)
   
   </details>
 
