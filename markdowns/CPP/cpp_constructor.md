@@ -109,3 +109,5 @@
     ```
 
 > 区别是成员变量初始有值， 在初始化时需要初始化成员变量
+
+> 构造函数调用构造函数，不能直接调用，必须通过初始化列表调用, 参考笔记: [初始化列表](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_initialize_list)
