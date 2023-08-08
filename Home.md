@@ -314,6 +314,7 @@
   * [继承](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_inherit)
   * [访问权限](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_access_rights)
   * [初始化列表](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_initialize_list)
+  * [多态：虚函数](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_polymorphism)
 
   </details>
 
