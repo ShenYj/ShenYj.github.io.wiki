@@ -21,7 +21,7 @@ struct Person {
     int m_height;
 
     Person(int age, int height) :m_age(age), m_height(height) { }
-}
+};
 ```
 
 等价于
@@ -36,7 +36,7 @@ struct Person {
         m_age = age;
         m_height = height;
     }
-}
+};
 ```
 
 并且执行效率也是一样的
@@ -50,7 +50,7 @@ struct Person {
     int m_height;
 
     Person(int age = 0, int height = 0) :m_age(age), m_height(height) { }
-}
+};
 ```
 
 ## 如果函数声明和实现是分离的
@@ -66,7 +66,7 @@ struct Person {
     int m_height;
     /// 声明
     Person(int age = 0, int height = 0);
-}
+};
 
 Person:: Person(int age, int height) :m_age(age), m_height(height) { }
 ```
@@ -82,7 +82,7 @@ struct Person {
 
     Person() :Person(0, 0) { }
     Person(int age, int height) :m_age(age), m_height(height) {}
-}
+};
 ```
 
 > 构造函数调用构造函数，不能直接调用，必须通过初始化列表调用
@@ -99,7 +99,7 @@ struct Person {
         Person(0, 0)
      }
     Person(int age, int height) :m_age(age), m_height(height) {}
-}
+};
 ```
 
 ## 父类的构造函数
@@ -117,7 +117,7 @@ struct Person {
         Person(int age) {
             cout << "Person::Person()int age" << endl;
         }
-    }
+    };
 
     struct Student: Person {
         int m_no;
@@ -125,7 +125,7 @@ struct Person {
         Student() {
             cout << "Student::Student()" << endl;
         }
-    }
+    };
 
     int main() {
         /// 点调用父类构造函数 Person()，然后在调用自己的构造函数

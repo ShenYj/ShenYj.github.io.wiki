@@ -3,11 +3,11 @@
 C++ 继承语法
 
 ```c++
-struct Person {}
+struct Person {};
 
-struct Student: Person {}
+struct Student: Person {};
 
-struct Teacher: protected Person {}
+struct Teacher: protected Person {};
 ```
 
 > C++中没有像Java、Objective-C的基类

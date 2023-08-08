@@ -25,12 +25,12 @@ struct Person {
 public:
     int m_age;
 
-}
+};
 
 /// 继承时可设置访问权限: 私有继承
 struct Student: private Person {
     
-}
+};
 
 struct GoodStudent: Student {
 
@@ -39,5 +39,5 @@ struct GoodStudent: Student {
         /// 因为 Student 继承时设置了private(私有继承)， m_age 权限为 private， 作为子类的 GoodStudent 无权访问
         m_age = 10;
     }
-}
+};
 ```
