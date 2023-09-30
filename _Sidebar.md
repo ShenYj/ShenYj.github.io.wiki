@@ -319,6 +319,7 @@
     * [虚析构函数](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_destructor_virtual)
     * [纯虚函数](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_pure_virtual)
     * [抽象类](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_abstract_class)
+  * [多继承](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_multiple_inheritance)
 
   </details>
 

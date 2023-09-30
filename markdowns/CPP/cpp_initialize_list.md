@@ -128,7 +128,7 @@ struct Person {
     };
 
     int main() {
-        /// 点调用父类构造函数 Person()，然后在调用自己的构造函数
+        /// 先调用父类构造函数 Person()，然后在调用自己的构造函数
         Student student;
     }
     ```
