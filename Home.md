@@ -321,6 +321,7 @@
   * [多态：抽象类](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_abstract_class)  
   * [多继承](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_multiple_inheritance)
   * [static](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_static)
+  * [static: 单例模式](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_static_singleton)
 
   </details>
 
