@@ -328,6 +328,7 @@
   * [调用父类的拷贝构造函数](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_copy_constructor_super)
   * [浅拷贝、深拷贝](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_shallow_deep_copy)
   * [对象型参数和返回值](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_obj_par_ret)
+  * [匿名对象](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_anonymous_obj)
 
   </details>
 
