@@ -334,6 +334,7 @@
   * [编译器自动生成的构造函数](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_a_constructor_automatically_generated_by_the_compiler)
   * [友元](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_friend)
   * [内部类](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_inner_classes)
+  * [局部类](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_local_class)
 
   </details>
 
