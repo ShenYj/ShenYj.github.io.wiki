@@ -330,6 +330,7 @@
   * [浅拷贝、深拷贝](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_shallow_deep_copy)
   * [对象型参数和返回值](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_obj_par_ret)
   * [匿名对象](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_anonymous_obj)
+  * [隐式构造](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_implicit_constructs)
 
   </details>
 
