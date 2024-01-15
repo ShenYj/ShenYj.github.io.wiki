@@ -219,6 +219,7 @@
   * [Swift 方法调度](https://github.com/ShenYj/ShenYj.github.io/wiki/方法调度)
   * [Swift Mirror](https://github.com/ShenYj/ShenYj.github.io/wiki/Mirror)
   * [Swift 关键字: @_silgen_name](https://github.com/ShenYj/ShenYj.github.io/wiki/@_silgen_name)
+  * [Swift 关键字: @_disfavoredOverload](https://github.com/ShenYj/ShenYj.github.io/wiki/disfavoredOverload)
   * [swiftmodule](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftmodule)
   * [Swift 5.6 新特性: Type placeholders](https://github.com/ShenYj/ShenYj.github.io/wiki/Type-placeholders)
   * [Swift 5.6 新特性: #unavailable](https://github.com/ShenYj/ShenYj.github.io/wiki/unavailable)
