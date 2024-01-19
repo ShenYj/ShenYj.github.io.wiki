@@ -5,6 +5,8 @@
   - [改造](#改造)
   - [普通workspace下集成Unity](#普通workspace下集成Unity)
   - [以framework的方式集成](#以framework的方式集成)
+  - [交互](#交互)
+  - [自定义UnityController](#自定义UnityController)
 - [期间遇到的问题汇总](#期间遇到的问题汇总)
   - [Swift工程结构](#Swift工程结构)
   - [集成UnityFramework后启动crash](#集成UnityFramework后启动crash)
@@ -175,6 +177,44 @@
 这种方式我原项目几乎不产生影响，唯一要考虑的就是在使用 UnityFramework 的时候，要区分指令集，比如模拟器肯定是不能用了，这可以通过内置的预编译指令处理
 
 因为是 Pod 统一管理的依赖关系，会帮我自动copy 到最终的目录内， 不需要我自己处理不同 Project 下，由于使用了自定义 xcconfig 而产生的路径不同的问题
+
+### 交互
+
+Unity 与 iOS 的交互方式是基于 C、C++ 的，如果 Unity 需要调用 iOS 原生方法，暴露给 Unity 的接口一定要使用 C 的声明方式
+
+> 使用 `extern "C"` 的目的就是为了防止编译器对高级语言的 name mangling处理导致符号找不到，按照 C 的方式去编译查找符号
+
+关于交互的实现细节可以参考以下视频教程
+
+[Unity与客户端交互视频教程](https://ke.qq.com/course/3101943/10573788579058935#term_id=103224340)
+
+至于交互的文件未必一定要放在 Unity 的工程目录内
+
+### 自定义UnityController
+
+Unity 通过 `IMPL_APP_CONTROLLER_SUBCLASS` 知道要使用我们定制的 Controller
+
+  ```Object-c
+  #import "TourUnityAppController.h"
+
+  @interface TourUnityAppController ()
+
+  @end
+
+  @implementation TourUnityAppController
+
+  - (BOOL)application:(UIApplication*)application didFinishLaunchingWithOptions:(NSDictionary*)launchOptions
+  {
+      [super application: application didFinishLaunchingWithOptions: launchOptions];
+      NSLog(@" +++ TourUnityAppController +++");
+      
+      return YES;
+  }
+
+  @end
+
+  IMPL_APP_CONTROLLER_SUBCLASS(TourUnityAppController)
+  ```
 
 ## 期间遇到的问题汇总
 
