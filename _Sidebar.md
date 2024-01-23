@@ -395,6 +395,7 @@
     * [Clang](https://github.com/ShenYj/ShenYj.github.io/wiki/Clang)
       * [Clang插件开发](https://github.com/ShenYj/ShenYj.github.io/wiki/Clang插件开发)
     * [swiftc](https://github.com/ShenYj/ShenYj.github.io/wiki/swiftc)
+    * [编译常用命令简介](https://github.com/ShenYj/ShenYj.github.io/wiki/编译常用命令简介)
   * [文件格式ELF、PE、Mach-O及内存五大分区](https://github.com/ShenYj/ShenYj.github.io/wiki/ELF&PE&MachO)
   * [内存存储细节](https://github.com/ShenYj/ShenYj.github.io/wiki/内存的存储细节)
   * [ASLR](https://github.com/ShenYj/ShenYj.github.io/wiki/ASLR)
