@@ -53,7 +53,7 @@
 2. 更严谨和方便的方式是在编写C语言函数时，直接将函数声明增加 `extern "C"`修饰, 这样混合开发时，别人在使用的时候不需要额外修饰处理, 通过宏定义区分环境
 
     ```c++
-    ifdef __cplusplus
+    #ifdef __cplusplus
     extern "C" {
     #endif // __cplusplus
 
