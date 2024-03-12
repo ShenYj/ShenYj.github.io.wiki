@@ -144,7 +144,7 @@ public:
     Person(int age) {
         cout << "Person::Person()int age" << endl;
     }
-}
+};
 
 class Student: Person {
     int m_no;
@@ -153,7 +153,7 @@ public:
     Student(int age, int no) :m_no(no), Person(age) {
         cout << "Student::Student()" << endl;
     }
-}
+};
 
 int main() {
     Student student(18, 34);
