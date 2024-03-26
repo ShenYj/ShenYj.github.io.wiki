@@ -59,6 +59,7 @@
     * [Argo](https://github.com/thoughtbot/Argo) 函数式json解析转换库
     * [HandyJSON](https://github.com/alibaba/HandyJSON) 阿里提供的JSON模型解析库
     * [ObjectMapper](https://github.com/tristanhimmelman/ObjectMapper) 这是我 Swift 下首选的模型解析库了， HandyJSON 在实现原理上的确牛逼，但是稳定性上堪忧， 加上有点KPI产物，不太敢用
+    * [SmartCodable](https://github.com/intsig171/SmartCodable) SwiftCodable 是一个简单易用的数据解析库，基于 Swift 的 Codable 协议实现。它提供了强大的数据解析功能，并在解析失败时提供了良好的兼容性支持，并拥有优良的解析性能。参考了HandyJSON的对外API的实现，可以快速的替换HandyJSON。
 
   * 颜色设置
     * [Hue](https://github.com/zenangst/Hue)
