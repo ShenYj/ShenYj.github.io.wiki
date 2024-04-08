@@ -10,7 +10,7 @@
     class Rocket {
     private:
         Rocket() { }
-        /// 反之外界通过实例调用 delete 释放堆空间
+        /// 防止外界通过实例调用 delete 释放堆空间
         ~Rocket() { }
         static Rocket *ms_rocket;
 
