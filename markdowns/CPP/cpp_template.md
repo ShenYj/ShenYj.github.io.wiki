@@ -35,7 +35,7 @@
 
     int main() {
 
-        /// 按照常规重载的写法，也不会报错
+        /// 按照常规重载的写法，也不会报错, 编译器也会自动推导出类型
         cout << add(10, 20) << endl;
         cout << add(1.5, 21.5) << endl;
         cout << add(Point(10, 20), Point(11, 25)) << endl;
@@ -50,3 +50,38 @@
     ```
 
 ## 编译细节
+
+编译器会根据参数的不同，调用不同的函数，不同的函数由编译器自动生成
+
+- 示例代码
+
+    ```c++
+    template <typename T> 
+    T add(T a, T b) {
+        return a + b;
+    }
+
+    class Point {
+    public:
+        int m_x;
+        int m_y;
+
+        Point(int x, int y) :m_x(x), m_y(y) { }
+        
+        Point operator+(const Point &p) const {
+            return Point(this.m_x + p.m_x, this.m_y + p.m_y);
+        }
+    };
+
+    int main() {
+
+        /// 模板的标准写法
+        add<Int>(10, 20);                           /// 汇编: call add<int>(函数地址1)
+        add<Float>(1.5, 21.5);                      /// 汇编: call add<Float>(函数地址2)
+        add<Point>(Point(10, 20), Point(11, 25));   /// 汇编: call add<Point>(函数地址3)
+        
+        return 0;
+    }
+    ```
+
+如果没有使用一个模板函数，编译器不会自动生成函数
