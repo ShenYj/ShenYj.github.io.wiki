@@ -337,6 +337,7 @@
   * [内部类](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_inner_classes)
   * [局部类](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_local_class)
   * [运算符重载](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_operator_overload)
+  * [模板](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_template)
 
   </details>
 

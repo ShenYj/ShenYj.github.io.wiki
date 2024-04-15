@@ -31,7 +31,7 @@
         Point(int x, int y) :m_x(x), m_y(y) { }
         
         Point operator+(const Point &p) const {
-            return (this.m_x + p.m_x, this.m_y + p.m_y);
+            return Point(this.m_x + p.m_x, this.m_y + p.m_y);
         }
     };
     ```
