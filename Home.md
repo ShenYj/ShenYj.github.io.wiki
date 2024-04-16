@@ -341,6 +341,7 @@
   * [类型转换](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_cast)
   * [C++标准](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_milestone)
   * [Lambda](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_Lambda)
+  * [异常](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_exception)
 
   </details>
 
