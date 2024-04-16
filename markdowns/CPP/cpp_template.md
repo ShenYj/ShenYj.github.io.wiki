@@ -2,7 +2,8 @@
 
 - [简介](#简介)
 - [编译细节](#编译细节)
-- [动态数组](#动态数组)
+- [类模板](#类模板)
+- [类模板中的友元](#类模板中的友元)
 
 ## 简介
 
@@ -134,7 +135,7 @@
 
 所有的函数调用最终会被转换成汇编代码：`call 函数地址`, 编译阶段虽然有函数的声明，但是 demo.hpp 编译成目标文件后，并不包含函数实现，在链接阶段要修正函数调用的真正地址，由于找不到真正实现，导致链接失败
 
-所以使用模板时，不要将声明和实现分离，一般将模板的声明和实现统一放到一个`.hpp` 文件中  
+所以使用模板时，不要将声明和实现分离在不同的文件中，一般将模板的声明和实现统一放到一个`.hpp` 文件中  
 外界使用时直接 `#include "add.hpp"`, 比如在 main.cpp中使用， 这样声明实现就都会和main.o目标文件在一起，编译期自动生成对应函数实现的作用
 
 - add.hpp
@@ -148,4 +149,14 @@
     }
     ```
 
-## 动态数组
+## 类模板
+
+- 示例：动态数组
+
+  ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CPP/cpp_template_class.png?raw=true)
+
+## 类模板中的友元
+
+- 友元函数中包含泛型，c++语法上需要特殊处理, 函数名后需要加上`<>`泛型符号（声明和实现都需要）
+
+  ![.](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/CPP/cpp_template_class_friend.png?raw=true)
