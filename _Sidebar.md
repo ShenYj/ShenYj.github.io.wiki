@@ -339,7 +339,7 @@
   * [运算符重载](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_operator_overload)
   * [模板](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_template)
   * [类型转换](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_cast)
-  * [C++标准](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_milestion)
+  * [C++标准](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_milestone)
   * [Lambda](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_Lambda)
 
   </details>
