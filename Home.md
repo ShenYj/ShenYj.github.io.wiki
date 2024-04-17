@@ -342,7 +342,8 @@
   * [C++标准](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_milestone)
   * [Lambda](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_Lambda)
   * [异常](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_exception)
-
+  * [智能指针](https://github.com/ShenYj/ShenYj.github.io/wiki/cpp_smart_pointer)
+  
   </details>
 
 <!-- ## Go
