@@ -346,17 +346,17 @@
   
   </details>
 
-<!-- ## Go
+## Go
 
-  <details><summary> Go 基础 2022 TBD</summary>
+  <details><summary> Go 基础 2024 TBD</summary>
 
   </details>
 
 ## Ruby
 
-  <details><summary> Ruby 基础 2022 TBD</summary>
+  <details><summary> Ruby 基础 2024 TBD</summary>
 
-  </details> -->
+  </details>
 
 ## React-Native
 

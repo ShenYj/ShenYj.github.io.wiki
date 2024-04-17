@@ -346,11 +346,11 @@
 
   </details>
 
-<!--  * Go
+ * Go
 
-  <details><summary> Go 基础 2022 TBD </summary>
+  <details><summary> Go 基础 </summary>
 
-  </details> -->
+  </details>
 
 * React-Native 
 
