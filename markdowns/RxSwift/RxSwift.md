@@ -110,7 +110,8 @@
 
 - 项目
 
-  - [SwiftHub](https://github.com/khoren93/SwiftHub)
+  - [SwiftHub](https://github.com/khoren93/SwiftHub)  MVVM
+  - [RxEarthquake](https://github.com/danielt1263/RxEarthquake)  Cause-Logic-Effect Architecture.
 
 最后，如果你是一名 RxSwift 新手，强烈建议你看一下我的 [RxSwift及衍生库的选择](https://github.com/ShenYj/ShenYj.github.io/wiki/RxSwift及衍生库的选择) 这篇笔记，或许能在前期为你节省一些时间
 
