@@ -41,6 +41,7 @@
     * [SugarRecord](https://github.com/modo-studio/SugarRecord) 基于CoreData与REALM的好用封装
     * [KeychainSwift](https://github.com/evgenyneu/keychain-swift) Keychain
     * [KeychainAccess](https://github.com/kishikawakatsumi/KeychainAccess) Keychain
+    * [swift-security](https://github.com/dm-zharov/swift-security) Modern Swift framework for Keychain API. Supports iOS, macOS, watchOS, tvOS and visionOS (iOS 14.0 +), 目前只提供SPM支持
     * [Valet](https://github.com/square/Valet) Keychain
     * [SwiftyUserDefaults](https://github.com/sunshinejr/SwiftyUserDefaults) 对NSUserDefaults的封装
     * [Track](https://github.com/maquannene/Track)
