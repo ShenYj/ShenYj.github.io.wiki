@@ -101,7 +101,7 @@
   * [SwiftyFORM](https://github.com/neoneye/SwiftyFORM) 写表单页面, 需要`iOS 12+`
   * [MessageKit](https://github.com/MessageKit/MessageKit) A community-driven replacement for JSQMessagesViewController
   * [Charts](https://github.com/danielgindi/Charts)
-  * [CollectionViewPagingLayout](https://github.com/amirdew/CollectionViewPagingLayout) 一个相当优秀的CollectionView layout库
+  * [CollectionViewPagingLayout](https://github.com/amirdew/CollectionViewPagingLayout) 一个相当优秀的CollectionView layout库，23年6月份被归档
   * [HorizonCalendar](https://github.com/airbnb/HorizonCalendar) 高性能的 iOS 日历 UI 组件
   * [ImageViewer](https://github.com/michaelhenry/ImageViewer.swift) An easy to use Image Viewer that is inspired by Facebook
 
@@ -268,7 +268,7 @@
   * [Then](https://github.com/devxoul/Then) initializers 语法糖
   * [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) log工具
   * [RainbowSwift](https://github.com/onevcat/Rainbow) log工具
-  * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) 应用内购
+  * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) 应用内购 停止维护更新
   * [FileKit](https://github.com/nvzqz/FileKit) Swift 中简单而富有表现力的文件管理
   * [XCGLogger](https://github.com/DaveWoodCom/XCGLogger) log输出 推荐
   * [ScheduledNotificationsViewController](https://github.com/nicephoton/ScheduledNotificationsViewController) 本地通知调试工具
