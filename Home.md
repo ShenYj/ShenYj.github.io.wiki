@@ -27,6 +27,13 @@
 
   </details>
 
+  <!-- LBS -->
+  <details><summary>LBS</summary>
+
+  * [Log](https://github.com/ShenYj/ShenYj.github.io/wiki/map)
+  
+  </details>
+
   <!-- 蓝牙 -->
   <details><summary>蓝牙</summary>
 
