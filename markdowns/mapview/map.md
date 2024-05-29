@@ -40,6 +40,14 @@
 
 截止当前比例尺可以精确到 1m, 这是个亮点
 
+该地图 API 的封装风格与国内完全不同，Google 也是类似情况，可能这就是国内外程序员编程思想上的区别吧，比如我想显示地图默认提供的比例尺， 在 MapBox 上要这样设置
+
+```swift
+mapView.ornaments.options.scaleBar = MapboxMaps.ScaleBarViewOptions(visibility: .visible)
+```
+
+> 国内的底图，就一个bool类型的属性设置成true 就可以了
+
 ## GoogleMap
 
 需要绑卡使用，这一点不太习惯，所以还未使用过，以前的某个地图项目使用过Google地图，但是是在服务端接的，这样的目的是可以绕过手机墙的问题，客户端使用的是 RN 跨平台开发方案，地图展示部分为 H5 内嵌
