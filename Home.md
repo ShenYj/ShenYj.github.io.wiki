@@ -30,7 +30,7 @@
   <!-- LBS -->
   <details><summary>LBS</summary>
 
-  * [Log](https://github.com/ShenYj/ShenYj.github.io/wiki/map)
+  * [map方案](https://github.com/ShenYj/ShenYj.github.io/wiki/map)
   
   </details>
 
