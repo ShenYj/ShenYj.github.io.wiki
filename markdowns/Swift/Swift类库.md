@@ -297,6 +297,7 @@
   * [Swift-JWT](https://github.com/Kitura/Swift-JWT)
   * [JSONWebToken.swift](https://github.com/kylef/JSONWebToken.swift) 很久没更新了
   * [CocoaMQTT](https://github.com/emqx/CocoaMQTT)
+  * [Rugby](https://github.com/swiftyfinch/Rugby) Cache CocoaPods for faster rebuild and indexing Xcode project.
 
 * SwiftUI 库
 
