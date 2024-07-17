@@ -429,6 +429,7 @@
 
 ## 外部链接
 
+* [WWDC Notes](https://wwdcnotes.com/documentation/wwdcnotes)
 * [UIRequiredDeviceCapabilities](https://developer.apple.com/documentation/bundleresources/information_property_list/uirequireddevicecapabilities)
 * [XNU Source Browser](https://opensource.apple.com/source/xnu/)
 * [GNUstep OpenSource](http://www.gnustep.org/resources/downloads.php)
