@@ -353,6 +353,14 @@
   
   </details>
 
+## Flutter
+
+  <details><summary> Flutter</summary>
+
+  * [环境](https://github.com/ShenYj/ShenYj.github.io/wiki/fluttter_env)
+
+  </details>
+
 ## Go
 
   <details><summary> Go 基础 2024 TBD</summary>

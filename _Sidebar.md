@@ -353,13 +353,21 @@
 
   </details>
 
- * Go
+* Flutter
+
+  <details><summary> Flutter </summary>
+
+  * [环境](https://github.com/ShenYj/ShenYj.github.io/wiki/fluttter_env)
+  
+  </details>
+
+* Go
 
   <details><summary> Go 基础 </summary>
 
   </details>
 
-* React-Native 
+* React-Native
 
   <details><summary> React-Native </summary>
 
