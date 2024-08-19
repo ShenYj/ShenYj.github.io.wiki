@@ -1,7 +1,7 @@
 # Flutter 环境
 
 - [安装Flutter SDK](#安装Flutter-SDK)
-- [工程结构](#工程结构)
+- [工程模式](#工程模式)
 - [参考资料](#参考资料)
 
 ## 安装Flutter SDK
@@ -60,9 +60,43 @@
     ! Doctor found issues in 1 category.
     ```
 
-## 工程结构
+## 工程模式
+
+### 统一管理
+
+构建一个标准的 Flutter App 即统一管理模式
+
+包含 Dart层和平台层（iOS/Android）
+
+创建时选择 Application
 
 ![项目结构](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/Flutter/flutter_structures.png?raw=true)
+
+### 三端分离
+
+创建一个Flutter模块，即三端分离模式
+
+易模块的形式分别嵌入原生项目
+
+创建时选择 Module
+
+### Package
+
+纯 Dart 插件工程，不依赖 Flutter
+
+仅包含Dart层的实现，通常用来定义一些公共库
+
+### Plugin
+
+Flutter 平台插件，包含 Dart层与 Native 平台层实现
+
+是一种特殊的 Flutter Packages
+
+### Skeleton
+
+自动声测好难过 Flutter 模板
+
+提供常用框架
 
 ## 参考资料
 
