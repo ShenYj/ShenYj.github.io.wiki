@@ -44,6 +44,7 @@
     * [swift-security](https://github.com/dm-zharov/swift-security) Modern Swift framework for Keychain API. Supports iOS, macOS, watchOS, tvOS and visionOS (iOS 14.0 +), 目前只提供SPM支持
     * [Valet](https://github.com/square/Valet) Keychain
     * [SwiftyUserDefaults](https://github.com/sunshinejr/SwiftyUserDefaults) 对NSUserDefaults的封装
+    * [Zephyr](https://github.com/ArtSabintsev/Zephyr) Effortlessly synchronize UserDefaults over iCloud.
     * [Track](https://github.com/maquannene/Track)
     * [AwesomeCache](https://github.com/aschuch/AwesomeCache) Delightful on-disk cache (written in Swift)
     * [Cache](https://github.com/hyperoslo/Cache)
