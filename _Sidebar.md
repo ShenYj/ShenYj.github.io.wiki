@@ -355,6 +355,12 @@
 
 * Flutter
 
+  <details><summary> Dart </summary>
+
+  * [变量、常量](https://github.com/ShenYj/ShenYj.github.io/wiki/variable)
+  
+  </details>
+
   <details><summary> Flutter </summary>
 
   * [环境](https://github.com/ShenYj/ShenYj.github.io/wiki/fluttter_env)
