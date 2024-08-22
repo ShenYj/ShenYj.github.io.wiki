@@ -102,3 +102,4 @@ Flutter 平台插件，包含 Dart层与 Native 平台层实现
 
 - [安装Flutter SDK](https://docs.flutter.cn/get-started/install)
 - [在中国网络环境下使用 Flutter](https://docs.flutter.cn/community/china)
+- [收集的Flutter学习资料汇总](https://juejin.cn/post/7235142303274205241?searchId=20240819121611C330C7643E9CCB9BE4AB)
