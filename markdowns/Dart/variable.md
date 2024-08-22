@@ -1,8 +1,8 @@
 # variable
 
 - [Dart变量](#Dart变量)
-- [Dart常量](Dart常量)
-- [Dart的数据类型](Dart的数据类型)
+- [Dart常量](#Dart常量)
+- [Dart的数据类型](#Dart的数据类型)
 
 ## Dart变量
 

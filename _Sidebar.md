@@ -359,6 +359,7 @@
 
   * [变量、常量](https://github.com/ShenYj/ShenYj.github.io/wiki/variable)
   * [运算符](https://github.com/ShenYj/ShenYj.github.io/wiki/operator)
+  * [函数](https://github.com/ShenYj/ShenYj.github.io/wiki/function)
   
   </details>
 
