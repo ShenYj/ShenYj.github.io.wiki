@@ -362,6 +362,7 @@
   * [函数](https://github.com/ShenYj/ShenYj.github.io/wiki/function)
   * [类](https://github.com/ShenYj/ShenYj.github.io/wiki/classes)
   * [Mixins](https://github.com/ShenYj/ShenYj.github.io/wiki/Mixins)
+  * [泛型](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_generics)
   
   </details>
 
