@@ -406,25 +406,50 @@ Dart抽象类主要用于定义标准，子类可以继承抽象类，也可以�
 
 - implements 示例
 
-```dart
-absctact class DB {
-    add();
-    save();
-    delete();
-}
+    ```dart
+    absctact class DB {
+        add();
+        save();
+        delete();
+    }
 
-class Mysql implements Db {
+    class Mysql implements Db {
 
-    @override
-    add() { }
-    
-    @override
-    save() { }
+        @override
+        add() { }
+        
+        @override
+        save() { }
 
-    @override
-    delete() { }
-}
-```
+        @override
+        delete() { }
+    }
+    ```
+
+- 一个类实现多个接口
+
+    ```dart
+    abstract class A {
+        String name;
+        printA();
+    }
+
+    abstract class B {
+        printB();
+    }
+
+    class c implements A, B {
+
+        @override
+        String name;
+
+        @override
+        printA() { }
+
+        @override
+        printB() { }
+    }
+    ```
 
 ## 参考资料
 

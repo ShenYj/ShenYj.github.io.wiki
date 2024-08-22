@@ -361,6 +361,7 @@
   * [运算符](https://github.com/ShenYj/ShenYj.github.io/wiki/operator)
   * [函数](https://github.com/ShenYj/ShenYj.github.io/wiki/function)
   * [类](https://github.com/ShenYj/ShenYj.github.io/wiki/classes)
+  * [Mixins](https://github.com/ShenYj/ShenYj.github.io/wiki/Mixins)
   
   </details>
 
