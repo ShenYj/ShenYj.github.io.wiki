@@ -365,6 +365,7 @@
   * [泛型](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_generics)
   * [null safety](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_null_safety)
   * [late](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_late)
+  * [required](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_required)
   
   </details>
 
