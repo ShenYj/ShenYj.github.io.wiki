@@ -6,6 +6,7 @@ Dart是一种面向对象的语言，具有类和基于混合的继承。每个�
   - [定义一个类](#定义一个类)
   - [构造函数](#构造函数)
   - [命名构造函数](#命名构造函数)  
+  - [常量构造函数](#常量构造函数)
   - [获取对象的类型](#获取对象的类型)
   - [Getters and setters](#Getters-and-setters)
   - [初始化列表](#初始化列表)
@@ -45,6 +46,7 @@ class Person {
     }
 }
 
+/// new 可以省略
 var p = new Person();
 Person p1 = new Person();
 
@@ -136,6 +138,37 @@ var p = Person.now();
 ```
 
 参考资料: [Dart: Constructors - Named constructors](https://dart.dev/language/constructors)
+
+### 常量构造函数
+
+1. 常量构造函数需要以const关键字修饰
+2. const构造函数必须用于成员变量都是final的类
+3. 如果实例化时不加const修饰符，即使调用的是常量构造函数，实例化的对象也不是常量实例
+4. 实例化常量构造函数的时候，多个地方创建这个对象，如果传入的值相同，只会保留一个对象
+5. Flutter中const修饰不仅仅是节省组件构建时的内存开销， Flutter 在需要重新构建组件的时候，不重新构建const组件
+
+```dart
+class Container {
+
+    final int width;
+    final int height;
+
+    const Container({required this.width, required this.height});
+}
+
+/// 不是常量实例对象: 调用构造函数时没有添加 const关键字
+var c1 = Container({
+    width: 10,
+    height: 20
+});
+/// 常量实例对象
+var c2 = const Container({
+    width: 10,
+    height: 20
+});
+```
+
+参考资料: [Dart: Constructors - Constant constructors](https://dart.dev/language/constructors#constant-constructors)
 
 ### 获取对象的类型
 

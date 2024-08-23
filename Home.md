@@ -366,6 +366,7 @@
   * [null safety](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_null_safety)
   * [late](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_late)
   * [required](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_required)
+  * [identical函数](https://github.com/ShenYj/ShenYj.github.io/wiki/dart_identical)
   
   </details>
 
