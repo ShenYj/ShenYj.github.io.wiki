@@ -247,3 +247,10 @@ Swift includes classes, which provide a mechanism for declaring mutable state th
 - [Global actors](https://www.hackingwithswift.com/swift/5.5/global-actors)
 - [Swift-evolution: Actors](https://github.com/apple/swift-evolution/blob/main/proposals/0306-actors.md)
 - [Swift 新并发框架之 actor](https://juejin.cn/post/7076738494869012494)
+
+关于Swift 5.5提出结构化并发方案后，产生的相关关键字有`async/await`、`actor`、`nonisolated` 和 `isolated` 以及 `Sendable`等，对此完全陌生的建议一次性抽出点时间，按照以下顺序分别阅读
+
+- [Swift 中的 async/await](https://www.jianshu.com/p/38d6ae5e2e78)
+- [Swift 中的 Actors 使用以如何及防止数据竞争](https://www.jianshu.com/p/169588c3fc1a)
+- [理解 Swift Actor 隔离关键字：nonisolated 和 isolated](https://www.jianshu.com/p/a580f1431ec4)
+- [Swift 中的 Sendable 和 @Sendable 闭包](https://www.jianshu.com/p/df70ec48e8b3)
