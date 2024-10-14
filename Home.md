@@ -236,6 +236,7 @@
   * [Swift 5.7 新特性: Multi-statement closure type inference](https://github.com/ShenYj/ShenYj.github.io/wiki/closure-type-inference)
   * [Swift 5.8 新特性: @backDeployed](https://github.com/ShenYj/ShenYj.github.io/wiki/@backDeployed)
   * [Swift 5.9 新特性: if switch expressions](https://github.com/ShenYj/ShenYj.github.io/wiki/if_switch_expressions)
+  * [Swift 6.0 新特性：@preconcurrency](https://github.com/ShenYj/ShenYj.github.io/wiki/preconcurrency)
 
   </details>
 
