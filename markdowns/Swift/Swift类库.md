@@ -48,6 +48,7 @@
     * [Track](https://github.com/maquannene/Track)
     * [AwesomeCache](https://github.com/aschuch/AwesomeCache) Delightful on-disk cache (written in Swift)
     * [Cache](https://github.com/hyperoslo/Cache)
+    * [TinyStorage](https://github.com/christianselig/TinyStorage)  lightweight replacement for UserDefaults that makes access a little more straightforward (plus some niceties!)
 
   * 网络
     * [Alamofire](https://github.com/Alamofire/Alamofire)
@@ -260,6 +261,7 @@
 
 * Other
   * [swift-protobuf](https://github.com/apple/swift-protobuf) Plugin and runtime library for using protobuf with Swift
+  * [ProtobufKit](https://github.com/OpenSwiftUIProject/ProtobufKit)
   * [lottie-ios](https://github.com/airbnb/lottie-ios) lottie动画
   * [FontBlaster](https://github.com/ArtSabintsev/FontBlaster) Programmatically load custom fonts into your iOS, macOS and tvOS app.
   * [DoraemonKit](https://github.com/didi/DoraemonKit) 滴滴的开源工具集，最好用的如 Mock 接口数据
@@ -302,6 +304,7 @@
   * [JSONWebToken.swift](https://github.com/kylef/JSONWebToken.swift) 很久没更新了
   * [CocoaMQTT](https://github.com/emqx/CocoaMQTT)
   * [Rugby](https://github.com/swiftyfinch/Rugby) Cache CocoaPods for faster rebuild and indexing Xcode project.
+  * [swift-java](https://github.com/swiftlang/swift-java) 提供了 Swift 和 Java 互操作性的工具和库，允许 Swift 程序直接调用 Java API
 
 * SwiftUI 库
 
