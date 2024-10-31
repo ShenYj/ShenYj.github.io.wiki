@@ -305,6 +305,7 @@
   * [CocoaMQTT](https://github.com/emqx/CocoaMQTT)
   * [Rugby](https://github.com/swiftyfinch/Rugby) Cache CocoaPods for faster rebuild and indexing Xcode project.
   * [swift-java](https://github.com/swiftlang/swift-java) 提供了 Swift 和 Java 互操作性的工具和库，允许 Swift 程序直接调用 Java API
+  * [swift sh](https://github.com/mxcl/swift-sh) Easily script with third-party Swift dependencies
 
 * SwiftUI 库
 
