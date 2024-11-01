@@ -51,7 +51,8 @@
     <!-- 音视频 -->
   <details><summary>音视频</summary>
 
-  * [AVAudioSession](https://github.com/ShenYj/ShenYj.github.io/wiki/Session)
+  * [AVAudioSession](https://github.com/ShenYj/ShenYj.github.io/wiki/Session)change_route
+  * [切换线路](https://github.com/ShenYj/ShenYj.github.io/wiki/change_route)
 
   </details>
 
