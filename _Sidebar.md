@@ -53,6 +53,7 @@
 
   * [AVAudioSession](https://github.com/ShenYj/ShenYj.github.io/wiki/Session)change_route
   * [切换线路](https://github.com/ShenYj/ShenYj.github.io/wiki/change_route)
+  * [StreamingKit](https://github.com/ShenYj/ShenYj.github.io/wiki/StreamingKit)
 
   </details>
 
