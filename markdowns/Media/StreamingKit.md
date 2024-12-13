@@ -76,6 +76,17 @@ STKAutoRecoveringHTTPDataSource -> STKDataSourceWrapper         -> STKDataSource
 
     > 这一层的代理会延迟一点，在开始播放时，创建好任务需要标记状态唤醒线程任务后，从队列中取出刚刚创建好的任务再设置
 
+  总结：
+
+  播放一条音频任务时，几个对象间的关系
+
+  - 代理关系：  
+    `STKHTTPDataSource` --delegate-> `STKAutoRecoveringHTTPDataSource` --delegate-> `STKAudioPlayer`
+  - 持有关系：  
+    - `STKAudioPlayer 持有的 upcomingQueue 队列内包含着持有 STKAutoRecoveringHTTPDataSource 的 STKQueueEntry` 等于 `STKAudioPlayer 持有的  STKAutoRecoveringHTTPDataSource`
+    - `STKAutoRecoveringHTTPDataSource`持有 `STKHTTPDataSource`，直接通过属性的形式持有
+
+
 - 获取音频数据
 
   最开始我没有看到下载歌曲文件实时处理的地方，后来才发现，`StreamingKit` 使用的是 `CFNetwork` 框架
@@ -137,13 +148,3 @@ STKAutoRecoveringHTTPDataSource -> STKDataSourceWrapper         -> STKDataSource
         return (AudioFileTypeID)number.intValue;
     }
     ```
-
-总结：
-
-播放一条音频任务时，几个对象间的关系
-
-- 代理关系：  
-  `STKHTTPDataSource` --delegate-> `STKAutoRecoveringHTTPDataSource` --delegate-> `STKAudioPlayer`
-- 持有关系：  
-  - `STKAudioPlayer 持有的 upcomingQueue 队列内包含着持有 STKAutoRecoveringHTTPDataSource 的 STKQueueEntry` 等于 `STKAudioPlayer 持有的  STKAutoRecoveringHTTPDataSource`
-  - `STKAutoRecoveringHTTPDataSource`持有 `STKHTTPDataSource`，直接通过属性的形式持有
