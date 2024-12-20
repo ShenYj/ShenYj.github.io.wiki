@@ -86,7 +86,6 @@ STKAutoRecoveringHTTPDataSource -> STKDataSourceWrapper         -> STKDataSource
     - `STKAudioPlayer 持有的 upcomingQueue 队列内包含着持有 STKAutoRecoveringHTTPDataSource 的 STKQueueEntry` 等于 `STKAudioPlayer 持有的  STKAutoRecoveringHTTPDataSource`
     - `STKAutoRecoveringHTTPDataSource`持有 `STKHTTPDataSource`，直接通过属性的形式持有
 
-
 - 获取音频数据
 
   最开始我没有看到下载歌曲文件实时处理的地方，后来才发现，`StreamingKit` 使用的是 `CFNetwork` 框架
