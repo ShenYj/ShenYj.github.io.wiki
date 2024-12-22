@@ -165,7 +165,7 @@ This is a replacement for the deprecated OSSpinLock. This function doesn't spin 
 
 > 可以不初始化属性，在传属性的时候直接传 `NULL`，表示使用默认属性 `PTHREAD_MUTEX_NORMAL`。`pthread_mutex_init(mutex, NULL);`
 
-`pthread_mutex`，从设置属性枚举值得知，技能实现非递归锁，也能实现递归锁，同时还支持条件锁
+`pthread_mutex`，从设置属性枚举值得知，即能实现非递归锁，也能实现递归锁，同时还支持条件锁
 
 - 设置条件的 api
 
