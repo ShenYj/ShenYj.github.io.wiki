@@ -382,13 +382,15 @@
 
 ## Go
 
-  <details><summary> Go 基础 2024 TBD</summary>
+  <details><summary> Go 基础 2025 TBD</summary>
 
   </details>
 
 ## Ruby
 
-  <details><summary> Ruby 基础 2024 TBD</summary>
+  <details><summary> Ruby 基础 </summary>
+
+  * [语法基础](https://github.com/ShenYj/ShenYj.github.io/wiki/ruby_basic)
 
   </details>
 
