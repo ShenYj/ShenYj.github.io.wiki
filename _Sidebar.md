@@ -55,6 +55,7 @@
   * [切换线路](https://github.com/ShenYj/ShenYj.github.io/wiki/change_route)
   * [StreamingKit](https://github.com/ShenYj/ShenYj.github.io/wiki/StreamingKit)
   * [Audio Unit 基础](https://github.com/ShenYj/ShenYj.github.io/wiki/audio_unit_base)
+  * [Audio Unit MP3流实时解码播放](https://github.com/ShenYj/ShenYj.github.io/wiki/audio_unit_mp3_pcm)
 
   </details>
 
