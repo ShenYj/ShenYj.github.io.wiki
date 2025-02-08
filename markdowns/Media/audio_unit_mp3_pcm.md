@@ -255,9 +255,6 @@ typedef void (*AudioFileStream_PacketsProc)(void *inClientData,
 
     在输入时，您提供给 `AudioConverterFillComplexBuffer` 函数的自定义应用程序数据。
 
-
-
-
 ## 参考资料
 
 - [Audio Unit Hosting Guide for iOS](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/AudioUnitHostingGuide_iOS/AudioUnitHostingFundamentals/AudioUnitHostingFundamentals.html#//apple_ref/doc/uid/TP40009492-CH3-SW27)
@@ -291,8 +288,6 @@ typedef void (*AudioFileStream_PacketsProc)(void *inClientData,
   - [iOS 音频流播（二)](https://www.jianshu.com/p/b2c79604664c) `AudioSession` 等环境周边相关
   - [iOS 音频流播（三)](https://www.jianshu.com/p/af806688fc7c) 重点介绍 `AudioFileStream`
   - [iOS 音频流播（四）](https://www.jianshu.com/p/2596663648b0) `AudioConverter` 编解码
-
-
 
 [AudiosExample-AudioUnitRecorderDemo](https://github.com/ShenYj/AudiosExample) 这个 Demo 中，使用了 Audio Unit 实现了一个录音和播放 PCM 文件的功能，同时使用到了 Extended Audio File Services，在录音的同时，将录音写入本地沙盒目录下
 
