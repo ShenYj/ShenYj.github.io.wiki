@@ -193,6 +193,7 @@
     * [StatusAlert](https://github.com/LowKostKustomz/StatusAlert)
     * [GradientLoadingBar](https://github.com/fxm90/GradientLoadingBar)
     * [SwiftSpinner](https://github.com/icanzilb/SwiftSpinner) A beautiful activity indicator and modal alert written in Swift (originally developed for my app DoodleDoodle) Using blur effects, translucency, flat and bold design - all iOS 8 latest and greatest
+    * [CLPopoverManager](https://github.com/JmoVxia/CLPopoverManager) 自定义弹窗管理工具
 
   * 弹层视图
     * [SwiftMessages](https://github.com/SwiftKickMobile/SwiftMessages) 样式丰富, 功能全面的弹层控件
