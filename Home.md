@@ -385,6 +385,8 @@
 
   <details><summary> Go 基础 2025 TBD</summary>
 
+  * [基础](https://github.com/ShenYj/ShenYj.github.io/wiki/go_basic)
+
   </details>
 
 ## Ruby
