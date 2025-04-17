@@ -42,9 +42,9 @@ struct ContentView: View {
                 }
                 .padding(.vertical, 3)
             }
+            .navigationTitle("应用设置")
+            .navigationBarTitleDisplayMode(.inline)
         }
-        .navigationTitle("应用设置")
-        .navigationBarTitleDisplayMode(.inline)
     }
     
     /// 消息通知
