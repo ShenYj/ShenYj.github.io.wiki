@@ -270,6 +270,7 @@
   * [Apps、Scenes、Views](https://github.com/ShenYj/ShenYj.github.io/wiki/Apps_Scenes_Views)
   * [WindowGroup](https://github.com/ShenYj/ShenYj.github.io/wiki/WindowGroup)
   * [Picker不同样式](https://github.com/ShenYj/ShenYj.github.io/wiki/Picker)
+  * [《SwiftUI极简开发》示例项目](https://github.com/ShenYj/MinimalistDevelopmentOfSwiftUI/blob/main/README.md)
 
   </details>
 
