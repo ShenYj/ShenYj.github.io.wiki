@@ -269,6 +269,7 @@
   * [SwiftUI 自定义AlignmentGuides](https://github.com/ShenYj/ShenYj.github.io/wiki/SwiftUI自定义AlignmentGuides)
   * [Apps、Scenes、Views](https://github.com/ShenYj/ShenYj.github.io/wiki/Apps_Scenes_Views)
   * [WindowGroup](https://github.com/ShenYj/ShenYj.github.io/wiki/WindowGroup)
+  * [Picker不同样式](https://github.com/ShenYj/ShenYj.github.io/wiki/Picker)
 
   </details>
 
