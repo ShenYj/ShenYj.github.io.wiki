@@ -20,6 +20,13 @@
 
 对比百度，感觉好一丢丢， 但不提供境外服务，虽然官方说是有境外服务，但是一般答复都是建议用原生地图
 
+> 最新版本来看，高德开始开放世界地图，并在更新日志 `高德地图iOS SDK(3D地图) V10.1.200 2024-12-26` 版本中特意强调了开放国际地图的方式
+
+```OC
+/// 是否显示国际图 默认NO
+@property (nonatomic, assign, class) BOOL loadWorldVectorMap;
+```
+
 高德给出的两个地图切换方案: [国内国外地图切换](https://lbs.amap.com/demo/sdk/switch-map#ios)
 
 截止当前比例尺可以精确到 5m
