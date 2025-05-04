@@ -261,6 +261,7 @@
 
   <details><summary>SwiftUI</summary>
   
+  * [SwiftUI 学习资料](https://github.com/ShenYj/ShenYj.github.io/wiki/learnSwiftUI)
   * [SwiftUI 简介](https://github.com/ShenYj/ShenYj.github.io/wiki/SwiftUI简介)
   * [SwiftUI 牛刀小试](https://github.com/ShenYj/ShenYj.github.io/wiki/SwiftUI-牛刀小试)
   * [SwiftUI 动画](https://github.com/ShenYj/ShenYj.github.io/wiki/SwiftUI动画)
