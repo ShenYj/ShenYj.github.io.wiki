@@ -473,6 +473,7 @@
 
 * [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
 * [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
+* [Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
 
 * [WWDC Notes](https://wwdcnotes.com/documentation/wwdcnotes)
 * [UIRequiredDeviceCapabilities](https://developer.apple.com/documentation/bundleresources/information_property_list/uirequireddevicecapabilities)
