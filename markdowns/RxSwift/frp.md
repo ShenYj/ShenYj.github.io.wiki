@@ -41,7 +41,8 @@ iOS目前的响应式编程方案
 
 `Combine` 是苹果在 iOS 13.0 开始提供的一套框架，目前我对这个框架学习不多，在除此方案选型时，简单看了 RxSwift （还未开始深入学习使用，只是看了看 api）后再看了眼 Combine 后，直接扭头去学 RxSwift了，原因有两点
 
-- Combine 感觉就是 RxSwift的子集，功能还没完善就放出来了，一个早产儿
+- ~~Combine 感觉就是 RxSwift的子集，功能还没完善就放出来了，一个早产儿~~
+  - [关于 Backpressure 和 Combine 中的处理](https://onevcat.com/2019/12/backpressure-in-combine/)
 - iOS 13.0 +
 
 ## 对比
