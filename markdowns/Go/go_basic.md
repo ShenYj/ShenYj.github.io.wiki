@@ -5,6 +5,8 @@
 - [Hello World](#Hello-World)
 - [import](#import)
 - [语法速查](https://learnxinyminutes.com/zh-cn/go/)
+- [常量](#常量)
+- [变量](#变量)
 
 ## 简介
 
@@ -97,3 +99,41 @@ import (
 ## 语法速查
 
 [语法速查](https://learnxinyminutes.com/zh-cn/go/)
+
+## 常量
+
+常量的值不可以改变，在go中使用 const 声明常量
+
+```go
+const pi = 3.1415926
+```
+
+## 变量
+
+想要使用比那辆首先需要进行声明，在go中使用 var 声明变量
+
+```go
+var name string
+var age int
+var isMarried bool
+```
+
+变量的类型可以省略，go会根据初始化的值自动推导类型
+
+```go
+var name = "Alice"
+var age = 25
+var isMarried = true
+```
+
+声明多个变量
+
+```go
+var (
+    name string
+    age int
+    isMarried bool
+)
+```
+
+> 注: go 中没有前置++操作运算符
