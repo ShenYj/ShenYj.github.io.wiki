@@ -66,3 +66,39 @@
 
 ## MKPolygon 自定义图片覆盖物
 
+- e.g. 图片覆盖物
+
+    ```swift
+    let centerLocation = CLLocation(latitude: 39.904685116866624, longitude: 116.3659296332766)
+    let southWestLocation = CLLocation(latitude: 39.9042937397008, longitude: 116.36550672412181)
+    let northEastLocation = CLLocation(latitude: 39.905045562412326, longitude: 116.36632992691236)
+
+    /// 设置地图范围
+    let latitudeDelta = northEastLocation.coordinate.latitude - southWestLocation.coordinate.latitude
+    let longitudeDelta = northEastLocation.coordinate.longitude - southWestLocation.coordinate.longitude
+    let span = MKCoordinateSpan(latitudeDelta: latitudeDelta, longitudeDelta: longitudeDelta)
+    let region = MKCoordinateRegion(center: centerLocation.coordinate, span: span)
+    mapView.setRegion(region, animated: true)
+
+    /// 手绘图的区域
+    let southWest = CLLocationCoordinate2D(latitude: southWestLocation.coordinate.latitude, longitude: southWestLocation.coordinate.longitude)
+    let northEast = CLLocationCoordinate2D(latitude: northEastLocation.coordinate.latitude, longitude: northEastLocation.coordinate.longitude)
+
+    let leftTop = CLLocationCoordinate2D(latitude: northEast.latitude, longitude: southWest.longitude)
+    let leftDown = CLLocationCoordinate2D(latitude: southWest.latitude, longitude: southWest.longitude)
+    let rightDown = CLLocationCoordinate2D(latitude: southWest.latitude, longitude: northEast.longitude)
+    let rightTop = CLLocationCoordinate2D(latitude: northEast.latitude, longitude: northEast.longitude)
+
+    /// 顺时针方向
+    var coords = [leftTop, rightTop, rightDown, leftDown, leftTop]
+
+    /// 地图中心点
+    mapView.setCenter(centerLocation.coordinate, animated: true)
+
+    if let overLay { mapView.removeOverlay(overLay) }
+
+    groundImageName = "19585.jpg"
+    let polygonOverlay = MKPolygon(coordinates: &coords, count: coords.count)
+    overLay = polygonOverlay
+    mapView.addOverlay(polygonOverlay)
+    ```
