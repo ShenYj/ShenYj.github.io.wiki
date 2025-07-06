@@ -83,6 +83,8 @@
       * [DeckTransition](https://github.com/HarshilShah/DeckTransition) A library to recreate the iOS 10 Apple Music now playing transition
       * [AudioKit](https://github.com/audiokit/AudioKit) 适用于 iOS、macOS 和 tvOS 的 Swift 音频合成、处理和分析平台
       * [AudioPlayer](https://github.com/tbaranes/AudioPlayerSwift) 一个用于在 iOS、macOS 和 tvOS 应用程序中播放音频的简单类 还在维护中，目前star较少， 提供的功能也很少
+      * [AudioStreaming](https://github.com/dimitris-c/AudioStreaming) 一个用于iOS的Swift编写的AudioPlayer/流媒体库，使用AVAudioEngine。
+      * [FFmpeg-iOS](https://github.com/kewlbear/FFmpeg-iOS) Swift package of FFmpeg libraries for iOS
     * 视频类
       * [BMPlayer](https://github.com/BrikerMan/BMPlayer) 一款基于AVPlayer的iOS视频播放器，支持横竖屏。支持调整音量、亮度和滑动搜索，支持字幕。
       * [MobilePlayer](https://github.com/sahin/mobileplayer-ios)
@@ -231,6 +233,7 @@
   * [SwiftMock](https://github.com/mflint/SwiftMock) a mocking framework for Swift, 已经支持到了5.2, 仍在维护中的
   * [MockingKit](https://github.com/danielsaidi/MockingKit) ockingKit is a Swift-based mocking library that makes it easy to mock protocol implementations for unit tests and not yet implemented functionality. It lets you register function results, invoke and inspect method calls etc
   * [Dobby](https://github.com/trivago/Dobby) mocking and stubbing
+  * [Mockingjay](https://github.com/kylef/Mockingjay) 一个优雅的库，轻松地在Swift中模拟HTTP请求
 
 * Rx & MVVM
 
@@ -261,8 +264,11 @@
     * [SwiftHub](https://github.com/khoren93/SwiftHub) RxSwift+MVVM的开源项目
 
 * Other
+  * [IOSSecuritySuite](https://github.com/securing/IOSSecuritySuite) iOS平台安全与反篡改Swift库
   * [swift-protobuf](https://github.com/apple/swift-protobuf) Plugin and runtime library for using protobuf with Swift
   * [ProtobufKit](https://github.com/OpenSwiftUIProject/ProtobufKit)
+  * [Cluster](https://github.com/efremidze/Cluster) 简易地图标注聚类
+  * [FlyoverKit](https://github.com/SvenTiigi/FlyoverKit) 360° flyover on a MKMapView
   * [lottie-ios](https://github.com/airbnb/lottie-ios) lottie动画
   * [FontBlaster](https://github.com/ArtSabintsev/FontBlaster) Programmatically load custom fonts into your iOS, macOS and tvOS app.
   * [DoraemonKit](https://github.com/didi/DoraemonKit) 滴滴的开源工具集，最好用的如 Mock 接口数据
@@ -299,8 +305,7 @@
   * [Swinject](https://github.com/Swinject/Swinject)
   * [Cleanse](https://github.com/square/Cleanse)
   * [Needle](https://github.com/uber/needle)
-  * [PythonKit](https://github.com/pvieito/PythonKit) 在 Swift 下调用 Python 的库， 据说是从 TensorFlow 迁移出来的，利用 Swift 里 @dynamicCallable和 @dynamicMemberLookup实现动态调用。
-  * [IOSSecuritySuite](https://github.com/securing/IOSSecuritySuite)
+  * [PythonKit](https://github.com/pvieito/PythonKit) 在 Swift 下调用 Python 的库， 据说是从 TensorFlow 迁移出来的，利用 Swift 里 @dynamicCallable和 @dynamicMemberLookup实现动态调用。 
   * [Swift-JWT](https://github.com/Kitura/Swift-JWT)
   * [JSONWebToken.swift](https://github.com/kylef/JSONWebToken.swift) 很久没更新了
   * [CocoaMQTT](https://github.com/emqx/CocoaMQTT)

@@ -504,6 +504,31 @@
 * [Picture in Picture Quick Start](https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForPictureInPicture.html)
 * [Exif Version 2.3](https://www.cipa.jp/std/documents/e/DC-008-2012_E.pdf)
 
+## 学习资源
+
+* [CodeEdit](https://github.com/CodeEditApp/CodeEdit) CodeEdit App for macOS – 升级您的代码编辑体验。开源，永久免费。
+* [hackingtool](https://github.com/Z4nzu/hackingtool) ALL IN ONE Hacking Tool For Hackers
+* [iOS App Signer](https://github.com/DanTheMan827/ios-app-signer) 这是一个适用于OS X的应用程序，可以（重新）签名应用程序并将它们打包成准备安装到iOS设备上的ipa文件。
+* [ipatool](https://github.com/majd/ipatool) 命令行工具，允许从iOS应用商店搜索和下载应用包
+* [atlantis](https://github.com/ProxymanApp/atlantis) 捕获iOS应用中的HTTP/HTTPS和WebSocket，无需代理。
+* [EasySpider](https://github.com/NaiboWang/EasySpider) 一个可视化浏览器自动化测试/数据采集/爬虫软件，可以无代码图形化的设计和执行爬虫任务。
+* [VoiceOverDesigner](https://github.com/VODGroup/VoiceOverDesigner) macOS应用程序，用于帮助设计iOS应用程序的无障碍性
+* [ClashX](https://github.com/alvincrisuy/clashX) 一个基于 clash 的 Mac 图形界面影socks代理规则
+* [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) Next Generation of ShadowsocksX
+* [easyeffects](https://github.com/wwmm/easyeffects) 限制器、压缩器、卷积器、均衡器和自动音量以及许多其他PipeWire应用程序插件
+* [DevUtils-app](https://github.com/phucledien/DevUtils-app) Developer Utilities for macOS
+* [TikTokDownloader](https://github.com/JoeanAmier/TikTokDownloader) TikTok 发布/喜欢/合辑/直播/视频/图集/音乐；抖音发布/喜欢/收藏/收藏夹/视频/图集/实况/直播/音乐/合集/评论/账号/搜索/热榜数据采集工具/下载工具
+* [CardSlider](https://github.com/saoudrizwan/CardSlider) 带点新意的Tinder卡片
+* [UICollectionCompositionalLayout](https://github.com/kingnight/UICollectionCompositionalLayout) iOS UICollection Compositional Layout
+* [iOS-Open-GPX-Tracker](https://github.com/merlos/iOS-Open-GPX-Tracker) iOS + WatchOS GPS追踪器应用。无限制记录您的轨迹并分享；用Swi编写的开源GPX追踪器应用。
+* [Avenue-GPX-Viewer](https://github.com/vincentneo/Avenue-GPX-Viewer) A simple and easy GPX viewer for macOS.
+* [fucking-algorithm](https://github.com/labuladong/fucking-algorithm) 刷算法全靠套路，认准 labuladong 就够了！English version supported! Crack LeetCode, not only how, but also why.
+* [SRBook](https://github.com/simplismvip/SRBook) 电子书阅读器，支持epub和txt格式
+* [HelloSilicon](https://github.com/below/HelloSilicon) ARM64汇编在苹果硅Mac上的简介
+* [owasp-mastg](https://github.com/OWASP/owasp-mastg) 《移动应用安全测试指南》（MASTG）是关于移动应用安全测试和逆向工程的综合手册。它描述了验证OWASP移动应用安全验证标准（MASVS）中列出的控制措施的技术流程。
+* [curl](https://github.com/curl/curl) 命令行工具和库，用于使用URL语法传输数据，支持DICT、FILE、FTP、FTPS、GOPHER、GOPHERS、HTTP、HTTPS、IMAP、IMAPS、LDAP、LDAPS、MQTT、POP3、POP3S、RTMP、RTMPS、RTSP、SCP、SFTP、SMB、SMBS、SMTP、SMTPS、TELNET、TFTP、WS和WSS。libcurl提供了一系列强大的功能
+* [chat-macOS](https://github.com/huggingface/chat-macOS) Making the community's best AI chat models available to everyone.
+
 ## 生活
 
 * [EP3246咖啡机设定](https://github.com/ShenYj/ShenYj.github.io/wiki/EP3246咖啡机设定)
