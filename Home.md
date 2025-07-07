@@ -476,6 +476,8 @@
 * [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
 * [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 * [Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
+* [iOS学习进程中遇到的知识点](https://github.com/pro648/tips)
+* [audio-video-dev-tutorial](https://github.com/CoderMJLee/audio-video-dev-tutorial)
 
 * [WWDC Notes](https://wwdcnotes.com/documentation/wwdcnotes)
 * [UIRequiredDeviceCapabilities](https://developer.apple.com/documentation/bundleresources/information_property_list/uirequireddevicecapabilities)
@@ -493,6 +495,9 @@
   * [What's new in Swift](https://www.hackingwithswift.com/swift)
   * [Swift Programming Language Evolution](https://github.com/apple/swift-evolution)
   * [swift-tips](https://github.com/ShenYj/swift-tips)
+  * [Swift Evolution](https://github.com/swiftlang/swift-evolution)
+  * [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift)
+  * [Hacking with Swift](https://github.com/twostraws/HackingWithSwift)
 * SwiftUI
   * [Fucking SwiftUI](https://fuckingswiftui.com)
   * [SwiftUI Tutorials](https://developer.apple.com/tutorials/swiftui)
@@ -506,6 +511,9 @@
 
 ## 学习资源
 
+* [yadc](https://github.com/DerekSelander/yacd) Decrypts FairPlay applications on iOS 13.4.1 and lower, no jb required
+* [XcodesApp](https://github.com/XcodesOrg/XcodesApp) 安装和切换多个版本的Xcode的最简单方法——只需鼠标点击即可。
+* [Lookin](https://github.com/hughkli/Lookin) Free macOS app for iOS view debugging.
 * [CodeEdit](https://github.com/CodeEditApp/CodeEdit) CodeEdit App for macOS – 升级您的代码编辑体验。开源，永久免费。
 * [hackingtool](https://github.com/Z4nzu/hackingtool) ALL IN ONE Hacking Tool For Hackers
 * [iOS App Signer](https://github.com/DanTheMan827/ios-app-signer) 这是一个适用于OS X的应用程序，可以（重新）签名应用程序并将它们打包成准备安装到iOS设备上的ipa文件。
@@ -514,7 +522,9 @@
 * [EasySpider](https://github.com/NaiboWang/EasySpider) 一个可视化浏览器自动化测试/数据采集/爬虫软件，可以无代码图形化的设计和执行爬虫任务。
 * [VoiceOverDesigner](https://github.com/VODGroup/VoiceOverDesigner) macOS应用程序，用于帮助设计iOS应用程序的无障碍性
 * [ClashX](https://github.com/alvincrisuy/clashX) 一个基于 clash 的 Mac 图形界面影socks代理规则
+* [TrojanX](https://github.com/JimLee1996/TrojanX) macOS上的Trojan客户端，源自ShadowsocksX-NG。请遵守法律法规和相关规定使用。
 * [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) Next Generation of ShadowsocksX
+* [ClashForAndroid](https://github.com/xuhaoyang/ClashForAndroid) A rule-based tunnel for Android.
 * [easyeffects](https://github.com/wwmm/easyeffects) 限制器、压缩器、卷积器、均衡器和自动音量以及许多其他PipeWire应用程序插件
 * [DevUtils-app](https://github.com/phucledien/DevUtils-app) Developer Utilities for macOS
 * [TikTokDownloader](https://github.com/JoeanAmier/TikTokDownloader) TikTok 发布/喜欢/合辑/直播/视频/图集/音乐；抖音发布/喜欢/收藏/收藏夹/视频/图集/实况/直播/音乐/合集/评论/账号/搜索/热榜数据采集工具/下载工具
@@ -528,7 +538,22 @@
 * [owasp-mastg](https://github.com/OWASP/owasp-mastg) 《移动应用安全测试指南》（MASTG）是关于移动应用安全测试和逆向工程的综合手册。它描述了验证OWASP移动应用安全验证标准（MASVS）中列出的控制措施的技术流程。
 * [curl](https://github.com/curl/curl) 命令行工具和库，用于使用URL语法传输数据，支持DICT、FILE、FTP、FTPS、GOPHER、GOPHERS、HTTP、HTTPS、IMAP、IMAPS、LDAP、LDAPS、MQTT、POP3、POP3S、RTMP、RTMPS、RTSP、SCP、SFTP、SMB、SMBS、SMTP、SMTPS、TELNET、TFTP、WS和WSS。libcurl提供了一系列强大的功能
 * [chat-macOS](https://github.com/huggingface/chat-macOS) Making the community's best AI chat models available to everyone.
+* [iChatGPT](https://github.com/37MobileTeam/iChatGPT) OpenAI ChatGPT SwiftUI app for iOS, iPadOS, macOS
+* [eul](https://github.com/gao-sun/eul) macOS状态监控应用，使用SwiftUI编写
+* [ButtonProgressBar-iOS](https://github.com/thePsguy/ButtonProgressBar-iOS) 一个小巧且灵活（文档齐全）的UIButton子类，具有动画加载进度和完成动画。
+* [Pine](https://github.com/lukakerr/Pine) A modern, native macOS markdown editor
+* [163MusicLyrics](https://github.com/jitwxs/163MusicLyrics) C# 编写的云音乐歌词获取处理工具【网易云、QQ音乐】
+* [Learn LLVM 12](https://github.com/xiaoweiChen/Learn-LLVM-12) 《Learn LLVM 12》的非专业个人翻译
+* [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) 将项目、维基和团队通过AI聚集在一起。AppFlowy是一个AI协作工作空间，在这里您可以实现更多，同时不失去对数据的控制。领先的开源Notion替代品
+* [Dozer](https://github.com/Mortennn/Dozer) Hide menu bar icons on macOS
+* [TelegramSwift](https://github.com/overtake/TelegramSwift) Source code of Telegram for macos on Swift 5.0
+* [fishhook](https://github.com/facebook/fishhook) A library that enables dynamically rebinding symbols in Mach-O binaries running on iOS.
+* [Xcodeproj](https://github.com/CocoaPods/Xcodeproj) Create and modify Xcode projects from Ruby.
+* [faceswap](https://github.com/deepfakes/faceswap) 深度伪造软件，适用于所有人
+* [iRead](https://github.com/zhiyongzou/iRead) iRead is an EPUB reader for iOS written in Swift.
+* [PiP](https://github.com/CaiWanFeng/PiP) The best way to customize picture-in-picture for iOS.
+* [douyin-ios-objectc](https://github.com/sshiqiao/douyin-ios-objectc) 抖音 iOS Object-C版
 
 ## 生活
 
-* [EP3246咖啡机设定](https://github.com/ShenYj/ShenYj.github.io/wiki/EP3246咖啡机设定)
+* [EP3246咖啡机设定](https://github.com/ShenYj/ShenYj.github.io/wiki/EP3246咖啡机设定) 
