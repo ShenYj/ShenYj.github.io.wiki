@@ -524,9 +524,12 @@
 * [ClashX](https://github.com/alvincrisuy/clashX) 一个基于 clash 的 Mac 图形界面影socks代理规则
 * [TrojanX](https://github.com/JimLee1996/TrojanX) macOS上的Trojan客户端，源自ShadowsocksX-NG。请遵守法律法规和相关规定使用。
 * [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) Next Generation of ShadowsocksX
+* [Potatso](https://github.com/haxpor/Potatso) Potatso是一个iOS客户端，利用NetworkExtension框架实现Shadowsocks代理。已经归档
+* [Knot](https://github.com/Lojii/Knot) 一款iOS端基于MITM(中间人攻击技术)实现的HTTPS抓包工具，完整的App，核心代码使用SwiftNIO实现
 * [ClashForAndroid](https://github.com/xuhaoyang/ClashForAndroid) A rule-based tunnel for Android.
 * [easyeffects](https://github.com/wwmm/easyeffects) 限制器、压缩器、卷积器、均衡器和自动音量以及许多其他PipeWire应用程序插件
 * [DevUtils-app](https://github.com/phucledien/DevUtils-app) Developer Utilities for macOS
+* [MJCodeObfuscation](https://github.com/CoderMJLee/MJCodeObfuscation) 一个用于代码混淆和字符串加密的Mac小Demo MJ
 * [TikTokDownloader](https://github.com/JoeanAmier/TikTokDownloader) TikTok 发布/喜欢/合辑/直播/视频/图集/音乐；抖音发布/喜欢/收藏/收藏夹/视频/图集/实况/直播/音乐/合集/评论/账号/搜索/热榜数据采集工具/下载工具
 * [CardSlider](https://github.com/saoudrizwan/CardSlider) 带点新意的Tinder卡片
 * [UICollectionCompositionalLayout](https://github.com/kingnight/UICollectionCompositionalLayout) iOS UICollection Compositional Layout
@@ -553,7 +556,38 @@
 * [iRead](https://github.com/zhiyongzou/iRead) iRead is an EPUB reader for iOS written in Swift.
 * [PiP](https://github.com/CaiWanFeng/PiP) The best way to customize picture-in-picture for iOS.
 * [douyin-ios-objectc](https://github.com/sshiqiao/douyin-ios-objectc) 抖音 iOS Object-C版
+* [OBS Studio](https://github.com/obsproject/obs-studio)  Free and open source software for live streaming and screen recording
+* [awesome-swift](https://github.com/matteocrippa/awesome-swift) A collaborative list of awesome Swift libraries and resources. Feel free to contribute!
+* [iOS-InterviewQuestion-collection](https://github.com/liberalisman/iOS-InterviewQuestion-collection)
+* [xcpretty](https://github.com/ShenYj/xcpretty) 灵活快速的xcodebuild格式化工具
+* [ChineseChess](https://github.com/sulioppa/ChineseChess) Chinese Chess（中国象棋） - A Free iOS App（C & Obj-C & Swift）
+* [outline-apps](https://github.com/Jigsaw-Code/outline-apps) Outline客户端和管理员，由Jigsaw开发。Outline管理员使您轻松创建自己的VPN服务器。Outline客户端让您能够与网络中的任何人共享VPN访问权限，让他们能够访问免费和开放的互联网。
+* [hmap](https://github.com/milend/hmap) hmap 是一个用 Swift 编写的命令行工具，用于处理由 Xcode 生成的 Clang 头文件映射。
+* [HelloGitHub](https://github.com/521xueweihan/HelloGitHub) 分享 GitHub 上有趣、入门级的开源项目。
+* [LBXMLYFM-Swift](https://github.com/lb2281075105/LBXMLYFM-Swift) Swift5项目仿写喜马拉雅App，采用MVC+MVVM设计模式，Moya+SwiftyJSON+HandyJSON网络框架和数据解析。数据来源抓包及部分本地json文件
+* [DynamicOC](https://github.com/letqingbin/DynamicOC) 基于flex/yacc的热修复库。您可以使用DynamicOC调用任何Objective-C类和方法。
+* [ImageMagick](https://github.com/ImageMagick/ImageMagick) 一款免费、开源的软件套件，用于创建、编辑、转换和显示图像。它支持200多种格式，并提供强大的命令行工具和API，用于自动化、脚本编写和跨平台集成。
+* [circle-menu](https://github.com/Ramotion/circle-menu) 一个简单、优雅的圆形布局UI菜单，带有材质设计动画。
+* [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) 开源iOS应用协作列表
+* [linux-command](https://github.com/jaywcjlove/linux-command) Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。
+* [cat-account-ios](https://github.com/Rannie/cat-account-ios) 记账类工具喵账簿 iOS 客户端仓库
+* [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) A cross-platform protocol library to communicate with iOS devices
+* [GAutomator](https://github.com/Tencent/GAutomator) 一个针对手游的UI自动化测试框架
+* [WGMapKit](https://github.com/wanggang1128/WGMapKit) 数据统计时，有时需要在对应地图上显示相关数据，例如足迹，数量等等，这里提供画中国地图（包含各省），和各省地图（包含各市）的工具
+* [Knuff](https://github.com/KnuffApp/Knuff) 苹果推送通知服务（APNs）的调试应用程序。
+* [NWPusher](https://github.com/noodlewerk/NWPusher) OS X 和 iOS 应用程序和框架，用于与苹果推送通知服务（APNs）交互
+* [GpxLocationManager](https://github.com/vermont42/GpxLocationManager) GpxLocationManager 是 CLLocationManager 的替代品，允许开发者使用 GPX 文件或 CLLocation 数组中的 GPS 数据进行测试。
+* [mod-pbxproj](https://github.com/kronenthaler/mod-pbxproj) 一个用于操作XCode项目的Python模块
+* [OCUnit2JUnit](https://github.com/ciryon/OCUnit2JUnit) 一个将 xcodebuild 中 OCUnit 的输出转换为 JUnit 所使用的 XML 格式的脚本。这允许在 Jenkins 等持续集成服务器上进行 XCode 构建，并包含测试报告。
+* [udacity-nanodegrees](https://github.com/mikesprague/udacity-nanodegrees) Udacity Nanodegree课程列表，包含其课程体系中免费课程的链接
+* [analyze](https://github.com/draveness/analyze) Draven's Blog
+* [Trip-to-iOS-Design-Patterns](https://github.com/skyming/Trip-to-iOS-Design-Patterns) iOS 设计模式相关资料整理
+* [xcpretty-json-formatter](https://github.com/marcelofabri/xcpretty-json-formatter) xcpretty 自定义格式化工具
+* [pbxprojHelper](https://github.com/yulingtianxia/pbxprojHelper) 一个macOS工具，帮助您处理project.pbxproj文件。使用Swift 5编写！
+* [restore-symbol](https://github.com/tobefuturer/restore-symbol) 用于恢复iOS应用剥离的符号表的逆向工程工具
+* [PPRows](https://github.com/jkpang/PPRows) 在Mac上计算你写了多少行代码
+* [LeetCode](https://github.com/pezy/LeetCode) LeetCode solutions in C++ 11 and Python3
 
 ## 生活
 
-* [EP3246咖啡机设定](https://github.com/ShenYj/ShenYj.github.io/wiki/EP3246咖啡机设定) 
+* [EP3246咖啡机设定](https://github.com/ShenYj/ShenYj.github.io/wiki/EP3246咖啡机设定) iOS 开发者在面试过程中，常见的一些面试题
