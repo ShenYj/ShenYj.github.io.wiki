@@ -35,6 +35,8 @@
     * [CameraManager](https://github.com/imaginary-cloud/CameraManager) 摄像头, 拍照
     * [Localize-Swift](https://github.com/marmelroy/Localize-Swift) 本地化
     * [SwiftyGif](https://github.com/kirualex/SwiftyGif) High performance & easy to use Gif engine
+    * [AEXML](https://github.com/tadija/AEXML) Swift minion for simple and lightweight XML parsing
+    * [swift-toolkit](https://github.com/readium/swift-toolkit) A toolkit for ebooks, audiobooks and comics written in Swift
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
