@@ -16,6 +16,8 @@
 func navigation(byAMap source: CLLocationCoordinate2D? = nil, destination: CLLocationCoordinate2D, destinationShowAddress: String)
 ```
 
+效果图: ![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Swit/link.png?raw=true)
+
 ## 参照关联
 
 比如当前注释需要跳转到其他类型上进一步了解时，可以使用Tag的形式建立关联，类似于外部链接
@@ -38,3 +40,5 @@ public struct RecentlyUpdatedScenicArea {
 
 1. 在`ScenicArea`中增加一个Tag 格式为： `- Tag: tag的名称`， 注意Tag的T要大写
 2. 在需要关联的位置上添加格式： `[参考目标名称](x-source-tag://tag名称)`
+
+效果图: ![](https://github.com/ShenYj/ShenYj.github.io/blob/master/markDownAssets/iOS/Swit/tag.png?raw=true)
