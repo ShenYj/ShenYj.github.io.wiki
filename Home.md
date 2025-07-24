@@ -511,6 +511,9 @@
 
 ## 学习资源
 
+* [node-itms-services](https://github.com/dweinstein/node-itms-services) itms服务资产下载器，用于苹果iOS ad hoc分发构建
+* [dumpdecrypted](https://github.com/stefanesser/dumpdecrypted) Dumps decrypted mach-o files from encrypted iPhone applications from memory to disk. This tool is necessary for security researchers to be able to look under the hood of encryption.
+* [MachOView](https://github.com/gdbinit/MachOView) MachOView fork
 * [yadc](https://github.com/DerekSelander/yacd) Decrypts FairPlay applications on iOS 13.4.1 and lower, no jb required
 * [XcodesApp](https://github.com/XcodesOrg/XcodesApp) 安装和切换多个版本的Xcode的最简单方法——只需鼠标点击即可。
 * [Lookin](https://github.com/hughkli/Lookin) Free macOS app for iOS view debugging.
@@ -587,6 +590,31 @@
 * [restore-symbol](https://github.com/tobefuturer/restore-symbol) 用于恢复iOS应用剥离的符号表的逆向工程工具
 * [PPRows](https://github.com/jkpang/PPRows) 在Mac上计算你写了多少行代码
 * [LeetCode](https://github.com/pezy/LeetCode) LeetCode solutions in C++ 11 and Python3
+* [WEBlueToothManager](https://github.com/yuhanle/WEBlueToothManager) 蓝牙4.0的智能硬件结构
+* [MGLoveFreshBeen](https://github.com/LYM-mg/MGLoveFreshBeen) 一款电商App，实现首页功能以及个人中心和分类，购物车模块。
+* [xcode_shell](https://github.com/webfrogs/xcode_shell) shell script that used to auto-build xcode project
+* [KRVideoPlayer](https://github.com/ShenYj/KRVideoPlayer) 类似Weico的播放器，支持竖屏模式下全屏播放
+* [osx-abi-macho-file-format-reference](https://github.com/aidansteele/osx-abi-macho-file-format-reference) OS X ABI Mach-O 文件格式参考镜
+* [SourceCodeResearchAndExploration](https://github.com/huang303513/SourceCodeResearchAndExploration) SDWebImage、AFNetworking、WebViewJavascriptCore、YYModel源码解析
+* [RKNotificationHub](https://github.com/cwRichardKim/RKNotificationHub) 将任何UIView变成一个完整的通知中心
+* [awesome](https://github.com/sindresorhus/awesome) 关于各种有趣主题的精彩列表
+* [Texture](https://github.com/TextureGroup/Texture) Smooth asynchronous user interfaces for iOS apps.
+* [OTA_YModem](https://github.com/jakajacky/OTA_YModem) iOS蓝牙4.0对firmware进行OTA升级
+* [ZFPlayer](https://github.com/renzifeng/ZFPlayer) Support customization of any player SDK and control layer(支持定制任何播放器SDK和控制层)
+* [MGPlayer](https://github.com/LYM-mg/MGPlayer) 一个播放视频的Demo
+* [LuaViewSDK](https://github.com/alibaba/LuaViewSDK) 强大轻巧灵活的客户端动态化解决方案
+* [darwin-xnu](https://github.com/apple/darwin-xnu) Legacy mirror of Darwin Kernel. Replaced by https://github.com/apple-oss-distributions/xnu
+* [Lyrics](https://github.com/MichaelRow/Lyrics) Swift-based iTunes plug-in to display lyrics on the desktop.
+* [SGNetObserver](https://github.com/youngyunxing/SGNetObserver) iOS完美的网络状态判断工具
+* [Design-Pattern-For-iOS](https://github.com/huang303513/Design-Pattern-For-iOS) IOS设计模式探索(大话设计模式)
+* [MLeaksFinder](https://github.com/Tencent/MLeaksFinder) Find memory leaks in your iOS app at develop time.
+* [KVOController](https://github.com/facebookarchive/KVOController) Simple, modern, thread-safe key-value observing for iOS and OS X.
+* [MADispatchQueue](https://github.com/mikeash/MADispatchQueue) 精神层面的重新实现 dispatch_queue 的基本原理，用于教育目的
+* [SensortagBleReceiver](https://github.com/tetujin/SensortagBleReceiver) 这是一个用于通过BLE将SensorTag（CC2650）连接到iOS设备的iOS应用程序示例
+* [appleSample](https://github.com/wilddylan/appleSample) Apple Demo
+* [iOS-Images-Extractor](https://github.com/devcxm/iOS-Images-Extractor) 一款解码并从iOS应用中提取图片的Mac应用，支持png/jpg/ipa/Assets.car文件。
+* [PDFViewAndDownload](https://github.com/hllGitHub/PDFViewAndDownload) iOS开发 PDF文件的浏览与加载
+* [PLMediaStreamingKit](https://github.com/pili-engineering/PLMediaStreamingKit) PLMediaStreamingKit 是七牛推出的一款适用于 iOS 平台的推流 SDK，支持 RTMP 推流，h.264 和 AAC 编码，硬编、软编支持。具有丰富的数据和状态回调，方便用户根据自己的业务定制化开发。具有直播场景下的重要功能，如：美颜、背景音乐、水印等功能。
 
 ## 生活
 
