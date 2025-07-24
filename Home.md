@@ -242,6 +242,7 @@
   * [Swift 5.8 新特性: @backDeployed](https://github.com/ShenYj/ShenYj.github.io/wiki/@backDeployed)
   * [Swift 5.9 新特性: if switch expressions](https://github.com/ShenYj/ShenYj.github.io/wiki/if_switch_expressions)
   * [Swift 6.0 新特性：@preconcurrency](https://github.com/ShenYj/ShenYj.github.io/wiki/preconcurrency)
+  * [Swift Doc Tips](https://github.com/ShenYj/ShenYj.github.io/wiki/doc.md)
 
   </details>
 
@@ -503,6 +504,7 @@
   * [SwiftUI Tutorials](https://developer.apple.com/tutorials/swiftui)
   * [Fruta: Building a Feature-Rich App with SwiftUI](https://developer.apple.com/documentation/swiftui/fruta_building_a_feature-rich_app_with_swiftui/)
 
+* [iOS Ref](https://iosref.com)
 * [Apple Documentation Archive](https://developer.apple.com/library/archive/documentation/General/Conceptual/DevPedia-CocoaCore/Introduction.html#//apple_ref/doc/uid/TP40008195-CH68-DontLinkElementID_2)
 * [linux-ln](https://wangchujiang.com/linux-command/c/ln.html)
 * [iPad 侧拉和分屏浏览快速启动](https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForSlideOverAndSplitView.html#//apple_ref/doc/uid/TP40015145-CH13-SW1)
