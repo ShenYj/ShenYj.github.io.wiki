@@ -156,6 +156,7 @@
     * [AlignedCollectionViewFlowLayout](https://github.com/mischa-hildebrand/AlignedCollectionViewFlowLayout)
     * [IBPCollectionViewCompositionalLayout](https://github.com/kishikawakatsumi/IBPCollectionViewCompositionalLayout)
     * [MarqueeLabel](https://github.com/cbpowell/MarqueeLabel) A drop-in replacement for UILabel, which automatically adds a scrolling marquee effect when the label's text does not fit inside the specified frame
+    * [KeyboardKit](https://github.com/KeyboardKit/KeyboardKit) 使用几行代码和 Swift & SwiftUI 创建自定义键盘扩展
 
     * 进度条
       * [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
