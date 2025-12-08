@@ -37,6 +37,7 @@
     * [SwiftyGif](https://github.com/kirualex/SwiftyGif) High performance & easy to use Gif engine
     * [AEXML](https://github.com/tadija/AEXML) Swift minion for simple and lightweight XML parsing
     * [swift-toolkit](https://github.com/readium/swift-toolkit) A toolkit for ebooks, audiobooks and comics written in Swift
+    * [Swifty](https://github.com/RyukieSama/Swifty) Make swift code swifty，支持防截屏功能
 
   * 持久化/缓存
     * [SQLite.swift](https://github.com/stephencelis/SQLite.swift) SQLite封装库
